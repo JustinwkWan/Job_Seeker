@@ -1,0 +1,83 @@
+{
+  "_note": "Justin's master resume, copied word for word from Justin_Resume.pdf. scripts/tailor_resume.py builds every tailored copy from this file. Edit it here when the resume changes.",
+  "name": "Justin Wan",
+  "contact": "Bellevue, WA | linkedin.com/in/justin-wk-wan | justinwkwan.github.io | justinwan777@gmail.com | 425-499-8994",
+  "experience": [
+    {
+      "id": "research",
+      "title": "Undergrad Researcher | University of Washington",
+      "dates": "September 2024 – June 2026",
+      "bullets": [
+        {"id": "r1", "text": "Researched methods to detect fraudulent data submissions in crowdsensing systems using RSSI-based signal analysis and context-aware verification techniques"},
+        {"id": "r2", "text": "Built a Python packet-capture pipeline on Linux using PyShark for asynchronous processing of 802.11 WiFi packets, extracting 500,000+ MAC addresses for occupancy detection"},
+        {"id": "r3", "text": "Identified spoofed GPS coordinates with a 92% accuracy leveraging LSTM neural networks"}
+      ]
+    },
+    {
+      "id": "intern",
+      "title": "Software Engineering Intern | Digital Omni Consulting",
+      "dates": "June 2025 - September 2025",
+      "bullets": [
+        {"id": "i1", "text": "Partnered with PM and UX to scope requirements with real estate stakeholders, shipping a React/TypeScript and Node.js property platform"},
+        {"id": "i2", "text": "Built the API layer in Nest.js with server-side search and sorting over 1,000+ listings"},
+        {"id": "i3", "text": "Designed 10+ RESTful APIs and the web interface for property search, filtering, and CRUD"},
+        {"id": "i4", "text": "Implemented JWT authentication and role-based access control enforcing separate agent and client permission scopes at the API layer"},
+        {"id": "i5", "text": "Demoed working features in bi-weekly sprint reviews, gathered user feedback, and conducted code reviews, tracking deliverables in Jira within an Agile workflow"}
+      ]
+    },
+    {
+      "id": "ta",
+      "title": "Teaching Assistant | University of Washington",
+      "dates": "January 2024 – June 2025",
+      "bullets": [
+        {"id": "t1", "text": "TA for CSS 143 (Data Structures) and CSS 485 (Neural Networks): Led weekly sections and held office hours for 250+ students, creating documentation and walkthroughs"}
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "poker",
+      "name": "Poker Server",
+      "tech": ["Claude", "C++", "JSON", "React", "TypeScript", "AWS", "MySQL"],
+      "tags": ["c++", "concurrency", "websockets", "networking", "react", "typescript", "aws", "mysql", "sql", "rag", "claude-api", "llm", "performance"],
+      "dates": "April 2025 – Present",
+      "bullets": [
+        {"id": "p1", "text": "Built a multi-threaded C++ game server with a thread-per-client model, synchronizing shared game state across connections with mutex-guarded critical sections"},
+        {"id": "p2", "text": "Implemented the WebSocket protocol (RFC 6455 handshake) from scratch to power real-time multiplayer gameplay without relying on a networking library",
+         "variants": {"networking": "Implemented the WebSocket protocol (RFC 6455 handshake) from scratch over TCP sockets to power real-time multiplayer gameplay without relying on a networking library"}},
+        {"id": "p3", "text": "Engineered an LLM-powered analysis service that retrieves relevant strategy context (RAG) and returns structured post-hand feedback via the Claude API"}
+      ]
+    },
+    {
+      "id": "agent",
+      "name": "AI Network Security Agent",
+      "tech": ["Claude", "LangGraph", "RAG", "Python"],
+      "tags": ["python", "llm", "agents", "rag", "langgraph", "claude-api", "evals", "security", "networking"],
+      "dates": "October 2025 – June 2026",
+      "bullets": [
+        {"id": "a1", "text": "Built a ReAct agent that autonomously investigates flagged network flows, calling common vulnerability exploits (CVE) retrieval tools to produce structured threat reports"},
+        {"id": "a2", "text": "Orchestrated AI workflows using LangGraph, chaining retrieval, and report generation into an autonomous investigation pipeline"},
+        {"id": "a3", "text": "Implemented a LLM-as-judge evaluation harness with position and verbosity bias mitigations to measure agent classification accuracy and reasoning"}
+      ]
+    },
+    {
+      "id": "sim",
+      "name": "Schrödinger Simulation",
+      "tech": ["Python", "Docker", "Redis", "Grafana", "AWS"],
+      "tags": ["python", "docker", "redis", "grafana", "prometheus", "aws", "kubernetes", "ci-cd", "distributed-systems", "observability", "performance"],
+      "dates": "January 2026 – March 2026",
+      "bullets": [
+        {"id": "s1", "text": "Led a team of 4 to architect a distributed CI/CD pipeline on AWS that parallelized Schrödinger wave equation simulations using Docker containers"},
+        {"id": "s2", "text": "Coordinated distributed workloads across worker nodes using Redis Pub/Sub for task queuing"},
+        {"id": "s3", "text": "Instrumented the pipeline with Prometheus metrics and Grafana dashboards for real-time monitoring of worker throughput and task latency"},
+        {"id": "s4", "text": "Deployed containerized worker nodes to a Kubernetes cluster on AWS EKS, configuring Deployments, Services, and replica counts to scale simulation throughput across nodes"}
+      ]
+    }
+  ],
+  "education": {"school": "University of Washington", "degree": "B.S Computer Science | Major GPA: 3.73"},
+  "skills": {
+    "Languages": ["Python", "Java", "TypeScript", "HTML", "CSS", "C++", "C"],
+    "AI & ML": ["LangGraph", "Claude API", "RAG", "ChromaDB", "agents.md", "skills.md", "MCP"],
+    "Frameworks & Tools": ["React", "RESTful APIs", "Git", "Docker", "MySQL", "Linux", "AWS", "Agile", "Jira", "Kubernetes"]
+  }
+}

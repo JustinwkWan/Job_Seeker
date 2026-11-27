@@ -126,6 +126,22 @@ in parallel, or split the candidate list across subagents.
    - `flags`: include `class-of-2027 window` when it applies, so the monthly report can track it.
    - Use Python's `csv` module to append; never hand-edit quoting.
 
+6b. **Build a tailored resume for every job scoring above 70** (after jobs.csv is updated):
+   ```bash
+   python3 scripts/tailor_resume.py --date YYYY-MM-DD
+   ```
+   One PDF per company, `resumes/YYYY-MM-DD/Justin_Resume_<Company>.pdf` (spaces and punctuation dropped; a company
+   with several qualifying reqs gets one resume covering all of them), plus `resumes/YYYY-MM-DD/README.md` listing
+   what was added and the verification results. The script adds to Technical Skills only the JD keywords Justin has
+   but doesn't list (from `resume/skills_map.json`, each with its proof), never a true gap. It reorders Projects by
+   relevance and keeps everything on one US Letter page (font never below 9.5pt).
+   It exits non-zero if any resume fails a check: 1 page, Letter size, file name, every original bullet present,
+   every added keyword printed, every addition backed by evidence, and no word on the page that isn't from the master
+   resume or an approved keyword. **Fix the failure before committing; never commit a failing resume.**
+   In the daily file, add a `- **Tailored resume:** [Justin_Resume_<Company>.pdf](../resumes/YYYY-MM-DD/Justin_Resume_<Company>.pdf)`
+   line to each Apply today / Worth a look job above 70. Note any true gap the resume can't cover in the summary.
+   When the master resume changes, update `resume/base.json`. When Justin confirms a new skill, add it to `resume/skills_map.json`.
+
 7. **Commit and push**: `git add -A && git commit -m "Daily search YYYY-MM-DD: N fresh, M scored" && git pull --rebase && git push`.
 
 8. **Notify** with the count of fresh postings, how many scored 80+, and the top 3 with scores and links.
