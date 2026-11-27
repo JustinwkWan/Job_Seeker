@@ -1,0 +1,17 @@
+Software Engineer I Test
+[Source: jobfound.org copy, paraphrased by fetch; posted Nov 26, 2026]
+Designs, builds and maintains test automation frameworks, tools and libraries; debugs automation scripts; writes performance test scripts; works with cross-functional teams.
+Qualifications
+- Bachelor's degree in Computer Science, Computer Engineering, Information Systems, or a related field, or equivalent education and experience
+- New grad, or 2+ years of industry experience
+- Design modular, maintainable, secure test frameworks
+- Create and maintain reusable automation libraries and components
+- Strong knowledge of automation languages: Java, Python, or JavaScript
+- Experience with containerization, cloud platforms: AWS, Google Cloud, or Azure, and DevSecOps practices
+- Experience with test automation tools and frameworks, e.g. Selenium, TestNG, JUnit, Appium
+- Knowledge of Docker and Kubernetes
+- Knowledge of Agile release processes and CI/CD tools, e.g. Jenkins, GitHub
+- Knowledge of API testing tools, e.g. Postman, SoapUI, Curl, Insomnia, for RESTful and SOAP APIs
+- Familiarity with performance testing tools, e.g. JMeter, LoadRunner
+- Conduct code reviews and give constructive feedback
+- Communicate clearly in writing and verbally

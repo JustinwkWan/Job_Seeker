@@ -120,7 +120,7 @@ def jd_keywords(text):
 
 
 def required_years(text):
-    yrs = [int(x) for x in re.findall(r"(\d+)\+?\s*(?:(?:-|–|—|to)\s*\d+\s*)?\+?\s*years?(?:'|’)?\s*(?:of\s+)?(?:\w+\s+){0,4}experience", text, re.I)]
+    yrs = [int(x) for x in re.findall(r"(\d+)\)?\+?\s*(?:(?:-|–|—|to)\s*\d+\s*)?\+?\s*years?(?:'|’)?\s*(?:of\s+)?(?:[\w-]+,?\s+){0,4}experience", text, re.I)]
     yrs = [y for y in yrs if y < 15]
     return min(yrs) if yrs else None
 

@@ -17,6 +17,7 @@ from collections import Counter, OrderedDict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 BASE = json.loads((ROOT / "resume/base.json").read_text())
 SMAP = json.loads((ROOT / "resume/skills_map.json").read_text())
 ADDABLE, LISTED = SMAP["addable"], set(SMAP["already_listed"])
@@ -48,6 +49,15 @@ def load_targets(date, min_score):
 
 def plan(jobs):
     freq = Counter(s for j in jobs for s in j["skills"].split(";") if s)
+    # also use every keyword found in the full JD text, when the run cached it (data/jd/<id>.txt)
+    try:
+        import ats_check
+        for j in jobs:
+            f = ROOT / "data/jd" / (re.sub(r"[^\w.-]", "_", j["id"]) + ".txt")
+            if f.exists():
+                freq.update(ats_check.jd_keywords(f.read_text()).keys())
+    except Exception as e:
+        print(f"  (JD keywords skipped: {e})", file=sys.stderr)
     jd = set(freq)
     current = {x.lower() for v in BASE["skills"].values() for x in v}
     adds = [k for k, _ in freq.most_common() if k in ADDABLE and ADDABLE[k]["label"].lower() not in current]

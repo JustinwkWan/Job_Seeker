@@ -154,6 +154,23 @@ in parallel, or split the candidate list across subagents.
    and rebuild. Link the report from the daily file and mention the before → after scores of the top jobs in the summary.
    One-off check: `python3 scripts/ats_check.py --resume <pdf> --jd-url <greenhouse/ashby/lever url>` (or `--jd-file jd.txt`).
 
+6d. **Mock ATS: make sure every tailored resume passes the ATS its job is posted on.**
+   ```bash
+   python3 scripts/mock_ats.py --date YYYY-MM-DD
+   ```
+   The platform comes from the job link: `myworkdayjobs.com` uses the **Workday** mock (HiredScore A–D, where passing is
+   A or B). Everything else defaults to the **Greenhouse** mock (Talent Matching Strong/Good/Partial/Limited, where
+   passing is Strong or Good). Run `tailor_resume.py` first so the JD text is cached in `data/jd/`; the tailoring then
+   uses every keyword in the full JD. The script writes `resumes/YYYY-MM-DD/MOCK_ATS_REPORT.md` and exits non-zero if any
+   resume fails. To fix a failure:
+   - Check the report's missing items. If one is a skill Justin has, add it to `resume/skills_map.json` (with evidence)
+     or `resume/ats_keywords.json`, then rebuild and re-run.
+   - If it still fails, the blockers are true gaps or unknowns (MS/PhD, 3+ years, missing tech). **Never add a skill
+     Justin doesn't have to make it pass.** Keep the resume, mark it ❌ in the daily file with the blocking items, and
+     say so in the summary.
+   In the daily file, put the mock result next to each tailored resume link (e.g. "Greenhouse: Strong Match ✅").
+   Also list the knockout questions the report flags (citizenship, clearance, sponsorship, on-site, graduation window).
+
 7. **Commit and push**: `git add -A && git commit -m "Daily search YYYY-MM-DD: N fresh, M scored" && git pull --rebase && git push`.
 
 8. **Notify** with the count of fresh postings, how many scored 80+, and the top 3 with scores and links.

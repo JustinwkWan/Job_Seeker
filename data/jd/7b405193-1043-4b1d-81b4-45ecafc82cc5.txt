@@ -1,0 +1,15 @@
+Junior Software Development Engineer, Web
+[Source: freehire.me copy of Sonos Workday req R2912, paraphrased by fetch; posted Nov 25, 2026]
+Builds and maintains front-end features and components for play.sonos.com and other Sonos web applications across the full web stack from UI to data layer; instruments code for usage, health and performance visibility in production; code reviews; cross-functional work.
+Basic Qualifications
+- 0-2 years of professional software development experience
+- Proficiency in modern JavaScript frameworks, HTML, CSS, and standard web application development tools
+- Demonstrated experience shipping reliable, extensible, and maintainable web applications
+- Degree in computer science, computer engineering, a related engineering discipline, or equivalent professional experience
+- Able to work from a Sonos office 3 days per week
+Preferred Qualifications
+- Experience with modern declarative JavaScript frameworks: React, Angular, and/or Vue
+- Experience with strong typing via TypeScript or Flow
+- Familiarity with front-end performance monitoring and observability tooling
+- Strong focus on the end-user experience and building with the customer in mind
+- Comfort working across multiple problem spaces and picking up new technologies as needed

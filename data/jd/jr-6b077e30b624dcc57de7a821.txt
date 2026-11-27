@@ -1,0 +1,16 @@
+Full-Stack Software Engineer (Level I / Level II)
+[Source: xnurta.rippling-ats.com, paraphrased by fetch]
+About 70% backend systems and 30% frontend: scalable production systems, backend services and APIs, responsive web front ends, code reviews. AI teammate for retail media.
+Level I: 1-2 years of professional software engineering with a BS. Level II: 3-5 years.
+Must-Haves
+- Strong skills in at least one backend language: Python, Java, or Go, and comfortable with the other two
+- Strong skills in TypeScript or JavaScript
+- Hands-on experience with AI coding tools, e.g. Claude Code, Codex, Cursor, including reviewing, testing, and refining AI-generated code
+- BS in Computer Science, Computer Engineering, or a closely related field (or equivalent practical experience), plus at least 1 year of professional software engineering experience
+Nice-to-Haves
+- 2+ years of professional software engineering experience
+- A showable project built mostly with an AI coding agent
+- MS in Computer Science or Computer Engineering
+- Open-source contributions shown on GitHub
+- Experience with AWS, e.g. EC2, Bedrock, S3, Iceberg
+- Experience with online advertising or retail media technologies

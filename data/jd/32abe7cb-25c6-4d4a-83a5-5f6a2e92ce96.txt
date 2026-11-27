@@ -1,0 +1,9 @@
+Software Engineer - New Grad
+[Source: reconstructed from the Nov 26 daily-run reading of the Ashby posting; the posting is no longer on CodeRabbit's Ashby job board API]
+Backend for an AI code-review product: scalable services, APIs and distributed systems.
+Requirements
+- Degree in Computer Science or a related field
+- TypeScript and Node.js
+- Microservices, async job queues and event-driven architecture
+- AWS or GCP, Docker and Kubernetes, CI/CD and observability
+- Testing, code review and version control (Git)
