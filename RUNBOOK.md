@@ -142,6 +142,18 @@ in parallel, or split the candidate list across subagents.
    line to each Apply today / Worth a look job above 70. Note any true gap the resume can't cover in the summary.
    When the master resume changes, update `resume/base.json`. When Justin confirms a new skill, add it to `resume/skills_map.json`.
 
+6c. **ATS-check the tailored resumes** against each job's own description:
+   ```bash
+   python3 scripts/ats_check.py --date YYYY-MM-DD
+   ```
+   It writes `resumes/YYYY-MM-DD/ATS_REPORT.md`, scoring each tailored resume out of 100 and comparing it with the
+   untailored master. The parts are hard-skill match (45), skills placement (10), job title (10), education (10),
+   experience (10) and parseability (15). JD text comes from the Greenhouse / Ashby / Lever public APIs and is cached
+   in `data/jd/`. Other boards fall back to the stored keyword list (◇). If the report shows "addable but missing",
+   the tailoring missed a skill Justin has: add its JD wording to `resume/skills_map.json` / `resume/ats_keywords.json`
+   and rebuild. Link the report from the daily file and mention the before → after scores of the top jobs in the summary.
+   One-off check: `python3 scripts/ats_check.py --resume <pdf> --jd-url <greenhouse/ashby/lever url>` (or `--jd-file jd.txt`).
+
 7. **Commit and push**: `git add -A && git commit -m "Daily search YYYY-MM-DD: N fresh, M scored" && git pull --rebase && git push`.
 
 8. **Notify** with the count of fresh postings, how many scored 80+, and the top 3 with scores and links.

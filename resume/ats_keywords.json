@@ -1,0 +1,652 @@
+{
+  "_note": "Keyword dictionary for scripts/ats_check.py. Each canonical skill (same names as RUNBOOK's vocabulary) has regex patterns. Patterns are case-insensitive unless the entry has \"cs\": true (used where the word is also plain English: Go, React, Spring, Rust, Swift, C, REST). 'display' is how the report shows it. Add entries as new tools show up.",
+  "skills": {
+    "python": {
+      "p": [
+        "\\bpython\\b"
+      ],
+      "display": "Python"
+    },
+    "java": {
+      "p": [
+        "\\bjava\\b(?!\\s*script)"
+      ],
+      "display": "Java"
+    },
+    "typescript": {
+      "p": [
+        "\\btypescript\\b"
+      ],
+      "display": "TypeScript"
+    },
+    "javascript": {
+      "p": [
+        "\\bjavascript\\b",
+        "\\bES6\\b"
+      ],
+      "display": "JavaScript"
+    },
+    "c++": {
+      "p": [
+        "c\\+\\+",
+        "\\bcpp\\b"
+      ],
+      "display": "C++"
+    },
+    "c": {
+      "p": [
+        "\\bC\\b(?![+#])(?=\\s*(/|,|\\)|and|or|\\s))"
+      ],
+      "cs": true,
+      "display": "C"
+    },
+    "c#": {
+      "p": [
+        "\\bC#",
+        "\\.NET\\b"
+      ],
+      "cs": true,
+      "display": "C# / .NET"
+    },
+    "go": {
+      "p": [
+        "\\bGo\\b(?!-)(?! to\\b)(?! beyond)",
+        "\\bgolang\\b"
+      ],
+      "cs": true,
+      "display": "Go"
+    },
+    "rust": {
+      "p": [
+        "\\bRust\\b"
+      ],
+      "cs": true,
+      "display": "Rust"
+    },
+    "scala": {
+      "p": [
+        "\\bscala\\b"
+      ],
+      "display": "Scala"
+    },
+    "kotlin": {
+      "p": [
+        "\\bkotlin\\b"
+      ],
+      "display": "Kotlin"
+    },
+    "ruby": {
+      "p": [
+        "\\bruby\\b",
+        "\\brails\\b"
+      ],
+      "display": "Ruby"
+    },
+    "swift": {
+      "p": [
+        "\\bSwift\\b"
+      ],
+      "cs": true,
+      "display": "Swift"
+    },
+    "sql": {
+      "p": [
+        "\\bsql\\b"
+      ],
+      "display": "SQL"
+    },
+    "bash": {
+      "p": [
+        "\\bbash\\b",
+        "shell script"
+      ],
+      "display": "Bash / shell"
+    },
+    "html": {
+      "p": [
+        "\\bhtml5?\\b"
+      ],
+      "display": "HTML"
+    },
+    "css": {
+      "p": [
+        "\\bcss3?\\b"
+      ],
+      "display": "CSS"
+    },
+    "react": {
+      "p": [
+        "\\bReact(\\.js|JS)?\\b"
+      ],
+      "cs": true,
+      "display": "React"
+    },
+    "angular": {
+      "p": [
+        "\\bangular\\b"
+      ],
+      "display": "Angular"
+    },
+    "vue": {
+      "p": [
+        "\\bvue(\\.js)?\\b"
+      ],
+      "display": "Vue"
+    },
+    "node.js": {
+      "p": [
+        "\\bnode(\\.js|js)?\\b",
+        "\\bexpress(\\.js)?\\b"
+      ],
+      "display": "Node.js"
+    },
+    "nest.js": {
+      "p": [
+        "\\bnest\\.?js\\b"
+      ],
+      "display": "Nest.js"
+    },
+    "next.js": {
+      "p": [
+        "\\bnext\\.?js\\b"
+      ],
+      "display": "Next.js"
+    },
+    "django": {
+      "p": [
+        "\\bdjango\\b"
+      ],
+      "display": "Django"
+    },
+    "flask": {
+      "p": [
+        "\\bflask\\b"
+      ],
+      "display": "Flask"
+    },
+    "fastapi": {
+      "p": [
+        "\\bfastapi\\b"
+      ],
+      "display": "FastAPI"
+    },
+    "spring": {
+      "p": [
+        "\\bSpring( Boot)?\\b(?! \\d{4})(?! semester)"
+      ],
+      "cs": true,
+      "display": "Spring"
+    },
+    "graphql": {
+      "p": [
+        "\\bgraphql\\b"
+      ],
+      "display": "GraphQL"
+    },
+    "rest-apis": {
+      "p": [
+        "\\bREST(ful)?\\b",
+        "\\bAPIs?\\b"
+      ],
+      "cs": true,
+      "display": "REST APIs"
+    },
+    "grpc": {
+      "p": [
+        "\\bgrpc\\b",
+        "\\bprotobuf\\b"
+      ],
+      "display": "gRPC"
+    },
+    "websockets": {
+      "p": [
+        "\\bwebsockets?\\b"
+      ],
+      "display": "WebSockets"
+    },
+    "mysql": {
+      "p": [
+        "\\bmysql\\b"
+      ],
+      "display": "MySQL"
+    },
+    "postgresql": {
+      "p": [
+        "\\bpostgres(ql)?\\b"
+      ],
+      "display": "PostgreSQL"
+    },
+    "nosql": {
+      "p": [
+        "\\bnosql\\b",
+        "key-value stores?",
+        "document databases?"
+      ],
+      "display": "NoSQL"
+    },
+    "mongodb": {
+      "p": [
+        "\\bmongo(db)?\\b"
+      ],
+      "display": "MongoDB"
+    },
+    "redis": {
+      "p": [
+        "\\bredis\\b"
+      ],
+      "display": "Redis"
+    },
+    "dynamodb": {
+      "p": [
+        "\\bdynamodb\\b"
+      ],
+      "display": "DynamoDB"
+    },
+    "kafka": {
+      "p": [
+        "\\bkafka\\b"
+      ],
+      "display": "Kafka"
+    },
+    "kinesis": {
+      "p": [
+        "\\bkinesis\\b"
+      ],
+      "display": "Kinesis"
+    },
+    "spark": {
+      "p": [
+        "\\bspark\\b(?! capital)",
+        "\\bpyspark\\b"
+      ],
+      "display": "Spark"
+    },
+    "flink": {
+      "p": [
+        "\\bflink\\b"
+      ],
+      "display": "Flink"
+    },
+    "ray": {
+      "p": [
+        "\\bRay\\b"
+      ],
+      "cs": true,
+      "display": "Ray"
+    },
+    "airflow": {
+      "p": [
+        "\\bairflow\\b"
+      ],
+      "display": "Airflow"
+    },
+    "snowflake": {
+      "p": [
+        "\\bsnowflake\\b"
+      ],
+      "display": "Snowflake"
+    },
+    "parquet": {
+      "p": [
+        "\\bparquet\\b"
+      ],
+      "display": "Parquet"
+    },
+    "iceberg": {
+      "p": [
+        "\\biceberg\\b"
+      ],
+      "display": "Iceberg"
+    },
+    "elasticsearch": {
+      "p": [
+        "\\belastic(search)?\\b",
+        "\\bopensearch\\b"
+      ],
+      "display": "Elasticsearch"
+    },
+    "aws": {
+      "p": [
+        "\\baws\\b",
+        "amazon web services",
+        "\\bEC2\\b",
+        "\\bS3\\b",
+        "\\bEKS\\b",
+        "\\blambda\\b"
+      ],
+      "display": "AWS"
+    },
+    "gcp": {
+      "p": [
+        "\\bgcp\\b",
+        "google cloud"
+      ],
+      "display": "GCP"
+    },
+    "azure": {
+      "p": [
+        "\\bazure\\b"
+      ],
+      "display": "Azure"
+    },
+    "docker": {
+      "p": [
+        "\\bdocker\\b",
+        "\\bcontaineri[sz]ed\\b",
+        "\\bcontainers?\\b"
+      ],
+      "display": "Docker / containers"
+    },
+    "kubernetes": {
+      "p": [
+        "\\bkubernetes\\b",
+        "\\bk8s\\b",
+        "\\beks\\b",
+        "\\bgke\\b"
+      ],
+      "display": "Kubernetes"
+    },
+    "terraform": {
+      "p": [
+        "\\bterraform\\b",
+        "infrastructure as code"
+      ],
+      "display": "Terraform"
+    },
+    "ci-cd": {
+      "p": [
+        "\\bci\\s*/\\s*cd\\b",
+        "continuous integration",
+        "continuous (delivery|deployment)",
+        "\\bjenkins\\b"
+      ],
+      "display": "CI/CD"
+    },
+    "github-actions": {
+      "p": [
+        "github actions"
+      ],
+      "display": "GitHub Actions"
+    },
+    "git": {
+      "p": [
+        "\\bgit\\b",
+        "version control"
+      ],
+      "display": "Git"
+    },
+    "linux": {
+      "p": [
+        "\\blinux\\b",
+        "\\bunix\\b"
+      ],
+      "display": "Linux"
+    },
+    "prometheus": {
+      "p": [
+        "\\bprometheus\\b"
+      ],
+      "display": "Prometheus"
+    },
+    "grafana": {
+      "p": [
+        "\\bgrafana\\b"
+      ],
+      "display": "Grafana"
+    },
+    "observability": {
+      "p": [
+        "\\bobservability\\b",
+        "\\bmonitoring\\b",
+        "\\btracing\\b",
+        "\\blogging\\b"
+      ],
+      "display": "Observability / monitoring"
+    },
+    "llm": {
+      "p": [
+        "\\bllms?\\b",
+        "large language models?",
+        "\\bgen(erative)? ?ai\\b",
+        "\\bgpt\\b"
+      ],
+      "display": "LLMs"
+    },
+    "rag": {
+      "p": [
+        "\\brag\\b",
+        "retrieval[- ]augmented"
+      ],
+      "display": "RAG"
+    },
+    "agents": {
+      "p": [
+        "\\bai agents?\\b",
+        "\\bagentic\\b",
+        "\\bagents?\\b",
+        "tool[- ]calling"
+      ],
+      "display": "AI agents"
+    },
+    "langchain": {
+      "p": [
+        "\\blangchain\\b"
+      ],
+      "display": "LangChain"
+    },
+    "langgraph": {
+      "p": [
+        "\\blanggraph\\b"
+      ],
+      "display": "LangGraph"
+    },
+    "mcp": {
+      "p": [
+        "\\bmcp\\b",
+        "model context protocol"
+      ],
+      "display": "MCP"
+    },
+    "vector-db": {
+      "p": [
+        "vector (databases?|stores?|search|db)",
+        "\\bpinecone\\b",
+        "\\bchromadb\\b",
+        "\\bpgvector\\b"
+      ],
+      "display": "Vector DB"
+    },
+    "embeddings": {
+      "p": [
+        "\\bembeddings?\\b"
+      ],
+      "display": "Embeddings"
+    },
+    "prompt-engineering": {
+      "p": [
+        "prompt engineering",
+        "\\bprompting\\b"
+      ],
+      "display": "Prompt engineering"
+    },
+    "evals": {
+      "p": [
+        "\\bevals?\\b",
+        "evaluation harness",
+        "llm[- ]as[- ](a[- ])?judge",
+        "benchmarks?"
+      ],
+      "display": "Evals"
+    },
+    "fine-tuning": {
+      "p": [
+        "fine[- ]?tun(e|ing)",
+        "\\brlhf\\b",
+        "\\blora\\b"
+      ],
+      "display": "Fine-tuning"
+    },
+    "pytorch": {
+      "p": [
+        "\\bpytorch\\b"
+      ],
+      "display": "PyTorch"
+    },
+    "tensorflow": {
+      "p": [
+        "\\btensorflow\\b",
+        "\\bkeras\\b"
+      ],
+      "display": "TensorFlow"
+    },
+    "cuda": {
+      "p": [
+        "\\bcuda\\b"
+      ],
+      "display": "CUDA"
+    },
+    "inference": {
+      "p": [
+        "\\binference\\b",
+        "model serving"
+      ],
+      "display": "Inference / serving"
+    },
+    "claude-api": {
+      "p": [
+        "\\bclaude\\b",
+        "anthropic api"
+      ],
+      "display": "Claude"
+    },
+    "openai-api": {
+      "p": [
+        "\\bopenai\\b"
+      ],
+      "display": "OpenAI API"
+    },
+    "ai-assisted-dev": {
+      "p": [
+        "ai[- ]assisted",
+        "ai coding",
+        "claude code",
+        "\\bcursor\\b",
+        "\\bcopilot\\b",
+        "\\bcodex\\b"
+      ],
+      "display": "AI-assisted development"
+    },
+    "distributed-systems": {
+      "p": [
+        "distributed (systems?|computing|workloads)"
+      ],
+      "display": "Distributed systems"
+    },
+    "concurrency": {
+      "p": [
+        "\\bconcurrency\\b",
+        "multi-?thread(ed|ing)",
+        "\\bmutex"
+      ],
+      "display": "Concurrency / multithreading"
+    },
+    "data-structures-algorithms": {
+      "p": [
+        "data structures",
+        "\\balgorithms\\b"
+      ],
+      "display": "Data structures & algorithms"
+    },
+    "operating-systems": {
+      "p": [
+        "operating systems?",
+        "\\bkernel\\b"
+      ],
+      "display": "Operating systems"
+    },
+    "networking": {
+      "p": [
+        "\\btcp(/ip)?\\b",
+        "\\budp\\b",
+        "networking protocols?",
+        "\\bnetworking\\b",
+        "\\bosi\\b"
+      ],
+      "display": "Networking (TCP/IP, UDP)"
+    },
+    "security": {
+      "p": [
+        "\\bsecurity\\b",
+        "\\bcve\\b",
+        "\\bdevsecops\\b"
+      ],
+      "display": "Security"
+    },
+    "performance": {
+      "p": [
+        "\\blow[- ]latency\\b",
+        "high[- ]performance",
+        "\\breal[- ]time\\b"
+      ],
+      "display": "Performance / real-time"
+    },
+    "testing": {
+      "p": [
+        "\\bunit tests?\\b",
+        "\\btesting\\b",
+        "\\bpytest\\b",
+        "\\bjest\\b",
+        "test automation",
+        "\\btests\\b"
+      ],
+      "display": "Testing"
+    },
+    "code-review": {
+      "p": [
+        "code reviews?"
+      ],
+      "display": "Code review"
+    },
+    "agile": {
+      "p": [
+        "\\bagile\\b",
+        "\\bscrum\\b",
+        "sprint"
+      ],
+      "display": "Agile"
+    },
+    "jira": {
+      "p": [
+        "\\bjira\\b"
+      ],
+      "display": "Jira"
+    },
+    "system-design": {
+      "p": [
+        "system design",
+        "system architecture"
+      ],
+      "display": "System design"
+    },
+    "selenium": {
+      "p": [
+        "\\bselenium\\b"
+      ],
+      "display": "Selenium"
+    },
+    "junit": {
+      "p": [
+        "\\bjunit\\b",
+        "\\btestng\\b"
+      ],
+      "display": "JUnit / TestNG"
+    },
+    "ros": {
+      "p": [
+        "\\bROS2?\\b"
+      ],
+      "cs": true,
+      "display": "ROS"
+    }
+  }
+}
