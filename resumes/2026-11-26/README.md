@@ -85,7 +85,7 @@ Built by `scripts/tailor_resume.py` from `resume/base.json`. Keywords are added 
 
 ## Scout AI
 
-- **Project order:** AI Network Security Agent → Poker Server → Wearable Badminton Performance Tracker (left out to fit one page: Schrödinger Simulation)
+- **Project order:** AI Network Security Agent → Wearable Badminton Performance Tracker → Poker Server (left out to fit one page: Schrödinger Simulation)
 - **Layout:** 10.5pt font, 0.5in margins
 - **Already on the resume:** c++, python, rest-apis
 - **Added (you have it):** AI-Assisted Development (Claude Code) (agents.md / skills.md in Skills); LLM Evaluation (LLM-as-judge) (bullet a3); AI Agents (ReAct) (bullet a1); LLMs (bullets p3, a3); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27); Network Security (AI Network Security Agent (a1); bullet r1); Embedded Firmware (ESP32) (bullet w1 (Wearable Badminton Performance Tracker, given by Justin 2026-11-27))

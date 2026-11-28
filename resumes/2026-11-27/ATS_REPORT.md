@@ -17,7 +17,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 8/10 | 3/4 title words (hardware missing) |
 | Education | 10/10 | requires not stated |
 | Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (528 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (538 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** Testing (req), Embedded / firmware (req), Error handling / fault recovery (req), Python (req), Git (req), Code review (req), Device communication (serial/BLE/I2C), C++, C, Bash / shell, Linux, Networking (TCP/IP, UDP), Sensors / data acquisition
 - **Missing:** Hardware test / instrumentation (req), Debugging / failure diagnosis (req), Configuration management, CI/CD

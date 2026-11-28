@@ -192,10 +192,12 @@
       "name": "Wearable Badminton Performance Tracker",
       "tech": [
         "C++",
+        "Python",
         "RTOS"
       ],
       "tags": [
         "c++",
+        "python",
         "embedded",
         "rtos",
         "sensors",
@@ -216,11 +218,11 @@
         },
         {
           "id": "w3",
-          "text": "Streamed sensor data over Bluetooth Low Energy (BLE), implementing error handling for communication failures and dropped connections"
+          "text": "Streamed sensor data over Bluetooth Low Energy (BLE) to a Python application, with error handling for communication failures and dropped connections"
         },
         {
           "id": "w4",
-          "text": "Optimized power consumption using deep sleep and adaptive sensor polling, extending battery life"
+          "text": "Optimized power consumption using deep sleep and adaptive sensor polling, extending battery life from 3 to 5 hours"
         }
       ]
     }
