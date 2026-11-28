@@ -1,0 +1,17 @@
+# Mock ATS results: resumes for 2026-11-28
+
+Each resume is graded by a mock of the ATS its job is posted on (Workday for myworkdayjobs.com links, Greenhouse for everything else). How the mocks work and which numbers are guesses: top of `scripts/mock_ats.py`. Research: project docs `workday-ats-research.md` and `greenhouse-ats-research.md`.
+
+**1/1 pass.**
+
+| Resume | Job | ATS | Result | Pass |
+|---|---|---|---|---|
+| [Justin_Resume_HireHawk.pdf](Justin_Resume_HireHawk.pdf) | Associate Software Engineer (Remote) | Greenhouse | Strong Match | ✅ |
+
+## HireHawk: Associate Software Engineer (Remote)
+
+**Greenhouse mock: Strong Match** ✅ PASS · match 1.00 = skills 1.00×0.6 + title 1.00×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
+- Matched: Python, SQL, Git, CI/CD, Agile, Testing, REST APIs, AI-assisted development, Data structures & algorithms
+- Missing: -  (keyword list only)
+- Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
+- ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
