@@ -714,6 +714,15 @@
         "version control"
       ],
       "display": "Configuration management"
+    },
+    "rtos": {
+      "p": [
+        "\\brtos\\b",
+        "\\bzephyr\\b",
+        "\\bfreertos\\b",
+        "real[- ]time operating system"
+      ],
+      "display": "RTOS"
     }
   }
 }

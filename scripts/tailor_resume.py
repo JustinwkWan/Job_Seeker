@@ -27,7 +27,9 @@ TECH_EXTRAS = {
     "poker": {"websockets": "WebSockets", "networking": "TCP/IP", "concurrency": "Multithreading"},
     "agent": {"agents": "ReAct Agents", "evals": "LLM-as-judge"},
     "sim": {"kubernetes": "Kubernetes", "prometheus": "Prometheus", "ci-cd": "CI/CD", "observability": "Prometheus"},
+    "badminton": {"embedded": "ESP32", "rtos": "Zephyr", "device-communication": "I2C/UART", "sensors": "MPU6050 IMU"},
 }
+MIN_PROJECTS = 3   # if everything won't fit on one page, drop the least relevant project, never below this
 FONT_STEPS = [10.5, 10.25, 10.0, 9.75, 9.5]          # never below 9.5pt
 MARGIN_STEPS = [0.5, 0.45, 0.4]                       # inches
 
@@ -175,21 +177,37 @@ def make(company, jobs, outdir, browser):
     doc = build(jd, adds)
     path = outdir / f"Justin_Resume_{company_slug(company)}.pdf"
     page = browser.new_page()
-    used = None
-    for margin in MARGIN_STEPS:
-        for font in FONT_STEPS:
-            page.set_content(render_html(doc, font, margin))
-            page.pdf(path=str(path), format="Letter", prefer_css_page_size=True, print_background=True)
-            if pdf_pages(path)[0] == 1:
-                used = (font, margin)
+    used, dropped = None, []
+    while True:
+        # with more than MIN_PROJECTS projects, only accept a readable >=10pt layout; otherwise drop one first
+        fonts = FONT_STEPS if len(doc["projects"]) <= MIN_PROJECTS else [f for f in FONT_STEPS if f >= 10]
+        for margin in MARGIN_STEPS:
+            for font in fonts:
+                page.set_content(render_html(doc, font, margin))
+                page.pdf(path=str(path), format="Letter", prefer_css_page_size=True, print_background=True)
+                if pdf_pages(path)[0] == 1:
+                    used = (font, margin)
+                    break
+            if used:
                 break
-        if used:
+        if used or len(doc["projects"]) <= MIN_PROJECTS:
             break
+        dropped.append(doc["projects"].pop()["name"])   # least relevant project is last
+        # an added keyword whose only evidence was a bullet of the dropped project must go too
+        shown = {b["id"] for x in BASE["experience"] for b in x["bullets"]} | {b["id"] for p in doc["projects"] for b in p["bullets"]}
+        def still_backed(k):
+            ev = ADDABLE[k]["evidence"]
+            ids = set(re.findall(r"\b[a-z]\d\b", ev))
+            return "confirmed" in ev or "Skills" in ev or not ids or bool(ids & shown)
+        keep = [k for k in adds if still_backed(k)]
+        if keep != adds:
+            adds = keep
+            doc = {**build(jd, adds), "projects": doc["projects"]}
     page.close()
     font, margin = used or (FONT_STEPS[-1], MARGIN_STEPS[-1])
     checks = verify(path, doc, adds, font)
     return {"company": company, "path": path, "jobs": jobs, "adds": adds, "gaps": gaps, "matched": matched,
-            "projects": [p["name"] for p in doc["projects"]], "font": font, "margin": margin, "checks": checks}
+            "projects": [p["name"] for p in doc["projects"]], "dropped": dropped, "font": font, "margin": margin, "checks": checks}
 
 
 def write_report(results, outdir, date, min_score):
@@ -204,7 +222,7 @@ def write_report(results, outdir, date, min_score):
                  f"{'✅ all ' + str(len(r['checks'])) + ' passed' if ok else '❌ ' + '; '.join(c[0] for c in r['checks'] if not c[1])} |")
     for r in results:
         L += ["", f"## {r['company']}", "",
-              f"- **Project order:** {' → '.join(r['projects'])}",
+              f"- **Project order:** {' → '.join(r['projects'])}" + (f" (left out to fit one page: {', '.join(r['dropped'])})" if r['dropped'] else ""),
               f"- **Layout:** {r['font']}pt font, {r['margin']}in margins",
               f"- **Already on the resume:** {', '.join(r['matched']) or '-'}",
               f"- **Added (you have it):** " + ("; ".join(f"{ADDABLE[k]['label']} ({ADDABLE[k]['evidence']})" for k in r["adds"]) or "-"),

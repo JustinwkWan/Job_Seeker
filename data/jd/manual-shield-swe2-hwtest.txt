@@ -1,5 +1,5 @@
-Software Engineer II, Hardware Test (X-BAT)
-[Source: posting text pasted by Justin on Nov 27, 2026; not found on Shield AI's public Ashby board]
+Software Engineer I, Hardware Test - 6647
+[Source: Shield AI Ashby posting f4f24ca8 (Seattle, $35–$65/hr, first published 2026-08-25); body text says "Software Engineer II"]
 Shield AI is seeking a Software Engineer II to build software for automated production test stands that functionally test X-BAT avionics and aircraft electrical assemblies. You will develop Python applications and reusable components for test sequencing, equipment control, device communication, measurement collection, and traceable test results.
 You will independently deliver defined software components and test capabilities within an established architecture, from implementation and automated testing through hardware integration and controlled release. You will collaborate with electrical engineers and production users to resolve interface details and improve diagnostics. Senior engineers will provide architectural guidance and review for unfamiliar or higher-risk changes.
 What You'll Do

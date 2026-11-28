@@ -131,6 +131,26 @@
       "section": "Frameworks & Tools",
       "evidence": "bullet s4",
       "replaces": "AWS"
+    },
+    "embedded": {
+      "label": "Embedded Firmware (ESP32)",
+      "section": "Systems & Practices",
+      "evidence": "bullet w1 (Wearable Badminton Performance Tracker, given by Justin 2026-11-27)"
+    },
+    "rtos": {
+      "label": "Zephyr RTOS",
+      "section": "Systems & Practices",
+      "evidence": "bullet w1"
+    },
+    "device-communication": {
+      "label": "UART, I2C",
+      "section": "Systems & Practices",
+      "evidence": "bullet w2"
+    },
+    "sensors": {
+      "label": "IMU Sensors (MPU6050)",
+      "section": "Systems & Practices",
+      "evidence": "bullet w1 (accelerometer + gyroscope)"
     }
   },
   "already_listed": [

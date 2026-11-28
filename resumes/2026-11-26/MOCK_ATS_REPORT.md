@@ -22,7 +22,7 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Low Latency Computing (Starlink) (California) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Flight Software (Starship) (California) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_ScoutAI.pdf](Justin_Resume_ScoutAI.pdf) | AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027) (California) | Greenhouse | Good Match | ✅ |
-| [Justin_Resume_ScoutAI.pdf](Justin_Resume_ScoutAI.pdf) | Software Engineer, Core Systems (New Grad, 2027) (California) | Greenhouse | Good Match | ✅ |
+| [Justin_Resume_ScoutAI.pdf](Justin_Resume_ScoutAI.pdf) | Software Engineer, Core Systems (New Grad, 2027) (California) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_Sonos.pdf](Justin_Resume_Sonos.pdf) | Junior Software Development Engineer - Web (Seattle) | Workday | A | ✅ |
 | [Justin_Resume_Runpod.pdf](Justin_Resume_Runpod.pdf) | Software Engineer (Full-Stack) - Multiple Levels (Remote) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_Vestwell.pdf](Justin_Resume_Vestwell.pdf) | Associate, Software Engineer (New York) | Greenhouse | Strong Match | ✅ |
@@ -155,9 +155,9 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## SpaceX: Software Engineer, Flight Software (Starship) (California)
 
-**Greenhouse mock: Good Match** ✅ PASS · match 0.69 = skills 0.57×0.6 + title 0.75×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
-- Matched: C++, Distributed systems, Networking (TCP/IP, UDP), Performance / real-time, Testing
-- Missing: Rust, Operating systems, System design, Embedded / firmware  (full JD)
+**Greenhouse mock: Good Match** ✅ PASS · match 0.78 = skills 0.71×0.6 + title 0.75×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+- Matched: C++, Distributed systems, Networking (TCP/IP, UDP), Performance / real-time, Testing, Embedded / firmware
+- Missing: Rust, Operating systems, System design  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**
@@ -173,9 +173,9 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## Scout AI: Software Engineer, Core Systems (New Grad, 2027) (California)
 
-**Greenhouse mock: Good Match** ✅ PASS · match 0.75 = skills 0.76×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
-- Matched: Python, C++, Evals, AI-assisted development, Security, Testing
-- Missing: ROS, Embedded / firmware  (full JD)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.83 = skills 0.88×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
+- Matched: Python, C++, Evals, AI-assisted development, Security, Testing, Embedded / firmware
+- Missing: ROS  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**; **Security clearance**; **Relocation**; **Graduation window**
