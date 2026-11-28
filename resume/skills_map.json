@@ -1,33 +1,162 @@
 {
   "_note": "Which JD keywords (canonical names from RUNBOOK.md) the tailored resumes may add, and the proof that Justin has each one. 'evidence' is either a bullet on the resume or Justin's own confirmation. Anything not listed here is never added, so a true gap can't sneak onto the resume. To allow a new skill, add it here with its evidence. PyTorch/TensorFlow is held back until Justin says which one the LSTM used.",
   "addable": {
-    "javascript":  {"label": "JavaScript", "section": "Languages", "evidence": "confirmed by Justin 2026-11-27"},
-    "sql":         {"label": "SQL", "section": "Languages", "evidence": "confirmed by Justin 2026-11-27 (MySQL)"},
-    "bash":        {"label": "Bash", "section": "Languages", "evidence": "confirmed by Justin 2026-11-27"},
-    "node.js":     {"label": "Node.js", "section": "Frameworks & Tools", "evidence": "bullet i1 (Node.js property platform)"},
-    "nest.js":     {"label": "Nest.js", "section": "Frameworks & Tools", "evidence": "bullet i2"},
-    "websockets":  {"label": "WebSockets", "section": "Frameworks & Tools", "evidence": "bullet p2 (RFC 6455)"},
-    "networking":  {"label": "TCP/IP, UDP, HTTP", "section": "Systems & Practices", "evidence": "confirmed by Justin 2026-11-27; bullets p2, r2"},
-    "redis":       {"label": "Redis", "section": "Frameworks & Tools", "evidence": "bullet s2"},
-    "prometheus":  {"label": "Prometheus", "section": "Frameworks & Tools", "evidence": "bullet s3"},
-    "grafana":     {"label": "Grafana", "section": "Frameworks & Tools", "evidence": "bullet s3"},
-    "observability": {"label": "Observability (Prometheus, Grafana)", "section": "Systems & Practices", "evidence": "bullet s3"},
-    "ci-cd":       {"label": "CI/CD", "section": "Systems & Practices", "evidence": "bullet s1"},
-    "github-actions": {"label": "GitHub Actions", "section": "Frameworks & Tools", "evidence": "confirmed by Justin 2026-11-27"},
-    "testing":     {"label": "Unit Testing (pytest, Jest)", "section": "Systems & Practices", "evidence": "confirmed by Justin 2026-11-27"},
-    "code-review": {"label": "Code Review", "section": "Systems & Practices", "evidence": "bullet i5"},
-    "distributed-systems": {"label": "Distributed Systems", "section": "Systems & Practices", "evidence": "bullets s1, s2"},
-    "concurrency": {"label": "Multithreading & Concurrency", "section": "Systems & Practices", "evidence": "bullet p1"},
-    "security":    {"label": "Network Security", "section": "Systems & Practices", "evidence": "AI Network Security Agent (a1); bullet r1"},
-    "data-structures-algorithms": {"label": "Data Structures & Algorithms", "section": "Systems & Practices", "evidence": "bullet t1 (Data Structures TA)"},
-    "llm":         {"label": "LLMs", "section": "AI & ML", "evidence": "bullets p3, a3"},
-    "agents":      {"label": "AI Agents (ReAct)", "section": "AI & ML", "evidence": "bullet a1"},
-    "evals":       {"label": "LLM Evaluation (LLM-as-judge)", "section": "AI & ML", "evidence": "bullet a3"},
-    "vector-db":   {"label": "Vector Databases", "section": "AI & ML", "evidence": "ChromaDB in Skills"},
-    "ai-assisted-dev": {"label": "AI-Assisted Development (Claude Code)", "section": "AI & ML", "evidence": "agents.md / skills.md in Skills"},
-    "rest-apis":   {"label": "RESTful APIs", "section": "Frameworks & Tools", "evidence": "already in Skills"},
-    "aws":         {"label": "AWS (EKS)", "section": "Frameworks & Tools", "evidence": "bullet s4", "replaces": "AWS"}
+    "javascript": {
+      "label": "JavaScript",
+      "section": "Languages",
+      "evidence": "confirmed by Justin 2026-11-27"
+    },
+    "sql": {
+      "label": "SQL",
+      "section": "Languages",
+      "evidence": "confirmed by Justin 2026-11-27 (MySQL)"
+    },
+    "bash": {
+      "label": "Bash",
+      "section": "Languages",
+      "evidence": "confirmed by Justin 2026-11-27"
+    },
+    "node.js": {
+      "label": "Node.js",
+      "section": "Frameworks & Tools",
+      "evidence": "bullet i1 (Node.js property platform)"
+    },
+    "nest.js": {
+      "label": "Nest.js",
+      "section": "Frameworks & Tools",
+      "evidence": "bullet i2"
+    },
+    "websockets": {
+      "label": "WebSockets",
+      "section": "Frameworks & Tools",
+      "evidence": "bullet p2 (RFC 6455)"
+    },
+    "networking": {
+      "label": "TCP/IP, UDP, HTTP",
+      "section": "Systems & Practices",
+      "evidence": "confirmed by Justin 2026-11-27; bullets p2, r2"
+    },
+    "redis": {
+      "label": "Redis",
+      "section": "Frameworks & Tools",
+      "evidence": "bullet s2"
+    },
+    "prometheus": {
+      "label": "Prometheus",
+      "section": "Frameworks & Tools",
+      "evidence": "bullet s3"
+    },
+    "grafana": {
+      "label": "Grafana",
+      "section": "Frameworks & Tools",
+      "evidence": "bullet s3"
+    },
+    "observability": {
+      "label": "Observability (Prometheus, Grafana)",
+      "section": "Systems & Practices",
+      "evidence": "bullet s3"
+    },
+    "ci-cd": {
+      "label": "CI/CD",
+      "section": "Systems & Practices",
+      "evidence": "bullet s1"
+    },
+    "github-actions": {
+      "label": "GitHub Actions",
+      "section": "Frameworks & Tools",
+      "evidence": "confirmed by Justin 2026-11-27"
+    },
+    "testing": {
+      "label": "Unit Testing (pytest, Jest)",
+      "section": "Systems & Practices",
+      "evidence": "confirmed by Justin 2026-11-27"
+    },
+    "code-review": {
+      "label": "Code Review",
+      "section": "Systems & Practices",
+      "evidence": "bullet i5"
+    },
+    "distributed-systems": {
+      "label": "Distributed Systems",
+      "section": "Systems & Practices",
+      "evidence": "bullets s1, s2"
+    },
+    "concurrency": {
+      "label": "Multithreading & Concurrency",
+      "section": "Systems & Practices",
+      "evidence": "bullet p1"
+    },
+    "security": {
+      "label": "Network Security",
+      "section": "Systems & Practices",
+      "evidence": "AI Network Security Agent (a1); bullet r1"
+    },
+    "data-structures-algorithms": {
+      "label": "Data Structures & Algorithms",
+      "section": "Systems & Practices",
+      "evidence": "bullet t1 (Data Structures TA)"
+    },
+    "llm": {
+      "label": "LLMs",
+      "section": "AI & ML",
+      "evidence": "bullets p3, a3"
+    },
+    "agents": {
+      "label": "AI Agents (ReAct)",
+      "section": "AI & ML",
+      "evidence": "bullet a1"
+    },
+    "evals": {
+      "label": "LLM Evaluation (LLM-as-judge)",
+      "section": "AI & ML",
+      "evidence": "bullet a3"
+    },
+    "vector-db": {
+      "label": "Vector Databases",
+      "section": "AI & ML",
+      "evidence": "ChromaDB in Skills"
+    },
+    "ai-assisted-dev": {
+      "label": "AI-Assisted Development (Claude Code)",
+      "section": "AI & ML",
+      "evidence": "agents.md / skills.md in Skills"
+    },
+    "rest-apis": {
+      "label": "RESTful APIs",
+      "section": "Frameworks & Tools",
+      "evidence": "already in Skills"
+    },
+    "aws": {
+      "label": "AWS (EKS)",
+      "section": "Frameworks & Tools",
+      "evidence": "bullet s4",
+      "replaces": "AWS"
+    }
   },
-  "already_listed": ["python", "java", "typescript", "html", "css", "c++", "c", "react", "docker", "mysql", "linux", "agile", "kubernetes", "rag", "mcp", "claude-api", "langgraph"],
-  "section_order": ["Languages", "AI & ML", "Frameworks & Tools", "Systems & Practices"]
+  "already_listed": [
+    "python",
+    "java",
+    "typescript",
+    "html",
+    "css",
+    "c++",
+    "c",
+    "react",
+    "docker",
+    "mysql",
+    "linux",
+    "agile",
+    "kubernetes",
+    "rag",
+    "mcp",
+    "claude-api",
+    "langgraph",
+    "git"
+  ],
+  "section_order": [
+    "Languages",
+    "AI & ML",
+    "Frameworks & Tools",
+    "Systems & Practices"
+  ]
 }

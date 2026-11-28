@@ -356,8 +356,8 @@
     "ci-cd": {
       "p": [
         "\\bci\\s*/\\s*cd\\b",
-        "continuous integration",
-        "continuous (delivery|deployment)",
+        "continuous[- ]integration",
+        "continuous[- ](delivery|deployment)",
         "\\bjenkins\\b"
       ],
       "display": "CI/CD"
@@ -647,6 +647,73 @@
       ],
       "cs": true,
       "display": "ROS"
+    },
+    "embedded": {
+      "p": [
+        "\\bembedded\\b",
+        "\\bfirmware\\b",
+        "microcontroller",
+        "\\barduino\\b",
+        "\\besp32\\b",
+        "register-level",
+        "\\bfpga"
+      ],
+      "display": "Embedded / firmware"
+    },
+    "hardware-test": {
+      "p": [
+        "hardware[- ](test|integrat\\w*|in[- ]the[- ]loop)",
+        "\\bHIL\\b",
+        "test (stands?|fixtures?|sequenc\\w*)",
+        "\\binstruments?\\b",
+        "instrument[- ]control",
+        "\\binstrumentation\\b",
+        "units? under test"
+      ],
+      "display": "Hardware test / instrumentation"
+    },
+    "device-communication": {
+      "p": [
+        "device communication",
+        "\\bserial\\b",
+        "\\buart\\b",
+        "rs-?232",
+        "\\bi2c\\b",
+        "\\bspi\\b",
+        "\\bbluetooth\\b",
+        "\\bble\\b",
+        "\\bcan bus\\b"
+      ],
+      "display": "Device communication (serial/BLE/I2C)"
+    },
+    "sensors": {
+      "p": [
+        "\\bsensors?\\b",
+        "\\bimu\\b",
+        "accelerometer",
+        "gyroscope",
+        "data[- ]acquisition",
+        "\\bdaq\\b",
+        "measurement collection"
+      ],
+      "display": "Sensors / data acquisition"
+    },
+    "debugging": {
+      "p": [
+        "\\bdebugging\\b",
+        "exception handling",
+        "root[- ]cause",
+        "diagnos\\w+ failures?"
+      ],
+      "display": "Debugging / failure diagnosis"
+    },
+    "configuration-management": {
+      "p": [
+        "configuration[- ](management|control)",
+        "serial-number tracking",
+        "version control"
+      ],
+      "display": "Configuration management"
     }
   }
 }

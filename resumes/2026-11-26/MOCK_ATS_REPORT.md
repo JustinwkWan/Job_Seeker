@@ -22,7 +22,7 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Low Latency Computing (Starlink) (California) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Flight Software (Starship) (California) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_ScoutAI.pdf](Justin_Resume_ScoutAI.pdf) | AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027) (California) | Greenhouse | Good Match | ✅ |
-| [Justin_Resume_ScoutAI.pdf](Justin_Resume_ScoutAI.pdf) | Software Engineer, Core Systems (New Grad, 2027) (California) | Greenhouse | Strong Match | ✅ |
+| [Justin_Resume_ScoutAI.pdf](Justin_Resume_ScoutAI.pdf) | Software Engineer, Core Systems (New Grad, 2027) (California) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_Sonos.pdf](Justin_Resume_Sonos.pdf) | Junior Software Development Engineer - Web (Seattle) | Workday | A | ✅ |
 | [Justin_Resume_Runpod.pdf](Justin_Resume_Runpod.pdf) | Software Engineer (Full-Stack) - Multiple Levels (Remote) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_Vestwell.pdf](Justin_Resume_Vestwell.pdf) | Associate, Software Engineer (New York) | Greenhouse | Strong Match | ✅ |
@@ -31,9 +31,9 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## XPENG Motors: Software Engineer - Computing Platform (New Graduate) (California)
 
-**Greenhouse mock: Good Match** ✅ PASS · match 0.71 = skills 0.68×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Good Match** ✅ PASS · match 0.68 = skills 0.64×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
 - Matched: Python, Java, C++, SQL, REST APIs, Docker / containers, Kubernetes, Linux, Observability / monitoring, LLMs, RAG, AI agents, MCP, Evals, AI-assisted development, Distributed systems, Data structures & algorithms, Networking (TCP/IP, UDP), Performance / real-time, Testing, Code review
-- Missing: Go, Kafka, Spark, Flink, Ray, Parquet, Iceberg, Embeddings, PyTorch, Inference / serving, Operating systems  (full JD)
+- Missing: Go, Kafka, Spark, Flink, Ray, Parquet, Iceberg, Embeddings, PyTorch, Inference / serving, Operating systems, Sensors / data acquisition, Debugging / failure diagnosis, Configuration management  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 
@@ -48,116 +48,116 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## CodeRabbit: Software Engineer - New Grad (California)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.95 = skills 0.91×0.6 + title 1.00×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.91 = skills 0.84×0.6 + title 1.00×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
 - Matched: TypeScript, Node.js, REST APIs, AWS, Docker / containers, Kubernetes, CI/CD, Git, Observability / monitoring, Distributed systems, Testing, Code review
-- Missing: GCP  (full JD)
+- Missing: GCP, Configuration management  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 
 ## SpaceX: Software Engineer, C++ (Starlink) (Seattle)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 1.00 = skills 1.00×0.6 + title 1.00×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.97 = skills 0.95×0.6 + title 1.00×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
 - Matched: C++, C, CI/CD, Distributed systems, Networking (TCP/IP, UDP), Security, Performance / real-time, Testing, Code review
-- Missing: -  (full JD)
+- Missing: Hardware test / instrumentation  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**
 
 ## SpaceX: Software Engineer, Starlink Network (Seattle)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.93 = skills 1.00×0.6 + title 0.67×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.90 = skills 0.95×0.6 + title 0.67×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
 - Matched: C++, C, CI/CD, Distributed systems, Networking (TCP/IP, UDP), Security, Performance / real-time, Testing, Code review
-- Missing: -  (full JD)
+- Missing: Hardware test / instrumentation  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**
 
 ## SpaceX: Network Software Integration Engineer (Starlink) (Seattle)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.84 = skills 0.91×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.82 = skills 0.87×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
 - Matched: Python, C++, Bash / shell, Docker / containers, Kubernetes, CI/CD, Linux, Networking (TCP/IP, UDP), Testing, Code review
-- Missing: Operating systems  (full JD)
+- Missing: Operating systems, Hardware test / instrumentation  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**
 
 ## SpaceX: Software Engineer, C++ (Starlink) (California)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 1.00 = skills 1.00×0.6 + title 1.00×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.97 = skills 0.95×0.6 + title 1.00×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
 - Matched: C++, C, CI/CD, Distributed systems, Networking (TCP/IP, UDP), Security, Performance / real-time, Testing, Code review
-- Missing: -  (full JD)
+- Missing: Hardware test / instrumentation  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**
 
 ## SpaceX: Software Engineer, Starlink Network (California)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.93 = skills 1.00×0.6 + title 0.67×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.90 = skills 0.95×0.6 + title 0.67×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
 - Matched: C++, C, CI/CD, Distributed systems, Networking (TCP/IP, UDP), Security, Performance / real-time, Testing, Code review
-- Missing: -  (full JD)
+- Missing: Hardware test / instrumentation  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**
 
 ## SpaceX: Software Engineer, Beam Planning (Starlink) (Seattle)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.90 = skills 1.00×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.86 = skills 0.93×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
 - Matched: C++, C, Distributed systems, Performance / real-time, Testing, Code review
-- Missing: -  (full JD)
+- Missing: Hardware test / instrumentation  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**
 
 ## SpaceX: Software Engineer, High Performance Computing (Starlink) (Seattle)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.88 = skills 1.00×0.6 + title 0.40×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.84 = skills 0.93×0.6 + title 0.40×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
 - Matched: C++, C, Distributed systems, Performance / real-time, Testing, Code review
-- Missing: -  (full JD)
+- Missing: Hardware test / instrumentation  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**
 
 ## SpaceX: Software Engineer, Low Latency Computing (Starlink) (Seattle)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.88 = skills 1.00×0.6 + title 0.40×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.84 = skills 0.93×0.6 + title 0.40×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
 - Matched: C++, C, Distributed systems, Performance / real-time, Testing, Code review
-- Missing: -  (full JD)
+- Missing: Hardware test / instrumentation  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**
 
 ## SpaceX: Software Engineer, Beam Planning (Starlink) (California)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.90 = skills 1.00×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.86 = skills 0.93×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
 - Matched: C++, C, Distributed systems, Performance / real-time, Testing, Code review
-- Missing: -  (full JD)
+- Missing: Hardware test / instrumentation  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**
 
 ## SpaceX: Software Engineer, High Performance Computing (Starlink) (California)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.88 = skills 1.00×0.6 + title 0.40×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.84 = skills 0.93×0.6 + title 0.40×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
 - Matched: C++, C, Distributed systems, Performance / real-time, Testing, Code review
-- Missing: -  (full JD)
+- Missing: Hardware test / instrumentation  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**
 
 ## SpaceX: Software Engineer, Low Latency Computing (Starlink) (California)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.88 = skills 1.00×0.6 + title 0.40×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.84 = skills 0.93×0.6 + title 0.40×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
 - Matched: C++, C, Distributed systems, Performance / real-time, Testing, Code review
-- Missing: -  (full JD)
+- Missing: Hardware test / instrumentation  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**
 
 ## SpaceX: Software Engineer, Flight Software (Starship) (California)
 
-**Greenhouse mock: Good Match** ✅ PASS · match 0.75 = skills 0.67×0.6 + title 0.75×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Good Match** ✅ PASS · match 0.69 = skills 0.57×0.6 + title 0.75×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
 - Matched: C++, Distributed systems, Networking (TCP/IP, UDP), Performance / real-time, Testing
-- Missing: Rust, Operating systems, System design  (full JD)
+- Missing: Rust, Operating systems, System design, Embedded / firmware  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**
@@ -173,9 +173,9 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## Scout AI: Software Engineer, Core Systems (New Grad, 2027) (California)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.82 = skills 0.86×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Good Match** ✅ PASS · match 0.75 = skills 0.76×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
 - Matched: Python, C++, Evals, AI-assisted development, Security, Testing
-- Missing: ROS  (full JD)
+- Missing: ROS, Embedded / firmware  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**; **Security clearance**; **Relocation**; **Graduation window**
@@ -199,9 +199,9 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## Runpod: Software Engineer (Full-Stack) - Multiple Levels (Remote)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.90 = skills 0.83×0.6 + title 1.00×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.87 = skills 0.79×0.6 + title 1.00×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
 - Matched: Python, TypeScript, JavaScript, HTML, CSS, React, Node.js, REST APIs, Docker / containers, CI/CD, Git, Distributed systems, Testing, Code review
-- Missing: Go, FastAPI  (full JD)
+- Missing: Go, FastAPI, Configuration management  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **Visa sponsorship**
