@@ -701,7 +701,6 @@
     "debugging": {
       "p": [
         "\\bdebugging\\b",
-        "exception handling",
         "root[- ]cause",
         "diagnos\\w+ failures?"
       ],
@@ -723,6 +722,18 @@
         "real[- ]time operating system"
       ],
       "display": "RTOS"
+    },
+    "error-handling": {
+      "p": [
+        "error handling",
+        "exception handling",
+        "(communication|connection) (errors?|failures?)",
+        "dropped connections?",
+        "unexpected responses",
+        "fault (tolerance|recovery)",
+        "recovery behavior"
+      ],
+      "display": "Error handling / fault recovery"
     }
   }
 }

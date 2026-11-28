@@ -143,14 +143,19 @@
       "evidence": "bullet w1"
     },
     "device-communication": {
-      "label": "UART, I2C",
+      "label": "Bluetooth Low Energy (BLE), UART, I2C",
       "section": "Systems & Practices",
-      "evidence": "bullet w2"
+      "evidence": "bullets w2, w3"
     },
     "sensors": {
       "label": "IMU Sensors (MPU6050)",
       "section": "Systems & Practices",
       "evidence": "bullet w1 (accelerometer + gyroscope)"
+    },
+    "error-handling": {
+      "label": "Error Handling & Fault Recovery",
+      "section": "Systems & Practices",
+      "evidence": "bullet w3 (dropped BLE connections), given by Justin 2026-11-27"
     }
   },
   "already_listed": [

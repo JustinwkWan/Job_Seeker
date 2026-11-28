@@ -10,8 +10,8 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## Shield AI: Software Engineer I, Hardware Test - 6647 (body says Software Engineer II) (Seattle)
 
-**Greenhouse mock: Good Match** ✅ PASS · match 0.74 = skills 0.73×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
-- Matched: Python, C++, C, Bash / shell, Git, Linux, Networking (TCP/IP, UDP), Testing, Code review, Embedded / firmware, Device communication (serial/BLE/I2C), Sensors / data acquisition
+**Greenhouse mock: Good Match** ✅ PASS · match 0.75 = skills 0.76×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
+- Matched: Python, C++, C, Bash / shell, Git, Linux, Networking (TCP/IP, UDP), Testing, Code review, Embedded / firmware, Device communication (serial/BLE/I2C), Sensors / data acquisition, Error handling / fault recovery
 - Missing: CI/CD, Hardware test / instrumentation, Debugging / failure diagnosis, Configuration management  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it

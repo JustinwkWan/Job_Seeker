@@ -200,14 +200,15 @@
         "rtos",
         "sensors",
         "device-communication",
+        "error-handling",
         "performance",
         "hardware-test"
       ],
-      "dates": "",
+      "dates": "January 2026 – June 2026",
       "bullets": [
         {
           "id": "w1",
-          "text": "Developed embedded firmware using the ESP32 and Zephyr RTOS for a wearable device using an MPU6050 to collect accelerometer and gyroscope data for player analytics"
+          "text": "Developed embedded firmware in C++ using the ESP32 and Zephyr RTOS for a wearable that uses an MPU6050 accelerometer and gyroscope to measure swing speed, identify the most common swing types, and track player statistics"
         },
         {
           "id": "w2",
@@ -215,6 +216,10 @@
         },
         {
           "id": "w3",
+          "text": "Streamed sensor data over Bluetooth Low Energy (BLE), implementing error handling for communication failures and dropped connections"
+        },
+        {
+          "id": "w4",
           "text": "Optimized power consumption using deep sleep and adaptive sensor polling, extending battery life"
         }
       ]

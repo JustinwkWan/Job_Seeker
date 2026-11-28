@@ -5,7 +5,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Resume | Job | Master | Tailored | Change | Still missing (true gaps) |
 |---|---|---|---|---|---|
 | [Justin_Resume_XPENGMotors.pdf](Justin_Resume_XPENGMotors.pdf) | Software Engineer - Computing Platform (New Graduate) (California) | 74 | **83** | +9 | Go, Kafka, Spark, Flink, Ray, Parquet, Iceberg, Embeddings, PyTorch, Inference / serving, Operating systems, Debugging / failure diagnosis, Configuration management · ⚠️ addable but missing: Sensors / data acquisition |
-| [Justin_Resume_ParallelWebSystems.pdf](Justin_Resume_ParallelWebSystems.pdf) | Early Career Software Engineer - Developer Experience (California) | 98 | **100** | +2 | - |
+| [Justin_Resume_ParallelWebSystems.pdf](Justin_Resume_ParallelWebSystems.pdf) | Early Career Software Engineer - Developer Experience (California) | 98 | **98** | +0 | - |
 | [Justin_Resume_CodeRabbit.pdf](Justin_Resume_CodeRabbit.pdf) | Software Engineer - New Grad (California) | 85 | **93** | +8 | GCP, Configuration management |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, C++ (Starlink) (Seattle) | 82 | **91** | +9 | Hardware test / instrumentation |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Starlink Network (Seattle) | 82 | **91** | +9 | Hardware test / instrumentation |
@@ -14,10 +14,10 @@ Each tailored resume is scored against its job's own description and compared wi
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Starlink Network (California) | 82 | **91** | +9 | Hardware test / instrumentation |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Beam Planning (Starlink) (Seattle) | 77 | **85** | +8 | Hardware test / instrumentation |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, High Performance Computing (Starlink) (Seattle) | 78 | **88** | +10 | Hardware test / instrumentation |
-| [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Low Latency Computing (Starlink) (Seattle) | 80 | **88** | +8 | Hardware test / instrumentation |
+| [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Low Latency Computing (Starlink) (Seattle) | 80 | **89** | +9 | Hardware test / instrumentation |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Beam Planning (Starlink) (California) | 77 | **85** | +8 | Hardware test / instrumentation |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, High Performance Computing (Starlink) (California) | 78 | **88** | +10 | Hardware test / instrumentation |
-| [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Low Latency Computing (Starlink) (California) | 80 | **88** | +8 | Hardware test / instrumentation |
+| [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Low Latency Computing (Starlink) (California) | 80 | **89** | +9 | Hardware test / instrumentation |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Flight Software (Starship) (California) | 62 | **77** | +15 | Rust, Operating systems, System design |
 | [Justin_Resume_ScoutAI.pdf](Justin_Resume_ScoutAI.pdf) | AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027) (California) | 79 | **86** | +7 | Prompt engineering, Fine-tuning, PyTorch, ROS |
 | [Justin_Resume_ScoutAI.pdf](Justin_Resume_ScoutAI.pdf) | Software Engineer, Core Systems (New Grad, 2027) (California) | 77 | **93** | +16 | ROS |
@@ -46,16 +46,16 @@ Each tailored resume is scored against its job's own description and compared wi
 
 ## Parallel Web Systems: Early Career Software Engineer - Developer Experience (California)
 
-**ATS score: 100/100** (tailored) · based on full JD
+**ATS score: 98/100** (tailored) · based on full JD
 
 | Part | Score | Detail |
 |---|---|---|
 | Hard-skill match | 45.0/45 | 2/2 keywords |
 | Skills placement | 10.0/10 | 0 matched keywords only in bullets |
-| Job title | 10/10 | all 4 title words found |
+| Job title | 8/10 | 3/4 title words (developer missing) |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (554 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (496 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** AI agents, REST APIs
 - **Missing:** -
@@ -71,7 +71,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 10/10 | all 2 title words found |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (572 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (514 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** TypeScript (req), Node.js (req), AWS (req), Docker / containers (req), Kubernetes (req), CI/CD (req), Git (req), Observability / monitoring (req), Testing (req), Code review (req), REST APIs, Distributed systems
 - **Missing:** GCP (req), Configuration management (req)
@@ -87,7 +87,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 8/10 | 3/4 title words (starlink missing) |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (507 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (539 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** C++ (req), C (req), Networking (TCP/IP, UDP), Performance / real-time, Distributed systems, Security, CI/CD, Testing, Code review
 - **Missing:** Hardware test / instrumentation
@@ -104,7 +104,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 8/10 | 3/4 title words (starlink missing) |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (507 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (539 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** C++ (req), C (req), Networking (TCP/IP, UDP), Performance / real-time, Distributed systems, Security, CI/CD, Testing, Code review
 - **Missing:** Hardware test / instrumentation
@@ -121,7 +121,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 6/10 | 3/5 title words (integration, starlink missing) |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (507 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (539 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** Python (req), C++ (req), Bash / shell, Docker / containers, Kubernetes, Linux, Networking (TCP/IP, UDP), Testing, CI/CD, Code review
 - **Missing:** Operating systems, Hardware test / instrumentation
@@ -137,7 +137,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 8/10 | 3/4 title words (starlink missing) |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (507 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (539 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** C++ (req), C (req), Networking (TCP/IP, UDP), Performance / real-time, Distributed systems, Security, CI/CD, Testing, Code review
 - **Missing:** Hardware test / instrumentation
@@ -154,7 +154,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 8/10 | 3/4 title words (starlink missing) |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (507 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (539 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** C++ (req), C (req), Networking (TCP/IP, UDP), Performance / real-time, Distributed systems, Security, CI/CD, Testing, Code review
 - **Missing:** Hardware test / instrumentation
@@ -171,7 +171,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 4/10 | 2/5 title words (beam, planning, starlink missing) |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (507 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (539 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** C++ (req), C (req), Performance / real-time, Distributed systems, Testing, Code review
 - **Missing:** Hardware test / instrumentation
@@ -188,7 +188,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 7/10 | 4/6 title words (high, starlink missing) |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (507 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (539 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** C++ (req), C (req), Performance / real-time, Distributed systems, Testing, Code review
 - **Missing:** Hardware test / instrumentation
@@ -196,16 +196,16 @@ Each tailored resume is scored against its job's own description and compared wi
 
 ## SpaceX: Software Engineer, Low Latency Computing (Starlink) (Seattle)
 
-**ATS score: 88/100** (tailored) · based on full JD
+**ATS score: 89/100** (tailored) · based on full JD
 
 | Part | Score | Detail |
 |---|---|---|
 | Hard-skill match | 41.7/45 | 6/7 keywords |
 | Skills placement | 8.3/10 | 1 matched keywords only in bullets |
-| Job title | 7/10 | 4/6 title words (low, starlink missing) |
+| Job title | 8/10 | 5/6 title words (starlink missing) |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (507 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (539 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** C++ (req), C (req), Performance / real-time, Distributed systems, Testing, Code review
 - **Missing:** Hardware test / instrumentation
@@ -222,7 +222,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 4/10 | 2/5 title words (beam, planning, starlink missing) |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (507 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (539 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** C++ (req), C (req), Performance / real-time, Distributed systems, Testing, Code review
 - **Missing:** Hardware test / instrumentation
@@ -239,7 +239,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 7/10 | 4/6 title words (high, starlink missing) |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (507 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (539 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** C++ (req), C (req), Performance / real-time, Distributed systems, Testing, Code review
 - **Missing:** Hardware test / instrumentation
@@ -247,16 +247,16 @@ Each tailored resume is scored against its job's own description and compared wi
 
 ## SpaceX: Software Engineer, Low Latency Computing (Starlink) (California)
 
-**ATS score: 88/100** (tailored) · based on full JD
+**ATS score: 89/100** (tailored) · based on full JD
 
 | Part | Score | Detail |
 |---|---|---|
 | Hard-skill match | 41.7/45 | 6/7 keywords |
 | Skills placement | 8.3/10 | 1 matched keywords only in bullets |
-| Job title | 7/10 | 4/6 title words (low, starlink missing) |
+| Job title | 8/10 | 5/6 title words (starlink missing) |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (507 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (539 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** C++ (req), C (req), Performance / real-time, Distributed systems, Testing, Code review
 - **Missing:** Hardware test / instrumentation
@@ -273,7 +273,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 6/10 | 3/5 title words (flight, starship missing) |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (507 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (539 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** C++, Distributed systems, Performance / real-time, Embedded / firmware, Networking (TCP/IP, UDP), Testing
 - **Missing:** Rust, Operating systems, System design
@@ -290,7 +290,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 10/10 | all 6 title words found |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (487 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (519 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** AI agents (req), Python (req), Security (req), Evals, REST APIs, LLMs, AI-assisted development
 - **Missing:** Fine-tuning (req), PyTorch, ROS, Prompt engineering
@@ -306,7 +306,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 8/10 | 3/4 title words (core missing) |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (487 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (519 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** C++ (req), Python (req), Security (req), Embedded / firmware, Evals, AI-assisted development, Testing
 - **Missing:** ROS
@@ -322,7 +322,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 10/10 | all 4 title words found |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | 0+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (558 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (521 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** JavaScript (req), HTML (req), CSS (req), TypeScript, React, Observability / monitoring, Code review
 - **Missing:** Angular, Vue, Hardware test / instrumentation
@@ -338,7 +338,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 5/10 | 2/4 title words (full, stack missing) |
 | Education | 10/10 | requires not stated |
 | Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (563 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (505 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** TypeScript (req), JavaScript (req), HTML (req), CSS (req), React (req), Node.js (req), Docker / containers, Git, Distributed systems, Python, REST APIs, CI/CD, Testing, Code review
 - **Missing:** Go (req), FastAPI (req), Configuration management
@@ -354,7 +354,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 10/10 | all 2 title words found |
 | Education | 10/10 | requires not stated |
 | Experience | 10/10 | 0+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (572 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (514 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** AI agents (req), Testing (req), SQL (req), React (req), REST APIs (req), AWS (req), CI/CD (req), AI-assisted development (req), Security (req), Code review (req)
 - **Missing:** C# / .NET (req), Angular (req)
@@ -370,7 +370,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 5/10 | 2/4 title words (full, stack missing) |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | 1+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (568 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (510 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** AI-assisted development (req), Python (req), Java (req), TypeScript (req), JavaScript (req), Claude (req), Testing (req), AWS, AI agents, REST APIs, Code review
 - **Missing:** Go (req), Iceberg
@@ -386,7 +386,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 10/10 | all 3 title words found |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (564 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (506 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** REST APIs (req), Testing (req), Python (req), Java (req), JavaScript (req), AWS (req), Docker / containers (req), Kubernetes (req), CI/CD (req), Security (req), Code review (req), Agile (req)
 - **Missing:** GCP (req), Azure (req), Selenium (req), JUnit / TestNG (req)

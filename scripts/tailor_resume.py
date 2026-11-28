@@ -27,7 +27,7 @@ TECH_EXTRAS = {
     "poker": {"websockets": "WebSockets", "networking": "TCP/IP", "concurrency": "Multithreading"},
     "agent": {"agents": "ReAct Agents", "evals": "LLM-as-judge"},
     "sim": {"kubernetes": "Kubernetes", "prometheus": "Prometheus", "ci-cd": "CI/CD", "observability": "Prometheus"},
-    "badminton": {"embedded": "ESP32", "rtos": "Zephyr", "device-communication": "I2C/UART", "sensors": "MPU6050 IMU"},
+    "badminton": {"embedded": "ESP32", "device-communication": "BLE", "rtos": "Zephyr", "sensors": "MPU6050 IMU"},
 }
 MIN_PROJECTS = 3   # if everything won't fit on one page, drop the least relevant project, never below this
 FONT_STEPS = [10.5, 10.25, 10.0, 9.75, 9.5]          # never below 9.5pt
