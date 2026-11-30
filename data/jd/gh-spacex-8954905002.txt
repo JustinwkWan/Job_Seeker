@@ -1,0 +1,87 @@
+GTM Applications Engineer
+  SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+
+ SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.
+
+  GTM APPLICATIONS ENGINEER 
+
+ SpaceXSI's go-to-market org is growing fast, and the software that runs it has to keep up. GTM Apps sits inside Revenue Operations and builds the internal products our Sales, Customer Success, Field Engineering, and RevOps teams use every day for account intelligence, forecasting, pricing, and more. We also enable other teams to build apps for themselves via enablement and maintaining shared infrastructure. As a GTM Applications Engineer, you'll own product surfaces end-to-end by talking to users, shipping full-stack applications, keeping production apps healthy, and raising the bar on reliability and UX.
+
+  RESPONSIBILITIES: 
+
+ 
+ Design, build, and ship full-stack features for GTM Apps (TypeScript / Next.js and our shared internal stack), from idea through production
+
+ Enable our world-class sales team to exceed their ambitious goals with world-class software; own a product surface and drive its roadmap (e.g. account intelligence, pricing, forecasting, our internal data API, etc)
+
+ Partner closely with RevOps, Data Engineering, and field teams to turn messy operational processes into durable software
+
+ Improve the reliability, performance, and user experience for critical software our GTM teams depend on for daily work
+
+ Build and maintain shared infrastructure other GTM builders can use (e.g. APIs, UI libraries, authentication frameworks, etc)
+
+ Triage and fix issues in our app suite and use that feedback as an input signal for your roadmap; use AI tooling aggressively in your own workflow and, where it helps users, in the products you ship
+
+ 
+  BASIC QUALIFICATIONS: 
+
+ 
+ Bachelor's degree in computer science, engineering, math, or scientific discipline; OR 2+ years of professional experience building software in lieu of a degree
+
+ Experience in full stack development
+
+ 
+  PREFERRED SKILLS AND EXPERIENCE: 
+
+ 
+ Programming experience in Python, C#.NET, Go, Scala, Java, or similar object-oriented language
+
+ 1+ years of rigorous experience building single page web applications
+
+ Experience with version control, continuous integration, and continuous delivery concepts
+
+ Expertise in designing software systems
+
+ Deep understanding of testing, continuous integration, build, deployment & monitoring
+
+ Expertise in profiling and improving application performance
+
+ Experience with build systems (Make, Bazel/Pants/Buck, Gradle) and package management tools (pip, npm)
+
+ Experience with UNIX-like operating systems and tools like Terraform, Ansible, Puppet for managing them
+
+ Experience working with in-stream data processing using Apache Kafka, RabbitMQ, ActiveMQ, or similar technologies
+
+ Production experience with Docker and Kubernetes
+
+ Front-end experience in Angular, React, or similar JavaScript framework
+
+ Database experience with PostgreSQL, SQL Server, or similar database technologies
+
+ 
+  ADDITIONAL REQUIREMENTS: 
+
+ 
+ Onsite role: must be able to work in person at the San Francisco or New York office
+
+ 
+  COMPENSATION AND BENEFITS: 
+
+ The annual compensation range for this role is listed below.
+
+  Annual Salary: 
+$240,000 - $325,000 USD
+
+ Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.
+
+ Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.
+   ITAR REQUIREMENTS: 
+
+ 
+ To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR  here .  
+
+ 
+ SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+ Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to  EEOCompliance@spacex.com  .  
+
