@@ -134,6 +134,12 @@
     "disability_status": "Voluntary disability self-ID (Workday and most US forms, form CC-305): Yes / No / I don't wish to answer?",
     "pronouns": "Some forms ask for pronouns (optional). Answer or leave blank?",
     "sexual_orientation_transgender": "Some forms (Workday, Ashby) ask optional LGBTQ+ self-ID questions. Answer or decline?",
-    "workday_account_email_password": "Workday needs a separate account per company. Justin creates or signs in himself; confirm he wants to use justinwan777@gmail.com for these accounts."
+    "workday_account_email_password": "Workday needs a separate account per company. Justin creates or signs in himself; confirm he wants to use justinwan777@gmail.com for these accounts.",
+    "legal_name": "Full legal name as on ID (Rubrik asks 'What is your Legal Name?'). Is it exactly 'Justin Wan', or does it include a middle or other name?",
+    "home_zip_code": "Home ZIP code (Rubrik requires it).",
+    "current_job_title_and_employer": "Current job title and employer (Rubrik requires both). Since graduating in June 2026, what should go here: e.g. 'Recent graduate' / 'N/A', or something else?",
+    "relatives_at_company": "Do you have family members or relatives working (now or previously) at the company? (XPENG asks; answer may differ per company, but usually No)",
+    "asian_subgroup": "Some forms split Asian into East Asian / South Asian / Southeast Asian (Rubrik). Which one?",
+    "nda_and_privacy_acknowledgments": "Some forms require you to type your name to agree to an NDA or acknowledge a privacy notice (Rubrik). Claude leaves these for you to complete yourself."
   }
 }
