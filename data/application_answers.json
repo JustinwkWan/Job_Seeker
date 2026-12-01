@@ -21,7 +21,8 @@
     "graduation_on_resume": "No. Justin wants the graduation date kept OFF the resume; enter it only in form fields that ask for it.",
     "sat": "1450",
     "act": "None (did not take the ACT)",
-    "source": "Stated by Justin 2026-11-30"
+    "source": "Stated by Justin 2026-11-30",
+    "gre": "Did not take"
   },
   "history": {
     "ever_worked_for_government": "No",
@@ -37,7 +38,10 @@
     "salary_expectation": "Open / negotiable",
     "how_did_you_hear": "LinkedIn",
     "source": "Stated by Justin 2026-11-30",
-    "cover_letter_location_line": "Always state he is willing to work from anywhere (stated by Justin 2026-11-30)"
+    "cover_letter_location_line": "Always state he is willing to work from anywhere (stated by Justin 2026-11-30)",
+    "active_security_clearance": "None (willing to obtain one)",
+    "can_perform_essential_functions": "Yes",
+    "source_2026_11_30_b": "gre, active_security_clearance, can_perform_essential_functions stated by Justin 2026-11-30"
   },
   "voluntary_self_identification": "PRIVATE: see project doc claude/application-answers.md",
   "experience_for_questions": {
