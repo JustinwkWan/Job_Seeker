@@ -1,0 +1,56 @@
+{
+  "_note": "Justin's saved answers for job application forms. Whoever fills an application uses these and asks Justin only for fields that are null here, then saves his answer back to this file so he is never asked twice. Never press Submit: stop with only the Submit button left. 'source' says where each answer came from.",
+  "updated": "2026-11-30",
+
+  "contact": {
+    "first_name": "Justin",
+    "last_name": "Wan",
+    "email": "justinwan777@gmail.com",
+    "phone": "425-499-8994",
+    "city_state": "Bellevue, WA",
+    "linkedin": "https://linkedin.com/in/justin-wk-wan",
+    "website": "https://justinwkwan.github.io",
+    "github": null,
+    "source": "resume/base.json"
+  },
+
+  "education": {
+    "school": "University of Washington",
+    "degree": "B.S. Computer Science",
+    "major_gpa": "3.73",
+    "overall_gpa": null,
+    "graduation": "June 2026 (inferred from resume dates; confirm)",
+    "sat": "1450",
+    "act": "None (did not take the ACT)",
+    "source": "resume/base.json; SAT/ACT stated by Justin 2026-11-30"
+  },
+
+  "history": {
+    "ever_worked_for_government": "No",
+    "ever_worked_for_this_company_before": null,
+    "source": "government: stated by Justin 2026-11-30"
+  },
+
+  "work_authorization": {
+    "authorized_to_work_in_us": null,
+    "requires_sponsorship_now_or_future": null,
+    "itar_us_person": null,
+    "willing_to_obtain_clearance": null
+  },
+
+  "logistics": {
+    "willing_to_relocate": null,
+    "willing_to_work_onsite": null,
+    "earliest_start_date": null,
+    "how_did_you_hear": null,
+    "salary_expectation": null
+  },
+
+  "voluntary_self_identification": {
+    "gender": null,
+    "race_ethnicity": null,
+    "veteran_status": null,
+    "disability_status": null,
+    "_hint": "Use 'Decline to self-identify' for any of these if Justin prefers."
+  }
+}
