@@ -177,6 +177,43 @@ in parallel, or split the candidate list across subagents.
 
 ---
 
+## Apply (after the daily run, when Justin's computer and Chrome are connected)
+
+Justin wants every **Apply today (80+)** job filled in end to end in his own Chrome, stopped with **only the Submit
+button left**. He reviews and presses Submit himself. **Never click Submit / Send / Apply on the final step.**
+
+1. **Check the browser first.** Load the `chrome-browser` skill and use Claude in Chrome (his signed-in Chrome),
+   one new tab per application. If Chrome or the computer can't be reached, still do steps 2–3, skip step 4, and
+   say "Browser not reachable: forms not filled" at the top of the daily file's Apply section and in the notification.
+2. **Cover letter for every job you apply to** (one per req; same-role reqs in two cities share one):
+   write `applications/YYYY-MM-DD_<Company>_<Role>/cover_letter.md` from the job description, the master resume
+   (`resume/base.json`) and `data/application_answers.json` → `experience_for_questions`. About 250–350 words, one page.
+   Claim only what those files back up; never claim a true gap. Don't put work-authorization, citizenship, ITAR,
+   or self-ID answers in it (the repo is public). Graduation date stays out. Style: direct and factual, no em or en
+   dashes, no "it's not X, it's Y" pivots, no promotional tone, no padding to lists of three.
+   Render it: `python3 scripts/cover_letter_pdf.py <dir>/cover_letter.md --company <Company>` (must be 1 page).
+3. **Essay answers**: write `<dir>/answers.md` with answers to every free-text question the form asks (or is likely
+   to ask: "Why <Company>?", "most challenging project"). Reuse an earlier company-wide answer when one exists
+   (e.g. `applications/*SpaceX*/answers.md` → "Why SpaceX?") and add a role-specific line.
+4. **Fill the form** at the official apply link:
+   - Standard fields from `data/application_answers.json`. Work authorization, sponsorship, ITAR/US-person and
+     voluntary self-identification from the private project doc `claude/application-answers.md` (Projects tool,
+     `project_read`). These never go in the repo.
+   - Upload the tailored resume `resumes/YYYY-MM-DD/Justin_Resume_<Company>.pdf` and the cover-letter PDF.
+     Files must be on Justin's computer to upload: download them from the GitHub repo in that tab first
+     (github.com/JustinwkWan/job_seeker → the file → Download raw), then pick them from Downloads.
+   - "How did you hear": LinkedIn. "Worked here before": No. Start date: two weeks from today's date.
+   - A question the saved answers don't cover: leave it blank, list it in the daily file, and ask Justin in the
+     notification. When he answers, save it to `data/application_answers.json` (or the private project doc if it is
+     sensitive) so he is never asked twice.
+   - If the site needs an account, a password, an email code or a CAPTCHA, stop on that form and list it as
+     "needs you: sign-in". Never create accounts or enter passwords.
+   - Leave the tab open on the final review page with Submit unclicked.
+5. **Report**: in the daily file, add an "Applications ready to submit" table (company, role, tab/link, cover letter,
+   blanks left), and lead the notification with how many forms are waiting for Submit.
+
+---
+
 ## Monthly run (first weekday of the month)
 
 1. Load `data/jobs.csv`. Use rows with `jd_read=yes` from the previous calendar month for skill stats,
