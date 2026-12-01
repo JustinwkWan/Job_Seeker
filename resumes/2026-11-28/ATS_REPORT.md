@@ -17,7 +17,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 10/10 | all 2 title words found |
 | Education | 10/10 | requires not stated |
 | Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (508 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (597 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** Python, SQL, Git, CI/CD, Agile, Testing, REST APIs, AI-assisted development, Data structures & algorithms
 - **Missing:** -
