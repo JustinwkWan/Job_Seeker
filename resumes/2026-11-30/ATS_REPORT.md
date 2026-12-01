@@ -22,7 +22,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 7/10 | 2/3 title words (gtm missing) |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | 1+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (549 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (604 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** CI/CD, Python, Java, JavaScript, SQL, React, Docker / containers, Kubernetes, Git, Linux, Observability / monitoring, Testing, TypeScript, REST APIs
 - **Missing:** C# / .NET, Go, Scala, Angular, PostgreSQL, Kafka, Terraform, Operating systems, Configuration management, Next.js
@@ -38,7 +38,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 7/10 | 2/3 title words (gtm missing) |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | 1+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (549 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (604 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** CI/CD, Python, Java, JavaScript, SQL, React, Docker / containers, Kubernetes, Git, Linux, Observability / monitoring, Testing, TypeScript, REST APIs
 - **Missing:** C# / .NET, Go, Scala, Angular, PostgreSQL, Kafka, Terraform, Operating systems, Configuration management, Next.js
@@ -54,7 +54,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 4/10 | 2/5 title words (site, reliability, starlink missing) |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | 1+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (549 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (604 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** Python (req), Linux (req), C++ (req), Kubernetes, Observability / monitoring, Docker / containers, CI/CD, Prometheus, Grafana, Networking (TCP/IP, UDP), Testing
 - **Missing:** Go (req), Operating systems (req), Terraform
@@ -70,7 +70,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 4/10 | 2/5 title words (site, reliability, starlink missing) |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | 1+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (549 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (604 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** Python (req), Linux (req), C++ (req), Kubernetes, Observability / monitoring, Docker / containers, CI/CD, Prometheus, Grafana, Networking (TCP/IP, UDP), Testing
 - **Missing:** Go (req), Operating systems (req), Terraform
@@ -86,7 +86,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 4/10 | 2/5 title words (site, reliability, starlink missing) |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | 1+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (549 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (604 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** Python (req), Linux (req), C++ (req), Kubernetes, Observability / monitoring, Docker / containers, CI/CD, Prometheus, Grafana, Networking (TCP/IP, UDP), Testing
 - **Missing:** Go (req), Operating systems (req), Terraform
@@ -102,7 +102,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 10/10 | all 2 title words found |
 | Education | 10/10 | requires not stated |
 | Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (530 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (588 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** Java, C++, TypeScript, Testing, CI/CD
 - **Missing:** -

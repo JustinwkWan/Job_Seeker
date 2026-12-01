@@ -39,7 +39,7 @@
     "redis": {
       "label": "Redis",
       "section": "Frameworks & Tools",
-      "evidence": "bullet s2"
+      "evidence": "Schrödinger Simulation tech line (Redis); Redis Pub/Sub task queue described on the earlier resume version"
     },
     "prometheus": {
       "label": "Prometheus",
@@ -79,7 +79,7 @@
     "distributed-systems": {
       "label": "Distributed Systems",
       "section": "Systems & Practices",
-      "evidence": "bullets s1, s2"
+      "evidence": "bullet s1 (distributed CI/CD pipeline)"
     },
     "concurrency": {
       "label": "Multithreading & Concurrency",
@@ -89,7 +89,7 @@
     "security": {
       "label": "Network Security",
       "section": "Systems & Practices",
-      "evidence": "AI Network Security Agent (a1); bullet r1"
+      "evidence": "AI Network Security Agent (a1); bullets r1, p2"
     },
     "data-structures-algorithms": {
       "label": "Data Structures & Algorithms",
@@ -99,7 +99,7 @@
     "llm": {
       "label": "LLMs",
       "section": "AI & ML",
-      "evidence": "bullets p3, a3"
+      "evidence": "bullets p3, a4"
     },
     "agents": {
       "label": "AI Agents (ReAct)",
@@ -109,7 +109,7 @@
     "evals": {
       "label": "LLM Evaluation (LLM-as-judge)",
       "section": "AI & ML",
-      "evidence": "bullet a3"
+      "evidence": "bullet a4"
     },
     "vector-db": {
       "label": "Vector Databases",
@@ -129,7 +129,7 @@
     "aws": {
       "label": "AWS (EKS)",
       "section": "Frameworks & Tools",
-      "evidence": "bullet s4",
+      "evidence": "bullet s1 (pipeline on AWS); AWS in Skills",
       "replaces": "AWS"
     },
     "embedded": {

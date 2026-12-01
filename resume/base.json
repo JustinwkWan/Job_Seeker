@@ -1,5 +1,5 @@
 {
-  "_note": "Justin's master resume, copied word for word from Justin_Resume.pdf. scripts/tailor_resume.py builds every tailored copy from this file. Edit it here when the resume changes.",
+  "_note": "Justin's master resume, copied word for word from Justin_Resume.pdf (re-synced 2026-11-30 from the PDF Justin uploaded). The Wearable Badminton Performance Tracker project is NOT on the PDF; it comes from Justin's own description (2026-11-27) and is kept as an extra project the tailoring may include when relevant. scripts/tailor_resume.py builds every tailored copy from this file.",
   "name": "Justin Wan",
   "contact": "Bellevue, WA | linkedin.com/in/justin-wk-wan | justinwkwan.github.io | justinwan777@gmail.com | 425-499-8994",
   "experience": [
@@ -10,7 +10,7 @@
       "bullets": [
         {
           "id": "r1",
-          "text": "Researched methods to detect fraudulent data submissions in crowdsensing systems using RSSI-based signal analysis and context-aware verification techniques"
+          "text": "Threat-modeled adversaries submitting fabricated crowdsensing data (GPS spoofing, RSSI manipulation) and designed context-aware verification to detect them"
         },
         {
           "id": "r2",
@@ -18,14 +18,14 @@
         },
         {
           "id": "r3",
-          "text": "Identified spoofed GPS coordinates with a 92% accuracy leveraging LSTM neural networks"
+          "text": "Detected spoofed GPS coordinates with 92% accuracy using LSTM models trained on signal and context features"
         }
       ]
     },
     {
       "id": "intern",
       "title": "Software Engineering Intern | Digital Omni Consulting",
-      "dates": "June 2025 - September 2025",
+      "dates": "June 2025 – September 2025",
       "bullets": [
         {
           "id": "i1",
@@ -37,11 +37,11 @@
         },
         {
           "id": "i3",
-          "text": "Designed 10+ RESTful APIs and the web interface for property search, filtering, and CRUD"
+          "text": "Created 10+ RESTful APIs and the web interface for property search, filtering, and CRUD"
         },
         {
           "id": "i4",
-          "text": "Implemented JWT authentication and role-based access control enforcing separate agent and client permission scopes at the API layer"
+          "text": "Designed the authorization model (JWT + RBAC) separating agent and client scopes; enforced checks at the API layer to prevent privilege escalation"
         },
         {
           "id": "i5",
@@ -89,7 +89,7 @@
         "llm",
         "performance"
       ],
-      "dates": "April 2025 – Present",
+      "dates": "April 2025 – June 2026",
       "bullets": [
         {
           "id": "p1",
@@ -97,10 +97,7 @@
         },
         {
           "id": "p2",
-          "text": "Implemented the WebSocket protocol (RFC 6455 handshake) from scratch to power real-time multiplayer gameplay without relying on a networking library",
-          "variants": {
-            "networking": "Implemented the WebSocket protocol (RFC 6455 handshake) from scratch over TCP sockets to power real-time multiplayer gameplay without relying on a networking library"
-          }
+          "text": "Implemented RFC 6455 (UDP) from scratch with strict input validation on untrusted client frames"
         },
         {
           "id": "p3",
@@ -128,19 +125,23 @@
         "security",
         "networking"
       ],
-      "dates": "October 2025 – June 2026",
+      "dates": "March 2026 – Present",
       "bullets": [
         {
           "id": "a1",
-          "text": "Built a ReAct agent that autonomously investigates flagged network flows, calling common vulnerability exploits (CVE) retrieval tools to produce structured threat reports"
+          "text": "Built a ReAct agent that autonomously investigates flagged network flows, calling common vulnerability & exposures(CVE) retrieval tools to produce structured threat reports"
         },
         {
           "id": "a2",
-          "text": "Orchestrated AI workflows using LangGraph, chaining retrieval, and report generation into an autonomous investigation pipeline"
+          "text": "Orchestrated AI workflows using LangGraph, prompt chaining, and report generation into an autonomous investigation pipeline"
         },
         {
           "id": "a3",
-          "text": "Implemented a LLM-as-judge evaluation harness with position and verbosity bias mitigations to measure agent classification accuracy and reasoning"
+          "text": "Integrated MCP tool servers into the LangGraph agent, letting it pull vulnerability and threat-intel data from multiple sources through a single standardized interface"
+        },
+        {
+          "id": "a4",
+          "text": "Implemented an LLM-as-judge evaluation harness with position and verbosity bias mitigations to measure agent classification accuracy and reasoning"
         }
       ]
     },
@@ -174,16 +175,8 @@
           "text": "Led a team of 4 to architect a distributed CI/CD pipeline on AWS that parallelized Schrödinger wave equation simulations using Docker containers"
         },
         {
-          "id": "s2",
-          "text": "Coordinated distributed workloads across worker nodes using Redis Pub/Sub for task queuing"
-        },
-        {
           "id": "s3",
           "text": "Instrumented the pipeline with Prometheus metrics and Grafana dashboards for real-time monitoring of worker throughput and task latency"
-        },
-        {
-          "id": "s4",
-          "text": "Deployed containerized worker nodes to a Kubernetes cluster on AWS EKS, configuring Deployments, Services, and replica counts to scale simulation throughput across nodes"
         }
       ]
     },

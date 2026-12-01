@@ -1,7 +1,6 @@
 {
   "_note": "Justin's saved answers for job application forms. Fill every field from here, ask Justin only for fields that are null, then save his answer back so he is never asked twice. Never press Submit: stop with only the Submit button left. PRIVATE answers (work authorization, ITAR/US-person, voluntary self-identification) are deliberately NOT in this public repo: they live in the claude.ai 'Job Search' project doc claude/application-answers.md. Read them from there.",
   "updated": "2026-11-30",
-
   "contact": {
     "first_name": "Justin",
     "last_name": "Wan",
@@ -13,7 +12,6 @@
     "github": "https://github.com/JustinwkWan",
     "source": "resume/base.json; GitHub per Justin ('the link on my resume', i.e. justinwkwan.github.io -> github.com/JustinwkWan)"
   },
-
   "education": {
     "school": "University of Washington",
     "degree": "B.S. Computer Science",
@@ -25,24 +23,92 @@
     "act": "None (did not take the ACT)",
     "source": "Stated by Justin 2026-11-30"
   },
-
   "history": {
     "ever_worked_for_government": "No",
-    "ever_worked_for_this_company_before": null,
+    "ever_worked_for_this_company_before": "No (for every company)",
     "source": "Stated by Justin 2026-11-30"
   },
-
   "work_authorization": "PRIVATE: see project doc claude/application-answers.md",
-
   "logistics": {
     "willing_to_obtain_clearance": "Yes",
     "willing_to_relocate": "Yes",
     "willing_to_work_onsite": "Yes, fully on-site",
     "earliest_start_date": "Two weeks from the date of the application (same for every position)",
     "salary_expectation": "Open / negotiable",
-    "how_did_you_hear": null,
+    "how_did_you_hear": "LinkedIn",
     "source": "Stated by Justin 2026-11-30"
   },
-
-  "voluntary_self_identification": "PRIVATE: see project doc claude/application-answers.md"
+  "voluntary_self_identification": "PRIVATE: see project doc claude/application-answers.md",
+  "experience_for_questions": {
+    "_note": "Use for form questions like 'years/experience with <language>', 'describe a project using X', or 'link a project'. Primary source is the master resume (resume/base.json = resume/Justin_Resume_base.pdf). Extra projects come from Justin's own descriptions and his portfolio site (justinwkwan.github.io). Only claim what is listed here; if a question asks about something not covered, ask Justin once and add the answer.",
+    "years_of_professional_experience": "Internship only: Software Engineering Intern, Digital Omni Consulting, Jun–Sep 2025. Plus Undergrad Researcher (Sep 2024–Jun 2026) and TA (Jan 2024–Jun 2025) at UW.",
+    "languages": {
+      "Python": "UW research packet-capture pipeline (PyShark, 500,000+ MACs), LSTM GPS-spoofing detection (92%), AI Network Security Agent (LangGraph), Schrödinger Simulation pipeline, BLE companion app for badminton tracker",
+      "C++": "Poker Server (multi-threaded, thread-per-client, mutexes), Poker Solver (GTO engine with web UI), Wearable Badminton Tracker firmware (ESP32, Zephyr RTOS), RC Plane controller (embedded). Portfolio lists C++ as his primary language.",
+      "TypeScript": "Digital Omni property platform (React/TypeScript + Node.js/Nest.js), Poker Server web client",
+      "JavaScript": "Confirmed by Justin; Japan Countdown browser extension; React front ends",
+      "Java": "On resume Skills; portfolio lists it for applications",
+      "C": "On resume Skills",
+      "SQL": "Confirmed by Justin; MySQL in Poker Server",
+      "Bash": "Confirmed by Justin",
+      "HTML/CSS": "Resume Skills; web front ends"
+    },
+    "frameworks_tools": "React, Node.js, Nest.js, RESTful APIs (10+ built), JWT + RBAC, LangGraph, Claude API, RAG, ChromaDB, MCP, Docker, Kubernetes, AWS, Prometheus, Grafana, Redis, MySQL, Git, GitHub Actions, pytest/Jest, Jira, Agile, Linux, CMake, Zephyr RTOS, ESP32, UART/I2C, BLE",
+    "projects": [
+      {
+        "name": "NetSentinel / AI Network Security Agent",
+        "repo": "https://github.com/JustinwkWan/netsentinel",
+        "summary": "ReAct agent (LangGraph, Claude, RAG, MCP tool servers) that investigates flagged network flows and writes threat reports; LLM-as-judge eval harness; Justin built the pipeline from data ingestion through the agent to the threat-report UI"
+      },
+      {
+        "name": "Poker Server",
+        "summary": "Multi-threaded C++ game server, RFC 6455 from scratch, Claude-API RAG post-hand feedback; React/TypeScript, AWS, MySQL"
+      },
+      {
+        "name": "Poker Solver",
+        "repo": "https://github.com/JustinwkWan/PokerSolver",
+        "summary": "C++ GTO engine with web interface"
+      },
+      {
+        "name": "Poker Analysis",
+        "repo": "https://github.com/JustinwkWan/PokerAnalysis",
+        "summary": "Full-stack poker analytics"
+      },
+      {
+        "name": "Schrödinger Simulation",
+        "summary": "Led team of 4; distributed CI/CD pipeline on AWS with Docker; Prometheus/Grafana monitoring; Redis Pub/Sub task queue and Kubernetes on AWS EKS (from earlier resume version)"
+      },
+      {
+        "name": "Wearable Badminton Performance Tracker",
+        "repo": "https://github.com/JustinwkWan/badminton-tracker-app",
+        "summary": "ESP32 + Zephyr RTOS C++ firmware, MPU6050 over UART/I2C, BLE streaming to Python app, battery life 3 -> 5 hours; React app"
+      },
+      {
+        "name": "CrowdSensing",
+        "repo": "https://github.com/JustinwkWan/CrowdSensing",
+        "summary": "MAC address security analysis (UW research)"
+      },
+      {
+        "name": "RC Plane",
+        "repo": "https://github.com/JustinwkWan/RCPlane",
+        "summary": "Embedded C++ controller"
+      },
+      {
+        "name": "Japan Countdown",
+        "repo": "https://github.com/JustinwkWan/Japan-Countdown",
+        "summary": "Browser extension"
+      },
+      {
+        "name": "Vibrant Edge",
+        "repo": "https://github.com/JosephGacula/Vibrant-Edge-8020-Build",
+        "summary": "2D action platformer in Unity (team project)"
+      },
+      {
+        "name": "UWB Hackathon",
+        "repo": "https://github.com/tamirmic/UWBHackathon",
+        "summary": "AI-powered restaurant review analyzer (team project)"
+      }
+    ],
+    "source": "resume/base.json; Justin's statements (memory); justinwkwan.github.io portfolio, read 2026-11-30. Repo contents not yet read (this session's GitHub access covers only the job_seeker repo)."
+  }
 }

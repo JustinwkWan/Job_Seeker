@@ -9,8 +9,8 @@ Built by `scripts/tailor_resume.py` from `resume/base.json`. Keywords are added 
 
 ## SpaceX
 
-- **Project order:** Schrödinger Simulation → Poker Server → Wearable Badminton Performance Tracker (left out to fit one page: AI Network Security Agent)
-- **Layout:** 10.5pt font, 0.5in margins
+- **Project order:** Schrödinger Simulation → Poker Server → Wearable Badminton Performance Tracker → AI Network Security Agent
+- **Layout:** 10.0pt font, 0.4in margins
 - **Already on the resume:** c, c++, docker, git, java, kubernetes, linux, python, react, rest-apis, typescript
 - **Added (you have it):** CI/CD (bullet s1); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27); Observability (Prometheus, Grafana) (bullet s3); Prometheus (bullet s3); Grafana (bullet s3); TCP/IP, UDP, HTTP (confirmed by Justin 2026-11-27; bullets p2, r2); AI-Assisted Development (Claude Code) (agents.md / skills.md in Skills); JavaScript (confirmed by Justin 2026-11-27); SQL (confirmed by Justin 2026-11-27 (MySQL))
 - **True gaps (not added):** angular, ansible, bazel, c#, configuration-management, go, kafka, next.js, on-call, operating-systems, performance, postgresql, scala, system-design, terraform
@@ -18,16 +18,16 @@ Built by `scripts/tailor_resume.py` from `resume/base.json`. Keywords are added 
   - ✅ one page: 1 page(s)
   - ✅ US Letter size: 612x792 pt
   - ✅ file name: Justin_Resume_SpaceX.pdf
-  - ✅ font size >= 9.5pt: 10.5pt
-  - ✅ all bullets present: 20 bullets
+  - ✅ font size >= 9.5pt: 10.0pt
+  - ✅ all bullets present: 22 bullets
   - ✅ added keywords printed: 9 added
   - ✅ every addition has evidence: ok
   - ✅ no unapproved words: ok
 
 ## MSCI
 
-- **Project order:** Poker Server → Schrödinger Simulation → Wearable Badminton Performance Tracker (left out to fit one page: AI Network Security Agent)
-- **Layout:** 10.5pt font, 0.5in margins
+- **Project order:** Poker Server → Schrödinger Simulation → Wearable Badminton Performance Tracker → AI Network Security Agent
+- **Layout:** 10.0pt font, 0.4in margins
 - **Already on the resume:** c++, java, typescript
 - **Added (you have it):** Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27); CI/CD (bullet s1)
 - **True gaps (not added):** floating-point, numerical-methods, statistics
@@ -35,8 +35,8 @@ Built by `scripts/tailor_resume.py` from `resume/base.json`. Keywords are added 
   - ✅ one page: 1 page(s)
   - ✅ US Letter size: 612x792 pt
   - ✅ file name: Justin_Resume_MSCI.pdf
-  - ✅ font size >= 9.5pt: 10.5pt
-  - ✅ all bullets present: 20 bullets
+  - ✅ font size >= 9.5pt: 10.0pt
+  - ✅ all bullets present: 22 bullets
   - ✅ added keywords printed: 2 added
   - ✅ every addition has evidence: ok
   - ✅ no unapproved words: ok
