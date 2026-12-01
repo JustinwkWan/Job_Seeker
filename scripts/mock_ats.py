@@ -302,7 +302,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--resume"); ap.add_argument("--jd-file"); ap.add_argument("--jd-url")
     ap.add_argument("--title", default=""); ap.add_argument("--platform", choices=["workday", "greenhouse"])
-    ap.add_argument("--date"); ap.add_argument("--min-score", type=int, default=70)
+    ap.add_argument("--date"); ap.add_argument("--min-score", type=int, default=64)
     a = ap.parse_args()
     if a.date:
         return batch(a.date, a.min_score)

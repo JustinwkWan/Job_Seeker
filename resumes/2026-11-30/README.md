@@ -1,4 +1,4 @@
-# Tailored resumes for jobs found 2026-11-30 (score > 70)
+# Tailored resumes for jobs found 2026-11-30 (score > 64)
 
 Built by `scripts/tailor_resume.py` from `resume/base.json`. Keywords are added only from `resume/skills_map.json`, where each one has its proof (a bullet, or your confirmation). True gaps are listed but never added.
 

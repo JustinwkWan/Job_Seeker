@@ -14,7 +14,7 @@ At Digital Omni Consulting I scoped requirements with real estate agents alongsi
 
 I also use AI tooling heavily in my own work. NetSentinel, my current project, is a LangGraph agent that investigates flagged network flows through MCP tool servers and is graded by an LLM-as-judge harness I wrote. I build with Claude Code every day, so the instruction to use AI tooling aggressively, and to ship it where it helps users, matches how I already work. For reliability, I've instrumented a distributed AWS pipeline with Prometheus and Grafana and run its workers in Docker and Kubernetes.
 
-I graduated from the University of Washington with a B.S. in Computer Science. I'm willing to work fully on-site in New York or San Francisco, and can start two weeks from an offer.
+I graduated from the University of Washington with a B.S. in Computer Science. I'm willing to work from anywhere, including fully on-site in New York or San Francisco, and can start two weeks from an offer.
 
 Thank you for your time. I'd welcome the chance to talk.
 

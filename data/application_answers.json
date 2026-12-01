@@ -31,12 +31,13 @@
   "work_authorization": "PRIVATE: see project doc claude/application-answers.md",
   "logistics": {
     "willing_to_obtain_clearance": "Yes",
-    "willing_to_relocate": "Yes",
+    "willing_to_relocate": "Yes, willing to work from anywhere",
     "willing_to_work_onsite": "Yes, fully on-site",
     "earliest_start_date": "Two weeks from the date of the application (same for every position)",
     "salary_expectation": "Open / negotiable",
     "how_did_you_hear": "LinkedIn",
-    "source": "Stated by Justin 2026-11-30"
+    "source": "Stated by Justin 2026-11-30",
+    "cover_letter_location_line": "Always state he is willing to work from anywhere (stated by Justin 2026-11-30)"
   },
   "voluntary_self_identification": "PRIVATE: see project doc claude/application-answers.md",
   "experience_for_questions": {

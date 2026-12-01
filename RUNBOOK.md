@@ -126,7 +126,7 @@ in parallel, or split the candidate list across subagents.
    - `flags`: include `class-of-2027 window` when it applies, so the monthly report can track it.
    - Use Python's `csv` module to append; never hand-edit quoting.
 
-6b. **Build a tailored resume for every job scoring above 70** (after jobs.csv is updated):
+6b. **Build a new tailored resume for every job scoring 65 or more** (Apply today + Worth a look), every run (after jobs.csv is updated):
    ```bash
    python3 scripts/tailor_resume.py --date YYYY-MM-DD
    ```
@@ -139,7 +139,7 @@ in parallel, or split the candidate list across subagents.
    every added keyword printed, every addition backed by evidence, and no word on the page that isn't from the master
    resume or an approved keyword. **Fix the failure before committing; never commit a failing resume.**
    In the daily file, add a `- **Tailored resume:** [Justin_Resume_<Company>.pdf](../resumes/YYYY-MM-DD/Justin_Resume_<Company>.pdf)`
-   line to each Apply today / Worth a look job above 70. Note any true gap the resume can't cover in the summary.
+   line to each Apply today / Worth a look job (65+). Note any true gap the resume can't cover in the summary.
    When the master resume changes, update `resume/base.json`. When Justin confirms a new skill, add it to `resume/skills_map.json`.
 
 6c. **ATS-check the tailored resumes** against each job's own description:
@@ -179,17 +179,18 @@ in parallel, or split the candidate list across subagents.
 
 ## Apply (after the daily run, when Justin's computer and Chrome are connected)
 
-Justin wants every **Apply today (80+)** job filled in end to end in his own Chrome, stopped with **only the Submit
+Justin wants every **Apply today (80+) and Worth a look (65–79)** job filled in end to end in his own Chrome, stopped with **only the Submit
 button left**. He reviews and presses Submit himself. **Never click Submit / Send / Apply on the final step.**
 
 1. **Check the browser first.** Load the `chrome-browser` skill and use Claude in Chrome (his signed-in Chrome),
    one new tab per application. If Chrome or the computer can't be reached, still do steps 2–3, skip step 4, and
    say "Browser not reachable: forms not filled" at the top of the daily file's Apply section and in the notification.
-2. **Cover letter for every job you apply to** (one per req; same-role reqs in two cities share one):
+2. **A new cover letter for every job you apply to, every time** (one per role; same-role reqs in two cities share one):
    write `applications/YYYY-MM-DD_<Company>_<Role>/cover_letter.md` from the job description, the master resume
    (`resume/base.json`) and `data/application_answers.json` → `experience_for_questions`. About 250–350 words, one page.
    Claim only what those files back up; never claim a true gap. Don't put work-authorization, citizenship, ITAR,
-   or self-ID answers in it (the repo is public). Graduation date stays out. Style: direct and factual, no em or en
+   or self-ID answers in it (the repo is public). Graduation date stays out. **Always say Justin is willing to work from anywhere** (any location, including fully
+   on-site). Style: direct and factual, no em or en
    dashes, no "it's not X, it's Y" pivots, no promotional tone, no padding to lists of three.
    Render it: `python3 scripts/cover_letter_pdf.py <dir>/cover_letter.md --company <Company>` (must be 1 page).
 3. **Essay answers**: write `<dir>/answers.md` with answers to every free-text question the form asks (or is likely

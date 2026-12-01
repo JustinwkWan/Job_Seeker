@@ -234,7 +234,7 @@ def write_report(results, outdir, date, min_score):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", required=True)
-    ap.add_argument("--min-score", type=int, default=70, help="tailor for jobs scoring ABOVE this")
+    ap.add_argument("--min-score", type=int, default=64, help="tailor for jobs scoring ABOVE this")
     a = ap.parse_args()
     targets = load_targets(a.date, a.min_score)
     outdir = ROOT / "resumes" / a.date
