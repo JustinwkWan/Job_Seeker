@@ -16,8 +16,6 @@ Files to upload: download from https://github.com/JustinwkWan/job_seeker (file �
 | 7 | HireHawk · Associate Software Engineer (Remote US) | 83 | https://apply.workable.com/hirehawk/j/E300AE4F78/apply | resumes/2026-11-28/Justin_Resume_HireHawk.pdf | applications/2026-11-28_HireHawk_Associate-Software-Engineer/ | |
 | 8 | ⭐ Shield AI · Software Engineer I, Hardware Test 6647 (Seattle) | 80 | https://jobs.ashbyhq.com/shield/f4f24ca8-3345-4078-bdfb-f4da4dbd30cc | resumes/2026-11-27/Justin_Resume_ShieldAI.pdf | applications/2026-11-27_ShieldAI_SWE-I-Hardware-Test/ | |
 | 9 | Synectic Solutions · Software Engineer I (Norco, CA) | 65 | https://synecsolu.applytojob.com/apply/kQT1OASGDG/Software-Engineer-I | resumes/2026-11-27/Justin_Resume_SynecticSolutions.pdf | applications/2026-11-27_SynecticSolutions_Software-Engineer-I/ | |
-
-Do #1 first as the test run and let Justin check it before continuing.
 | 10 | XPENG Motors · SWE, Computing Platform (New Grad, Santa Clara) | 90 | https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002 | resumes/2026-11-26/Justin_Resume_XPENGMotors.pdf | applications/2026-11-26_XPENGMotors_SWE-Computing-Platform/ | |
 | 11 | Vestwell · Associate, Software Engineer (NYC hybrid) | 81 | https://job-boards.greenhouse.io/vestwell/jobs/8209363003 | resumes/2026-11-26/Justin_Resume_Vestwell.pdf | applications/2026-11-26_Vestwell_Associate-SWE/ | |
 | 12 | Rubrik · SWE, Data Protection (Palo Alto) | 81 | https://www.rubrik.com/company/careers/departments/job.8314058?gh_jid=8314058 | resumes/2026-11-25/Justin_Resume_Rubrik.pdf | applications/2026-11-25_Rubrik_Software-Engineer-Data-Protection/ | |
