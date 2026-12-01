@@ -99,21 +99,7 @@ in parallel, or split the candidate list across subagents.
 4. **Score** each fresh posting you read with `rubric.md` against `profile.md`. Apply the eligibility gate first.
    A class-of-2027 graduation window is **not** a gate: score it (level fit 15) and add the 🎓 flag.
 
-5. **Write `daily/YYYY-MM-DD.md`** using the layout of the most recent file in `daily/`:
-   summary line (candidates pulled, fresh, stale dropped, read, scored) → **Apply today** (**every** job scoring 80+,
-   best first; no cap and no topping up with lower scores, so if nothing hits 80, say so) → **Worth a look** →
-   **Stretch / Skip** → **Not eligible** (reason) → **Not read yet** (every fresh posting whose page couldn't be read,
-   as a table) → **Resume notes** (keyword gaps that showed up in 2+ postings today).
-   - **At most 3 jobs per company across the scored tiers** (Apply today / Worth a look / Stretch). Show that
-     company's best 3 there; put the rest in a compact **More from <company>** table (score, title, location, link,
-     one-line note) right after Stretch / Skip.
-   - **Stale postings aren't shown.** Give one line: "N stale postings dropped (company date older than 24h)".
-   - Each job in Apply today and Worth a look: company, title, score, location, salary, posted date, apply link,
-     a one-line score breakdown, why it fits, matched keywords, missing keywords split into "you have it, add it"
-     vs "true gap", and one resume tweak. Lower tiers can be table rows.
-   - If no fresh postings turned up at all, still write the file saying so.
-
-6. **Append every posting you looked at to `data/jobs.csv`**: scored, not eligible, not read yet, **and stale**
+5. **Append every posting you looked at to `data/jobs.csv`**: scored, not eligible, not read yet, **and stale**
    (tier `Stale`, `jd_read=no`, `flags` = the company's posting date). Recording stale ones keeps them from being
    re-read tomorrow. Columns:
    `date_found,id,company,title,location_bucket,locations,url,date_posted,category,jd_read,eligible,score,tier,yoe_required,grad_window,salary,skills,missing_keywords,flags,source`
@@ -126,7 +112,10 @@ in parallel, or split the candidate list across subagents.
    - `flags`: include `class-of-2027 window` when it applies, so the monthly report can track it.
    - Use Python's `csv` module to append; never hand-edit quoting.
 
-6b. **Build a new tailored resume for every job scoring 65 or more** (Apply today + Worth a look), every run (after jobs.csv is updated):
+6. **Build the application materials immediately after scoring**, for every job scoring 65 or more (Apply today +
+   Worth a look), every run. Do 6a–6f for each job before writing the daily file.
+
+6a. **Tailored resume** (reads today's rows from `data/jobs.csv`, so step 5 comes first):
    ```bash
    python3 scripts/tailor_resume.py --date YYYY-MM-DD
    ```
@@ -142,7 +131,7 @@ in parallel, or split the candidate list across subagents.
    line to each Apply today / Worth a look job (65+). Note any true gap the resume can't cover in the summary.
    When the master resume changes, update `resume/base.json`. When Justin confirms a new skill, add it to `resume/skills_map.json`.
 
-6c. **ATS-check the tailored resumes** against each job's own description:
+6b. **ATS-check the tailored resumes** against each job's own description:
    ```bash
    python3 scripts/ats_check.py --date YYYY-MM-DD
    ```
@@ -154,7 +143,7 @@ in parallel, or split the candidate list across subagents.
    and rebuild. Link the report from the daily file and mention the before → after scores of the top jobs in the summary.
    One-off check: `python3 scripts/ats_check.py --resume <pdf> --jd-url <greenhouse/ashby/lever url>` (or `--jd-file jd.txt`).
 
-6d. **Mock ATS: make sure every tailored resume passes the ATS its job is posted on.**
+6c. **Mock ATS: make sure every tailored resume passes the ATS its job is posted on.**
    ```bash
    python3 scripts/mock_ats.py --date YYYY-MM-DD
    ```
@@ -171,21 +160,7 @@ in parallel, or split the candidate list across subagents.
    In the daily file, put the mock result next to each tailored resume link (e.g. "Greenhouse: Strong Match ✅").
    Also list the knockout questions the report flags (citizenship, clearance, sponsorship, on-site, graduation window).
 
-7. **Commit and push**: `git add -A && git commit -m "Daily search YYYY-MM-DD: N fresh, M scored" && git pull --rebase && git push`.
-
-8. **Notify** with the count of fresh postings, how many scored 80+, and the top 3 with scores and links.
-
----
-
-## Apply (after the daily run, when Justin's computer and Chrome are connected)
-
-Justin wants every **Apply today (80+) and Worth a look (65–79)** job filled in end to end in his own Chrome, stopped with **only the Submit
-button left**. He reviews and presses Submit himself. **Never click Submit / Send / Apply on the final step.**
-
-1. **Check the browser first.** Load the `chrome-browser` skill and use Claude in Chrome (his signed-in Chrome),
-   one new tab per application. If Chrome or the computer can't be reached, still do steps 2–3, skip step 4, and
-   say "Browser not reachable: forms not filled" at the top of the daily file's Apply section and in the notification.
-2. **A new cover letter for every job you apply to, every time** (one per role; same-role reqs in two cities share one):
+6d. **Write a new cover letter for every 65+ job, every run** (one per role; same-role reqs in two cities share one):
    write `applications/YYYY-MM-DD_<Company>_<Role>/cover_letter.md` from the job description, the master resume
    (`resume/base.json`) and `data/application_answers.json` → `experience_for_questions`. About 250–350 words, one page.
    Claim only what those files back up; never claim a true gap. Don't put work-authorization, citizenship, ITAR,
@@ -193,10 +168,47 @@ button left**. He reviews and presses Submit himself. **Never click Submit / Sen
    on-site). Style: direct and factual, no em or en
    dashes, no "it's not X, it's Y" pivots, no promotional tone, no padding to lists of three.
    Render it: `python3 scripts/cover_letter_pdf.py <dir>/cover_letter.md --company <Company>` (must be 1 page).
-3. **Essay answers**: write `<dir>/answers.md` with answers to every free-text question the form asks (or is likely
+6e. **Essay answers**: write `<dir>/answers.md` with answers to every free-text question the form asks (or is likely
    to ask: "Why <Company>?", "most challenging project"). Reuse an earlier company-wide answer when one exists
    (e.g. `applications/*SpaceX*/answers.md` → "Why SpaceX?") and add a role-specific line.
-4. **Fill the form** at the official apply link:
+6f. **Add each job to `applications/QUEUE.md`** (next number, job, score, official apply link, resume path,
+   application folder, empty Status). First confirm the posting is still open on the company's own page and use that
+   page as the apply link (never an aggregator such as jobfound.org); a closed posting gets Status `closed` and no form.
+
+7. **Write `daily/YYYY-MM-DD.md`** using the layout of the most recent file in `daily/`:
+   summary line (candidates pulled, fresh, stale dropped, read, scored) → **Apply today** (**every** job scoring 80+,
+   best first; no cap and no topping up with lower scores, so if nothing hits 80, say so) → **Worth a look** →
+   **Stretch / Skip** → **Not eligible** (reason) → **Not read yet** (every fresh posting whose page couldn't be read,
+   as a table) → **Resume notes** (keyword gaps that showed up in 2+ postings today).
+   - **At most 3 jobs per company across the scored tiers** (Apply today / Worth a look / Stretch). Show that
+     company's best 3 there; put the rest in a compact **More from <company>** table (score, title, location, link,
+     one-line note) right after Stretch / Skip.
+   - **Stale postings aren't shown.** Give one line: "N stale postings dropped (company date older than 24h)".
+   - Each job in Apply today and Worth a look: company, title, score, location, salary, posted date, apply link,
+     a one-line score breakdown, why it fits, matched keywords, missing keywords split into "you have it, add it"
+     vs "true gap", and one resume tweak. Lower tiers can be table rows.
+   - If no fresh postings turned up at all, still write the file saying so.
+   - Each 65+ job gets its tailored resume link, mock-ATS result and cover letter link.
+
+8. **Commit and push**: `git add -A && git commit -m "Daily search YYYY-MM-DD: N fresh, M scored" && git pull --rebase && git push`.
+
+9. **Apply right away**: follow the "Apply" section below for every new QUEUE.md row (and any older row still
+   without a Status), in the same run. Each form stops with only Submit left; Justin presses Submit.
+
+10. **Notify**, leading with how many forms are waiting for Submit (or "Browser not reachable: forms not filled"),
+    then any questions for Justin, the count of fresh postings, how many scored 65+ and 80+, and the top 3 with scores and links.
+
+---
+
+## Apply (step 9 of the daily run; also run on request)
+
+Justin wants every **Apply today (80+) and Worth a look (65–79)** job filled in end to end in his own Chrome, stopped with **only the Submit
+button left**. He reviews and presses Submit himself. **Never click Submit / Send / Apply on the final step.**
+
+1. **Check the browser first.** Load the `chrome-browser` skill and use Claude in Chrome (his signed-in Chrome),
+   one new tab per application. Materials are already built (step 6). If Chrome or the computer can't be reached, skip step 2 and
+   say "Browser not reachable: forms not filled" at the top of the daily file's Apply section and in the notification.
+2. **Fill the form** at the official apply link, in QUEUE.md order, one tab per job:
    - Every answer comes from `data/application_answers.json`, including work authorization, sponsorship,
      ITAR/US-person and voluntary self-identification (kept in the repo at Justin's request, 2026-11-30).
    - **Use the Claude in Chrome extension** (`mcp__claude-in-chrome__*`). Its clicks are trusted input, and its
@@ -214,11 +226,18 @@ button left**. He reviews and presses Submit himself. **Never click Submit / Sen
      A dropdown that shows a value can still be empty to the form if it was set programmatically.
    - Leave the tab open on the final review page with Submit unclicked.
 
+3. **Report**: update each job's Status in QUEUE.md (`filled, waiting for Submit` / `needs you: sign-in` /
+   `closed`; `submitted` once Justin confirms). In the daily file, add an "Applications ready to submit" table (company, role, tab/link, cover letter,
+   blanks left), and lead the notification with how many forms are waiting for Submit.
+
 ### Per-site notes
 
 **Greenhouse** (`job-boards.greenhouse.io`): one page. Dropdowns are react-select comboboxes; open each with a real
 click and click the option. Setting them through JavaScript (react-select `selectOption`) displays the value but the
-form still reports the field as required on Submit (found 2026-11-30, SpaceX #1). School, Degree and Discipline
+form still reports the field as required on Submit (found 2026-11-30, SpaceX #1). Fast method that works (SpaceX #2–3):
+focus the field's input by its label with `javascript_tool`, then use real keystrokes (`computer` type) to filter,
+and press Return to pick the highlighted option; wait 2 s before Return on School/Degree/Discipline/Location, and
+press Escape after the multi-select Active Security Clearance. Batch a whole form in one `browser_batch`. School, Degree and Discipline
 search as you type; Location (City) needs the typed city, then pick "Bellevue, Washington, United States".
 GPA is a 0.1-step list: 3.68 → "3.7 out of 4.0". Race appears only after Hispanic/Latino = No.
 
@@ -243,8 +262,6 @@ Only when the extension can't connect. Needs Chrome → View → Developer → *
 (turn it off afterward). Its JavaScript runs in an isolated world and its events are untrusted, so react-select and
 Workday dropdowns won't open. It is good for text fields and uploads only (files relayed from a github.com tab with
 `postMessage`, since the job site's CSP blocks GitHub). Leave dropdowns to Justin and say so.
-5. **Report**: in the daily file, add an "Applications ready to submit" table (company, role, tab/link, cover letter,
-   blanks left), and lead the notification with how many forms are waiting for Submit.
 
 ---
 
