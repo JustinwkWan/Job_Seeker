@@ -7,7 +7,7 @@ Files to upload: download from https://github.com/JustinwkWan/job_seeker (file �
 
 | # | Job | Score | Apply link | Resume | Cover letter + answers | Status |
 |---|---|---|---|---|---|---|
-| 1 (test) | SpaceX · GTM Applications Engineer (NYC) | 82 | https://job-boards.greenhouse.io/spacex/jobs/8954905002 | resumes/2026-11-30/Justin_Resume_SpaceX.pdf | applications/2026-11-30_SpaceX_GTM-Applications-Engineer/ | |
+| 1 (test) | SpaceX · GTM Applications Engineer (NYC) | 82 | https://job-boards.greenhouse.io/spacex/jobs/8954905002 | resumes/2026-11-30/Justin_Resume_SpaceX.pdf | applications/2026-11-30_SpaceX_GTM-Applications-Engineer/ | filled, waiting for Submit (self-ID gender/Hispanic left blank) |
 | 2 | SpaceX · GTM Applications Engineer (SF) | 82 | https://job-boards.greenhouse.io/spacex/jobs/8946160002 | same as #1 | same as #1 | |
 | 3 | SpaceX · Starlink SRE, Observability (Redmond) | 76 | https://job-boards.greenhouse.io/spacex/jobs/8959037002 | resumes/2026-11-30/Justin_Resume_SpaceX.pdf | applications/2026-11-30_SpaceX_Starlink-SRE-Observability/ | |
 | 4 | SpaceX · Starlink SRE, Observability (Palo Alto) | 74 | https://job-boards.greenhouse.io/spacex/jobs/8959035002 | same as #3 | same as #3 | |
