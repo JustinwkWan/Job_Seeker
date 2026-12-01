@@ -8,8 +8,8 @@ Files to upload: download from https://github.com/JustinwkWan/job_seeker (file �
 | # | Job | Score | Apply link | Resume | Cover letter + answers | Status |
 |---|---|---|---|---|---|---|
 | 1 (test) | SpaceX · GTM Applications Engineer (NYC) | 82 | https://job-boards.greenhouse.io/spacex/jobs/8954905002 | resumes/2026-11-30/Justin_Resume_SpaceX.pdf | applications/2026-11-30_SpaceX_GTM-Applications-Engineer/ | submitted (Justin, 2026-11-30; re-picked dropdowns by hand) |
-| 2 | SpaceX · GTM Applications Engineer (SF) | 82 | https://job-boards.greenhouse.io/spacex/jobs/8946160002 | same as #1 | same as #1 | filled, waiting for Submit (all fields via extension, 0 errors) |
-| 3 | SpaceX · Starlink SRE, Observability (Redmond) | 76 | https://job-boards.greenhouse.io/spacex/jobs/8959037002 | resumes/2026-11-30/Justin_Resume_SpaceX.pdf | applications/2026-11-30_SpaceX_Starlink-SRE-Observability/ | |
+| 2 | SpaceX · GTM Applications Engineer (SF) | 82 | https://job-boards.greenhouse.io/spacex/jobs/8946160002 | same as #1 | same as #1 | submitted (2026-11-30) |
+| 3 | SpaceX · Starlink SRE, Observability (Redmond) | 76 | https://job-boards.greenhouse.io/spacex/jobs/8959037002 | resumes/2026-11-30/Justin_Resume_SpaceX.pdf | applications/2026-11-30_SpaceX_Starlink-SRE-Observability/ | submitted (2026-11-30) |
 | 4 | SpaceX · Starlink SRE, Observability (Palo Alto) | 74 | https://job-boards.greenhouse.io/spacex/jobs/8959035002 | same as #3 | same as #3 | |
 | 5 | SpaceX · Starlink SRE, Observability (Hawthorne) | 74 | https://job-boards.greenhouse.io/spacex/jobs/8959018002 | same as #3 | same as #3 | |
 | 6 | MSCI · Software Engineer (NYC) | 71 | https://globalcareers-msci.icims.com/jobs/6079/software-engineer/job | resumes/2026-11-30/Justin_Resume_MSCI.pdf | applications/2026-11-30_MSCI_Software-Engineer/ | |
