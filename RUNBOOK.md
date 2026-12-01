@@ -26,9 +26,17 @@ restricted to the ATS domains plus the company's careers domain (if you don't kn
 `"<company>" careers` finds it), and use that official page as the job's link. The jobright GitHub list (github.com)
 is still used as a candidate source; only jobright.ai itself is blocked.
 
-**No reading cap.** Read the description of **every** fresh candidate. Don't stop at a quota; this run is
-allowed to take longer and use more compute. Batch the work: several WebSearch / WebFetch calls per turn
-in parallel, or split the candidate list across subagents.
+**Scope (broadened 2026-11-30): every new-grad / entry-level software role in the US or remote US.** Any US
+city or state counts (bucket `Other US` beside Seattle / California / New York / Remote). Non-US postings are
+dropped. Titles that say new grad / early career / entry level / university grad also pass the softer title
+excludes (QA/test, embedded, data, solutions/support engineer) so the score decides; senior, intern, hardware,
+clearance and non-engineering titles are still dropped. This roughly quintuples the candidate count (20 → ~100
+on 2026-11-30).
+
+**No reading cap, and read in parallel.** Read the description of **every** fresh candidate. With ~100 a day,
+split the candidate list into 4–5 chunks and give each to a subagent (model `sonnet`) that returns, per job:
+posting date, fresh/stale, required and preferred quals, YOE, degree, grad window, location, salary, clearance,
+named technologies and the official link. Score and write the materials yourself from those extracts.
 
 1. **Pull candidates**
    ```bash
@@ -69,8 +77,11 @@ in parallel, or split the candidate list across subagents.
    no years and no level is scored as 0–2 years (level fit 17) and flagged "no level stated". Takes ~1–2 minutes.
    To add a company, copy an entry in `data/boards.json` (the slug is in its job-board URL).
 
-2. **Supplementary searches (3–5 WebSearch calls)** for early-career roles the lists miss, restricted to
+2. **Supplementary searches (5–8 WebSearch calls)** for early-career roles the lists miss, restricted to
    ATS domains (`jobs.ashbyhq.com`, `job-boards.greenhouse.io`, `jobs.lever.co`), e.g.:
+   - "new grad" "software engineer" 2026 (no location, US-wide)
+   - "entry level" "software engineer" remote United States
+   - "Software Engineer I" (Austin OR Boston OR Chicago OR Denver OR Atlanta)
    - "Software Engineer I" Seattle
    - "AI Engineer" entry level OR "0-2 years"
    - "Backend Engineer" new grad remote
@@ -82,8 +93,8 @@ in parallel, or split the candidate list across subagents.
    if its posting date is within the last 24 hours.
 
 3. **Read every fresh candidate's job description.** Watchlist and boards jobs already carry their description
-   (score them from it). Watchlist jobs first, then Seattle and Remote, then the
-   rest by `title_prescore`. Job URLs from the candidates file can't be fetched directly; for each, WebSearch
+   (score them from it). Watchlist jobs first, then Seattle and Remote, then California / New York, then
+   Other US, each by `title_prescore`. Job URLs from the candidates file can't be fetched directly; for each, WebSearch
    `"<company>" "<exact title>"` with `allowed_domains` set to the ATS domains above plus the company's careers
    domain if known (e.g. pinterestcareers.com, careersatdoordash.com, careers.microsoft.com), then WebFetch the
    matching result. If no official page turns up, retry once without `allowed_domains` (still with the blocked
@@ -214,6 +225,16 @@ run always makes that commit, even when nothing was filled.
 Justin wants every **Apply today (80+) and Worth a look (65–79)** job filled in end to end in his own Chrome, stopped with **only the Submit
 button left**. He reviews and presses Submit himself. **Never click Submit / Send / Apply on the final step.**
 
+0. **Skip Workday** (`*.myworkdayjobs.com`, decided 2026-11-30): it needs Justin's sign-in nearly every time.
+   Don't open it; set the row's Status to `Workday: Justin applies` and list it in the notification with its
+   apply link, resume and cover letter so he can do it himself.
+0b. **Fill in parallel.** Split the remaining rows into 3–5 groups (at most 4 forms each) and give each group to
+   a subagent (Agent tool, model `sonnet`) with this section, the row's paths and the answer bank. Each subagent
+   opens its **own** new tabs, never touches another agent's tab, focuses a field in its own tab immediately
+   before typing, and reads every field back at the end. It returns, per row: status, tab id, blanks left,
+   agreements left for Justin, new questions. The main run merges the results into QUEUE.md and commits once.
+   If a subagent reports text landing in the wrong field or tab, or has no Chrome tools, stop the parallel
+   run and finish the remaining rows one at a time.
 1. **Check the browser first.** Load the `chrome-browser` skill and use Claude in Chrome (his signed-in Chrome),
    one new tab per application. Materials are already built (step 6). If Chrome or the computer can't be reached, skip step 2 and
    say "Browser not reachable: forms not filled" at the top of the daily file's Apply section and in the notification.
@@ -252,7 +273,8 @@ press Escape after the multi-select Active Security Clearance. Batch a whole for
 search as you type; Location (City) needs the typed city, then pick "Bellevue, Washington, United States".
 GPA is a 0.1-step list: 3.68 → "3.7 out of 4.0". Race appears only after Hispanic/Latino = No.
 
-**Workday** (`*.myworkdayjobs.com`): every company is a separate tenant with its own account.
+**Workday** (`*.myworkdayjobs.com`): **skipped by the apply run since 2026-11-30** (Justin applies himself). Notes
+kept for when he asks for help on one. Every company is a separate tenant with its own account.
 - Sign-in: Workday requires an account per company. Never create it or type a password: stop on the sign-in page,
   mark the job "needs you: sign-in", and continue once Justin has signed in (Chrome keeps the session).
 - Flow: Apply → "Apply Manually" (skip "Autofill with Resume", which creates duplicate, mis-parsed entries) →

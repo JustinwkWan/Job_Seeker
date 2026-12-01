@@ -12,7 +12,7 @@ A failing job is listed under **Not eligible** with the reason and not scored.
 | Degree | Requires an MS or PhD |
 | Experience | Requires 3+ years (2 years or less passes, whatever the title says) |
 | Clearance | Requires an *active* security clearance (eligibility to obtain one is only a flag) |
-| Location | The job isn't actually in Seattle / California / New York / Remote US once you read it |
+| Location | The job isn't in the United States or Remote US once you read it (any US city or state passes) |
 | Posting status | Page says it's closed / no longer accepting applications |
 
 **Graduation window is not a gate.** A posting that asks for a later graduation date (e.g. "Fall 2026 –
@@ -31,7 +31,7 @@ clearance eligibility, no visa sponsorship, on-site only, travel >25%.
 | **Level fit** | 20 | New grad / SWE I / 0–1 yr, window includes June 2026 = 20 · 0–2 yrs = 17 · class-of-2027 window or "2027" in title = 15 · 1–3 yrs = 10 · 2+ yrs = 6 |
 | **Preferred / domain match** | 15 | Preferred quals met + overlap with his domains: AI agents/LLM/RAG, backend APIs, distributed systems/K8s, concurrency/C++, networking/security |
 | **ATS keyword coverage** | 15 | Of the JD's ~10 most important technical keywords, how many appear **literally** on the resume. A skill he has but doesn't name counts as a miss here, which is the point: it becomes a resume tweak. |
-| **Location** | 10 | Seattle area = 10 · Remote US = 9 · California / New York = 8 |
+| **Location** | 10 | Seattle area = 10 · Remote US = 9 · California / New York = 8 · any other US location = 7 |
 | **Freshness** | 5 | Company posting date within the last 12 hours or dated today = 5 · 12–24 hours or dated yesterday = 3. Anything older is stale and never scored (see RUNBOOK freshness rule) |
 
 ## Tiers

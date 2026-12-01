@@ -49,7 +49,24 @@ SOURCES = {
     "dreamworkhq": "https://github.com/dreamworkhq/New-Grad-Software-Engineer-Jobs.git",
 }
 
-# ---------- location filter: Seattle area, California, New York, Remote (US) ----------
+# ---------- location filter: anywhere in the US or Remote (US) (broadened 2026-11-30) ----------
+# Seattle / California / New York keep their own buckets (they score higher); every other US
+# location lands in "Other US".
+US_STATES = {
+    "al","ak","az","ar","co","ct","de","dc","fl","ga","hi","id","il","in","ia","ks","ky","la","me","md",
+    "ma","mi","mn","ms","mo","mt","ne","nv","nh","nj","nm","nc","nd","oh","ok","or","pa","ri","sc","sd",
+    "tn","tx","ut","vt","va","wa","wv","wi","wy","pr"}
+US_STATE_NAMES = (
+    "alabama|alaska|arizona|arkansas|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|"
+    "indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|"
+    "missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|north carolina|north dakota|ohio|"
+    "oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|"
+    "virginia|washington|west virginia|wisconsin|wyoming|puerto rico|district of columbia")
+US_HINT = re.compile(r"\b(united states|usa|u\.s\.a?|us|" + US_STATE_NAMES + r")\b", re.I)
+NON_US = re.compile(r"\b(canada|ontario|toronto|vancouver|montreal|quebec|british columbia|alberta|mexico|uk|"
+                    r"united kingdom|london|india|bangalore|bengaluru|hyderabad|germany|berlin|ireland|dublin|"
+                    r"poland|singapore|australia|brazil|israel|netherlands|amsterdam|france|paris|spain|japan|"
+                    r"china|taiwan|korea|philippines|romania|portugal|argentina|colombia|emea|apac|latam|europe)\b", re.I)
 SEATTLE_AREA = {
     "seattle", "bellevue", "redmond", "kirkland", "bothell", "issaquah", "sammamish",
     "renton", "everett", "tacoma", "lynnwood", "woodinville", "kent", "tukwila",
@@ -70,6 +87,13 @@ def location_bucket(loc: str):
     if l in {"remote in usa", "remote in us", "remote", "united states", "usa", "us",
              "remote, united states", "united states (remote)"}:
         return "Remote"
+    parts = [x.strip() for x in l.split(",")]
+    if any(x in US_STATES for x in parts[1:]):  # "Vancouver, WA" is US even though Vancouver BC isn't
+        return "Remote" if "remote" in l else "Other US"
+    if NON_US.search(l):
+        return None
+    if US_HINT.search(l):
+        return "Remote" if "remote" in l else "Other US"
     return None
 
 
@@ -88,6 +112,24 @@ EXCLUDE_TITLE = re.compile(
 # level III+ titles are almost always 3+ years. Level II / plain titles are kept: the run reads the
 # description and keeps the job only if it asks for 2 years or less (see RUNBOOK "Experience rule").
 LEVEL_UP = re.compile(r"\b(iii|iv|3|4)\b(?!.*\b(new grad|early career|university)\b)", re.I)
+# A title that says new grad / early career / entry level / university passes the softer excludes
+# (QA/test, embedded, data science, solutions/support engineer, analyst) so scoring decides. Seniority,
+# intern, hardware/mechanical, clearance and non-engineering excludes still apply. (broadened 2026-11-30)
+NEW_GRAD_TITLE = re.compile(r"\b(new grad(uate)?|early career|entry[- ]level|university grad(uate)?|college grad(uate)?|"
+                            r"graduate (software|engineer)|class of 20\d\d|20\d\d (start|grad))\b", re.I)
+HARD_EXCLUDE = re.compile(
+    r"\b(senior|sr\.?|staff|principal|lead|manager|director|intern(ship)?|co-?op|phd|ph\.d|postdoc|"
+    r"hardware|electrical|mechanical|fpga|asic|rf|analog|technician|sales|recruit|marketing|accountant|"
+    r"clearance|ts/sci|temporary|part[- ]time|contract|master'?s|military|vice president|vp)\b", re.I)
+
+
+class _NewGradOK:
+    @staticmethod
+    def search(title):
+        return bool(NEW_GRAD_TITLE.search(title)) and not HARD_EXCLUDE.search(title)
+
+
+NEW_GRAD_OK = _NewGradOK()
 INCLUDE_TITLE = re.compile(r"\b(engineer|engineering|developer|sde|swe|programmer|resident)\b", re.I)
 
 # title keywords -> rough relevance (pre-score only; the real score comes from the JD)
@@ -347,7 +389,7 @@ def main():
         title = x["title"]
         if excluded and excluded.search(x["company"].strip()):
             continue
-        if EXCLUDE_TITLE.search(title) or not INCLUDE_TITLE.search(title):
+        if (EXCLUDE_TITLE.search(title) and not NEW_GRAD_OK.search(title)) or not INCLUDE_TITLE.search(title):
             continue
         if LEVEL_UP.search(title) and not re.search(r"new grad|early career|university", title, re.I):
             continue

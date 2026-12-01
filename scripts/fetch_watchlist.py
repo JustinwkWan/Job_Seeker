@@ -56,8 +56,17 @@ CALIF = r"california|\bca\b|us-ca|san francisco|bay area|san jose|sunnyvale|moun
 NEWYORK = r"new york|\bny\b|nyc|us-ny"
 REMOTE_US = r"remote.{0,25}(us|usa|united states|u\.s\.)|(us|usa|united states).{0,25}remote|^remote$"
 # for companies with "any_us_location": true (a US office outside Justin's usual locations)
-ANY_US = r"united states|\busa?\b|, ?[a-z]{2}, ?us\b|\b(tx|va|ma|dc|ks|co|az|il|ga|fl|nc|md|or|ut|mi|oh|pa)\b|" \
+ANY_US = r"united states|\busa?\b|, ?[a-z]{2}, ?us\b|\b(tx|va|ma|dc|ks|co|az|il|ga|fl|nc|md|or|ut|mi|oh|pa|" \
+         r"al|ar|ct|de|hi|ia|id|in|ky|la|me|mn|mo|ms|mt|nd|ne|nh|nj|nm|nv|ok|ri|sc|sd|tn|vt|wi|wv|wy)\b|" \
+         r"texas|virginia|massachusetts|illinois|georgia|florida|north carolina|colorado|arizona|utah|oregon|" \
+         r"michigan|ohio|pennsylvania|minnesota|missouri|tennessee|wisconsin|indiana|maryland|new jersey|" \
+         r"houston|seattle|pittsburgh|philadelphia|minneapolis|nashville|raleigh|salt lake|phoenix|portland|" \
          r"washington,? d\.?c|arlington|dallas|boston|austin|denver|chicago|atlanta|wichita"
+
+
+NON_US = r"\b(canada|ontario|toronto|vancouver|montreal|quebec|mexico|united kingdom|london|india|bangalore|" \
+         r"bengaluru|hyderabad|germany|berlin|ireland|dublin|poland|singapore|australia|brazil|israel|netherlands|" \
+         r"amsterdam|france|paris|spain|japan|china|taiwan|korea|emea|apac|latam|europe)\b"
 
 
 def buckets_for(text: str):
@@ -303,7 +312,8 @@ def main():
         for j in jobs:
             loc_text = j.pop("loc_text")
             b = buckets_for(loc_text)
-            if not b and c.get("any_us_location") and re.search(ANY_US, loc_text.lower()):
+            # broadened 2026-11-30: any US location counts for every company, not only any_us_location ones
+            if not b and re.search(ANY_US, loc_text.lower()) and not re.search(NON_US, loc_text.lower()):
                 b = ["Other US"]
             if not b or j["id"] in seen or j["url"] in seen or job_key(j["company"], j["title"]) in seen:
                 continue
