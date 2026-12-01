@@ -142,6 +142,10 @@
     "pronouns": "Some forms ask for pronouns (optional). Answer or leave blank?",
     "sexual_orientation_transgender": "Some forms (Workday, Ashby) ask optional LGBTQ+ self-ID questions. Answer or decline?",
     "workday_account_email_password": "Workday needs a separate account per company. Justin creates or signs in himself; confirm he wants to use justinwan777@gmail.com for these accounts.",
-    "nda_and_privacy_acknowledgments": "Some forms require you to type your name to agree to an NDA or acknowledge a privacy notice (Rubrik). Claude leaves these for you to complete yourself."
+    "nda_and_privacy_acknowledgments": "Some forms require you to type your name to agree to an NDA or acknowledge a privacy notice (Rubrik). Claude leaves these for you to complete yourself.",
+    "street_address": "Full street address (Inductive Automation asks for street, city, state, ZIP).",
+    "school_campus": "Which UW campus: Seattle or Bothell? (Inductive Automation asks for the campus city.)",
+    "outside_activities_investments_ip": "Robinhood asks one Yes/No covering: relatives at Robinhood or its vendors; outside business activities you want to continue (e.g. badminton coaching?); a >5% stake in a public company; investments in a private competitor/partner; IP you want to keep. Yes or No?",
+    "government_official": "Robinhood: have you been a government official in the last 5 years, were you referred by one, or are you related to / close with one? Yes or No? (Your UW research/TA roles are at a public university; say if that counts for you.)"
   }
 }
