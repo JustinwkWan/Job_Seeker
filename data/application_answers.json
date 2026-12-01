@@ -1,5 +1,5 @@
 {
-  "_note": "Justin's saved answers for job application forms. Fill every field from here, ask Justin only for fields that are null, then save his answer back so he is never asked twice. Never press Submit: stop with only the Submit button left. PRIVATE answers (work authorization, ITAR/US-person, voluntary self-identification) are deliberately NOT in this public repo: they live in the claude.ai 'Job Search' project doc claude/application-answers.md. Read them from there.",
+  "_note": "Justin's saved answers for job application forms. Fill every field from here. Anything not covered: leave it blank, add it to questions_for_justin, ask him, then move his answer into the right section and delete it from questions_for_justin so he is never asked twice. Never press Submit: stop with only the Submit button left. Work authorization and self-ID are kept here at Justin's request (2026-11-30); the repo is public.",
   "updated": "2026-11-30",
   "contact": {
     "first_name": "Justin",
@@ -29,7 +29,13 @@
     "ever_worked_for_this_company_before": "No (for every company)",
     "source": "Stated by Justin 2026-11-30"
   },
-  "work_authorization": "PRIVATE: see project doc claude/application-answers.md",
+  "work_authorization": {
+    "us_citizen": "Yes (U.S. citizen)",
+    "legally_authorized_to_work_in_us": "Yes, for any employer",
+    "requires_visa_sponsorship_now_or_future": "No",
+    "us_person_itar_ear": "Yes (U.S. citizen)",
+    "source": "Stated by Justin 2026-11-30; sponsorship and ITAR answers follow from citizenship"
+  },
   "logistics": {
     "willing_to_obtain_clearance": "Yes",
     "willing_to_relocate": "Yes, willing to work from anywhere",
@@ -43,7 +49,14 @@
     "can_perform_essential_functions": "Yes",
     "source_2026_11_30_b": "gre, active_security_clearance, can_perform_essential_functions stated by Justin 2026-11-30"
   },
-  "voluntary_self_identification": "PRIVATE: see project doc claude/application-answers.md",
+  "voluntary_self_identification": {
+    "gender": "Male",
+    "hispanic_or_latino": "No",
+    "race": "Asian",
+    "veteran_status": "Not a protected veteran",
+    "disability_status": null,
+    "source": "Stated by Justin 2026-11-30 (disability not yet answered)"
+  },
   "experience_for_questions": {
     "_note": "Use for form questions like 'years/experience with <language>', 'describe a project using X', or 'link a project'. Primary source is the master resume (resume/base.json = resume/Justin_Resume_base.pdf). Extra projects come from Justin's own descriptions and his portfolio site (justinwkwan.github.io). Only claim what is listed here; if a question asks about something not covered, ask Justin once and add the answer.",
     "years_of_professional_experience": "Internship only: Software Engineering Intern, Digital Omni Consulting, Jun–Sep 2025. Plus Undergrad Researcher (Sep 2024–Jun 2026) and TA (Jan 2024–Jun 2025) at UW.",
@@ -115,5 +128,12 @@
       }
     ],
     "source": "resume/base.json; Justin's statements (memory); justinwkwan.github.io portfolio, read 2026-11-30. Repo contents not yet read (this session's GitHub access covers only the job_seeker repo)."
+  },
+  "questions_for_justin": {
+    "_note": "Questions forms ask that the bank doesn't answer yet. Ask Justin, then move the answer to its section and remove it here.",
+    "disability_status": "Voluntary disability self-ID (Workday and most US forms, form CC-305): Yes / No / I don't wish to answer?",
+    "pronouns": "Some forms ask for pronouns (optional). Answer or leave blank?",
+    "sexual_orientation_transgender": "Some forms (Workday, Ashby) ask optional LGBTQ+ self-ID questions. Answer or decline?",
+    "workday_account_email_password": "Workday needs a separate account per company. Justin creates or signs in himself; confirm he wants to use justinwan777@gmail.com for these accounts."
   }
 }

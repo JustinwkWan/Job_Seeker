@@ -189,7 +189,7 @@ button left**. He reviews and presses Submit himself. **Never click Submit / Sen
    write `applications/YYYY-MM-DD_<Company>_<Role>/cover_letter.md` from the job description, the master resume
    (`resume/base.json`) and `data/application_answers.json` → `experience_for_questions`. About 250–350 words, one page.
    Claim only what those files back up; never claim a true gap. Don't put work-authorization, citizenship, ITAR,
-   or self-ID answers in it (the repo is public). Graduation date stays out. **Always say Justin is willing to work from anywhere** (any location, including fully
+   or self-ID answers in the cover letter. Graduation date stays out. **Always say Justin is willing to work from anywhere** (any location, including fully
    on-site). Style: direct and factual, no em or en
    dashes, no "it's not X, it's Y" pivots, no promotional tone, no padding to lists of three.
    Render it: `python3 scripts/cover_letter_pdf.py <dir>/cover_letter.md --company <Company>` (must be 1 page).
@@ -197,19 +197,52 @@ button left**. He reviews and presses Submit himself. **Never click Submit / Sen
    to ask: "Why <Company>?", "most challenging project"). Reuse an earlier company-wide answer when one exists
    (e.g. `applications/*SpaceX*/answers.md` → "Why SpaceX?") and add a role-specific line.
 4. **Fill the form** at the official apply link:
-   - Standard fields from `data/application_answers.json`. Work authorization, sponsorship, ITAR/US-person and
-     voluntary self-identification from the private project doc `claude/application-answers.md` (Projects tool,
-     `project_read`). These never go in the repo.
-   - Upload the tailored resume `resumes/YYYY-MM-DD/Justin_Resume_<Company>.pdf` and the cover-letter PDF.
-     Files must be on Justin's computer to upload: download them from the GitHub repo in that tab first
-     (github.com/JustinwkWan/job_seeker → the file → Download raw), then pick them from Downloads.
+   - Every answer comes from `data/application_answers.json`, including work authorization, sponsorship,
+     ITAR/US-person and voluntary self-identification (kept in the repo at Justin's request, 2026-11-30).
+   - **Use the Claude in Chrome extension** (`mcp__claude-in-chrome__*`). Its clicks are trusted input, and its
+     `file_upload` tool attaches files directly. If it isn't connected, stop and tell Justin before falling back
+     (see "Fallback: AppleScript Chrome control" below); don't spend the run debugging the fallback.
+   - Upload the tailored resume `resumes/YYYY-MM-DD/Justin_Resume_<Company>.pdf` and the cover-letter PDF with
+     `file_upload` from the local clone. Greenhouse's CSP blocks fetching them from GitHub inside the page.
    - "How did you hear": LinkedIn. "Worked here before": No. Start date: two weeks from today's date.
-   - A question the saved answers don't cover: leave it blank, list it in the daily file, and ask Justin in the
-     notification. When he answers, save it to `data/application_answers.json` (or the private project doc if it is
-     sensitive) so he is never asked twice.
+   - A question the saved answers don't cover: leave it blank, add it to `questions_for_justin` in
+     `data/application_answers.json`, list it in the daily file, and ask Justin in the notification. When he
+     answers, move the answer into its section and delete it from `questions_for_justin`.
    - If the site needs an account, a password, an email code or a CAPTCHA, stop on that form and list it as
      "needs you: sign-in". Never create accounts or enter passwords.
+   - **Before stopping, read every field back** (value shown and no "required" error) and fix any that didn't take.
+     A dropdown that shows a value can still be empty to the form if it was set programmatically.
    - Leave the tab open on the final review page with Submit unclicked.
+
+### Per-site notes
+
+**Greenhouse** (`job-boards.greenhouse.io`): one page. Dropdowns are react-select comboboxes; open each with a real
+click and click the option. Setting them through JavaScript (react-select `selectOption`) displays the value but the
+form still reports the field as required on Submit (found 2026-11-30, SpaceX #1). School, Degree and Discipline
+search as you type; Location (City) needs the typed city, then pick "Bellevue, Washington, United States".
+GPA is a 0.1-step list: 3.68 → "3.7 out of 4.0". Race appears only after Hispanic/Latino = No.
+
+**Workday** (`*.myworkdayjobs.com`): every company is a separate tenant with its own account.
+- Sign-in: Workday requires an account per company. Never create it or type a password: stop on the sign-in page,
+  mark the job "needs you: sign-in", and continue once Justin has signed in (Chrome keeps the session).
+- Flow: Apply → "Apply Manually" (skip "Autofill with Resume", which creates duplicate, mis-parsed entries) →
+  My Information → My Experience → Application Questions → Voluntary Disclosures → Self Identify → Review.
+  Stop on **Review**; the Submit button is there.
+- My Information: "How did you hear" is a nested picker (pick the source category, then LinkedIn); "Previously
+  worked here": No; country United States; phone type Mobile.
+- My Experience: add the Digital Omni internship and the UW roles from `resume/base.json`, Education (UW, B.S.
+  Computer Science, end June 2026), then upload the tailored resume with `file_upload` on the resume drop zone.
+  Leave Websites/LinkedIn filled from the answer bank.
+- Dropdowns are buttons that open a listbox; multi-selects are search boxes with checkboxes. Dates are MM/YYYY
+  segmented fields: type the digits into each segment.
+- Self Identify (disability form CC-305) needs a name and today's date plus the disability answer from the bank.
+- Each page validates on "Save and Continue"; read the error banner at the top and fix before moving on.
+
+### Fallback: AppleScript Chrome control (`mcp__remote-devices__Control_Chrome__*`)
+Only when the extension can't connect. Needs Chrome → View → Developer → **Allow JavaScript from Apple Events**
+(turn it off afterward). Its JavaScript runs in an isolated world and its events are untrusted, so react-select and
+Workday dropdowns won't open. It is good for text fields and uploads only (files relayed from a github.com tab with
+`postMessage`, since the job site's CSP blocks GitHub). Leave dropdowns to Justin and say so.
 5. **Report**: in the daily file, add an "Applications ready to submit" table (company, role, tab/link, cover letter,
    blanks left), and lead the notification with how many forms are waiting for Submit.
 

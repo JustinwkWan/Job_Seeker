@@ -2,7 +2,7 @@
 
 Fill each form in Justin's Chrome (Claude in Chrome), following the "Apply" section of RUNBOOK.md. **Stop on the final page with only Submit left; Justin presses Submit.** Mark the Status column as you go (`filled, waiting for Submit` / `needs you: sign-in` / `closed` / `submitted` once Justin confirms).
 
-Standard answers: `data/application_answers.json`. Work authorization, ITAR/US person, self-ID: project doc `claude/application-answers.md`.
+All answers (including work authorization, ITAR/US person, self-ID): `data/application_answers.json`. Open questions for Justin: its `questions_for_justin` section.
 Files to upload: download from https://github.com/JustinwkWan/job_seeker (file → Download raw) into Downloads first.
 
 | # | Job | Score | Apply link | Resume | Cover letter + answers | Status |
