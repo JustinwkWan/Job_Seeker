@@ -192,15 +192,23 @@ in parallel, or split the candidate list across subagents.
 
 8. **Commit and push**: `git add -A && git commit -m "Daily search YYYY-MM-DD: N fresh, M scored" && git pull --rebase && git push`.
 
-9. **Apply right away**: follow the "Apply" section below for every new QUEUE.md row (and any older row still
-   without a Status), in the same run. Each form stops with only Submit left; Justin presses Submit.
+9. **Notify**: the count of fresh postings, how many scored 65+ and 80+, the top 3 with scores and links, and how
+   many new QUEUE.md rows are ready for the apply run.
 
-10. **Notify**, leading with how many forms are waiting for Submit (or "Browser not reachable: forms not filled"),
-    then any questions for Justin, the count of fresh postings, how many scored 65+ and 80+, and the top 3 with scores and links.
+### Model tiers (three scheduled tasks, set 2026-11-30)
+
+| Run | Scheduled task | Model | When (Pacific) | Why this tier |
+|---|---|---|---|---|
+| Search, score, resumes, cover letters, essays (steps 1–9) | Daily job search | Opus | 10:45 | Writing quality and scoring judgment matter most |
+| Fill applications ("Apply" section) | Daily apply | Sonnet | 12:13 | Long browser sessions; reliable but cheaper |
+| Gmail → sheet ("Tracker" section) | Application tracker | Haiku | 19:43 | Simple email classification and row updates |
+
+The apply run starts from whatever the search run pushed. If today's `daily/` file isn't on main yet, it waits
+10 minutes and pulls once more, then applies to whatever QUEUE.md rows have no Status.
 
 ---
 
-## Apply (step 9 of the daily run; also run on request)
+## Apply (the "Daily apply" scheduled task, Sonnet; also run on request)
 
 Justin wants every **Apply today (80+) and Worth a look (65–79)** job filled in end to end in his own Chrome, stopped with **only the Submit
 button left**. He reviews and presses Submit himself. **Never click Submit / Send / Apply on the final step.**
@@ -227,8 +235,10 @@ button left**. He reviews and presses Submit himself. **Never click Submit / Sen
    - Leave the tab open on the final review page with Submit unclicked.
 
 3. **Report**: update each job's Status in QUEUE.md (`filled, waiting for Submit` / `needs you: sign-in` /
-   `closed`; `submitted` once Justin confirms). In the daily file, add an "Applications ready to submit" table (company, role, tab/link, cover letter,
-   blanks left), and lead the notification with how many forms are waiting for Submit.
+   `closed`; `submitted` once Justin confirms). In today's daily file, add an "Applications ready to submit" table
+   (company, role, tab/link, cover letter, blanks left). Commit ("Apply run YYYY-MM-DD: N filled"), `git pull --rebase`,
+   push, and notify: forms waiting for Submit first (or "Browser not reachable: forms not filled"), then sign-ins
+   needed, then questions for Justin.
 
 ### Per-site notes
 
@@ -265,7 +275,7 @@ Workday dropdowns won't open. It is good for text fields and uploads only (files
 
 ---
 
-## Tracker (Google Sheet, updated daily after the run)
+## Tracker (the "Application tracker" scheduled task, Haiku, 19:43 Pacific)
 
 Sheet: **Job Application Tracker**, https://docs.google.com/spreadsheets/d/1r4XD2En0-kF5BoFAUTWw9RxJeaFbAzebGfUZQfwHVkE
 (id `1r4XD2En0-kF5BoFAUTWw9RxJeaFbAzebGfUZQfwHVkE`). Tab `Applications` has one row per job (65+), tab `Summary`
@@ -276,7 +286,7 @@ Links are `=HYPERLINK(url,"label")` formulas; resume and cover-letter links poin
 Status values (dropdown): To check, Materials ready, Filled, waiting for Submit, Needs sign-in, Submitted, OA,
 Interview, Offer, Rejected, Closed, Skipped. Never move a row backwards (an OA row never returns to Submitted).
 
-The "Application tracker" scheduled task runs after the daily run and:
+The "Application tracker" scheduled task runs in the evening, after the search and apply runs, and:
 1. **Syncs from the repo**: adds a row for every 65+ job in today's `data/jobs.csv` / `applications/QUEUE.md` that
    the sheet lacks (match on the apply link), and copies QUEUE.md Status changes into the sheet.
 2. **Reads Gmail** (last 2 days, plus anything unread from companies in the sheet): application confirmations,
