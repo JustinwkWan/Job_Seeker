@@ -200,11 +200,12 @@ in parallel, or split the candidate list across subagents.
 | Run | Scheduled task | Model | When (Pacific) | Why this tier |
 |---|---|---|---|---|
 | Search, score, resumes, cover letters, essays (steps 1–9) | Daily job search | Opus | 10:45 | Writing quality and scoring judgment matter most |
-| Fill applications ("Apply" section) | Daily apply | Sonnet | 12:13 | Long browser sessions; reliable but cheaper |
+| Fill applications ("Apply" section) | Daily apply | Sonnet | started by the search run after its push (fallback 14:17) | Long browser sessions; reliable but cheaper |
 | Gmail → sheet ("Tracker" section) | Application tracker | Haiku | 19:43 | Simple email classification and row updates |
 
-The apply run starts from whatever the search run pushed. If today's `daily/` file isn't on main yet, it waits
-10 minutes and pulls once more, then applies to whatever QUEUE.md rows have no Status.
+The search run starts the apply run itself (fire_trigger on "Daily apply") as soon as its push succeeds. The apply
+task's own 14:17 schedule is a fallback: it skips if main already has an "Apply run <today>" commit, so the apply
+run always makes that commit, even when nothing was filled.
 
 ---
 
