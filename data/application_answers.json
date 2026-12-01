@@ -1,5 +1,5 @@
 {
-  "_note": "Justin's saved answers for job application forms. Whoever fills an application uses these and asks Justin only for fields that are null here, then saves his answer back to this file so he is never asked twice. Never press Submit: stop with only the Submit button left. 'source' says where each answer came from.",
+  "_note": "Justin's saved answers for job application forms. Fill every field from here, ask Justin only for fields that are null, then save his answer back so he is never asked twice. Never press Submit: stop with only the Submit button left. PRIVATE answers (work authorization, ITAR/US-person, voluntary self-identification) are deliberately NOT in this public repo: they live in the claude.ai 'Job Search' project doc claude/application-answers.md. Read them from there.",
   "updated": "2026-11-30",
 
   "contact": {
@@ -10,8 +10,8 @@
     "city_state": "Bellevue, WA",
     "linkedin": "https://linkedin.com/in/justin-wk-wan",
     "website": "https://justinwkwan.github.io",
-    "github": null,
-    "source": "resume/base.json"
+    "github": "https://github.com/JustinwkWan",
+    "source": "resume/base.json; GitHub per Justin ('the link on my resume', i.e. justinwkwan.github.io -> github.com/JustinwkWan)"
   },
 
   "education": {
@@ -19,38 +19,30 @@
     "degree": "B.S. Computer Science",
     "major_gpa": "3.73",
     "overall_gpa": null,
-    "graduation": "June 2026 (inferred from resume dates; confirm)",
+    "graduation": "June 2026",
+    "graduation_on_resume": "No. Justin wants the graduation date kept OFF the resume; enter it only in form fields that ask for it.",
     "sat": "1450",
     "act": "None (did not take the ACT)",
-    "source": "resume/base.json; SAT/ACT stated by Justin 2026-11-30"
+    "source": "Stated by Justin 2026-11-30"
   },
 
   "history": {
     "ever_worked_for_government": "No",
     "ever_worked_for_this_company_before": null,
-    "source": "government: stated by Justin 2026-11-30"
+    "source": "Stated by Justin 2026-11-30"
   },
 
-  "work_authorization": {
-    "authorized_to_work_in_us": null,
-    "requires_sponsorship_now_or_future": null,
-    "itar_us_person": null,
-    "willing_to_obtain_clearance": null
-  },
+  "work_authorization": "PRIVATE: see project doc claude/application-answers.md",
 
   "logistics": {
-    "willing_to_relocate": null,
-    "willing_to_work_onsite": null,
-    "earliest_start_date": null,
+    "willing_to_obtain_clearance": "Yes",
+    "willing_to_relocate": "Yes",
+    "willing_to_work_onsite": "Yes, fully on-site",
+    "earliest_start_date": "Two weeks from the date of the application (same for every position)",
+    "salary_expectation": "Open / negotiable",
     "how_did_you_hear": null,
-    "salary_expectation": null
+    "source": "Stated by Justin 2026-11-30"
   },
 
-  "voluntary_self_identification": {
-    "gender": null,
-    "race_ethnicity": null,
-    "veteran_status": null,
-    "disability_status": null,
-    "_hint": "Use 'Decline to self-identify' for any of these if Justin prefers."
-  }
+  "voluntary_self_identification": "PRIVATE: see project doc claude/application-answers.md"
 }
