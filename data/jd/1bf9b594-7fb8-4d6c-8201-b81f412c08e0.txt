@@ -1,0 +1,46 @@
+System Software Engineer
+At Coco, we’re reimagining last-mile delivery with a fleet of robots built for the real world. Our mission is to make delivery more accessible, reliable, and sustainable—and robotics is at the heart of it all.
+
+As a System Software Engineer on the robot software team, you’ll help build the core software that powers every Coco robot. You will help build and maintain the core operating system software of our robots, including Linux applications, sensor drivers / data collection, communication protocols and ROS-based applications. Your work ships to real robots on real sidewalks, and you’ll see its impact quickly. This role is open to new graduates and engineers with 1–3 years of experience.
+
+About the Team
+
+We are the Robot Software team at Coco, responsible for the core software that runs our robot fleet. You'll join a team of engineers building embedded firmware, Linux system updates, ROS integration, and teleoperation support. You'll also work closely with partner teams, including electrical engineering, mechanical engineering, and backend services, to build an end-to-end delivery business powered by our robots.
+
+What You’ll Do
+
+ - Work as part of a small team building the complete software stack for Coco robots
+
+ - Build and maintain software across the robot, including
+   
+   - Embedded software / peripherals
+   
+   - Core Linux runtime
+   
+   - Docker applications
+   
+   - Backend communication protocols
+
+ - Debug complex robotics systems in the field and in simulation
+
+ - Collaborate with autonomy, hardware, and teleops teams to deliver production-ready systems
+
+Basic Qualifications
+
+ - BS in Robotics, CS, CE, EE, or equivalent
+
+ - Solid modern (C++11 and later) C++ fundamentals
+
+ - Understanding of embedded Linux systems including process lifecycle, package management, and containers
+
+ - Understanding of multi-process architectures (synchronization, inter process communication)
+
+Preferred Qualifications
+
+ - Experience with sensor acquisition and drivers (IMU, Magnetometer, etc)
+
+ - Experience with ROS2 or other robotics frameworks
+
+ - Experience with Rust (multiple parts of our stack have already adopted Rust for package availability and stability reasons)
+
+ - Understanding of system performance and power optimization
