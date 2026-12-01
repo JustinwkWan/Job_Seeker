@@ -265,6 +265,30 @@ Workday dropdowns won't open. It is good for text fields and uploads only (files
 
 ---
 
+## Tracker (Google Sheet, updated daily after the run)
+
+Sheet: **Job Application Tracker**, https://docs.google.com/spreadsheets/d/1r4XD2En0-kF5BoFAUTWw9RxJeaFbAzebGfUZQfwHVkE
+(id `1r4XD2En0-kF5BoFAUTWw9RxJeaFbAzebGfUZQfwHVkE`). Tab `Applications` has one row per job (65+), tab `Summary`
+counts statuses with formulas. Columns: Date found | Company | Role | Location | Score | Tier | Job board |
+Apply link | Resume | Cover letter | Status | Date applied | Last updated | Latest email | Next step | Notes.
+Links are `=HYPERLINK(url,"label")` formulas; resume and cover-letter links point at the files on GitHub.
+
+Status values (dropdown): To check, Materials ready, Filled, waiting for Submit, Needs sign-in, Submitted, OA,
+Interview, Offer, Rejected, Closed, Skipped. Never move a row backwards (an OA row never returns to Submitted).
+
+The "Application tracker" scheduled task runs after the daily run and:
+1. **Syncs from the repo**: adds a row for every 65+ job in today's `data/jobs.csv` / `applications/QUEUE.md` that
+   the sheet lacks (match on the apply link), and copies QUEUE.md Status changes into the sheet.
+2. **Reads Gmail** (last 2 days, plus anything unread from companies in the sheet): application confirmations,
+   rejections, online assessments (HackerRank, CodeSignal, Codility, HireVue and the like), interview requests and
+   offers. Match each email to a row by company (and role when the email names it). Set Status, Latest email
+   (`YYYY-MM-DD: <subject>`), Next step (OA deadline, who to reply to), Last updated. A confirmation email ("we
+   received your application") sets Submitted and Date applied when the row was still Filled/Materials ready.
+   Never reply to, label, archive or delete email.
+3. Notifies Justin only when something changed: new OA/interview/offer first (with deadlines), then rejections.
+
+---
+
 ## Monthly run (first weekday of the month)
 
 1. Load `data/jobs.csv`. Use rows with `jd_read=yes` from the previous calendar month for skill stats,
