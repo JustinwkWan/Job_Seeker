@@ -1,0 +1,35 @@
+Systems Software Engineer
+Software Engineer at Apple in San Diego, California | Dreamwork 
+ dreamwork _ Pricing Resume editor Research Ghosting Index Blog How to About Pricing Resume editor Research Ghosting Index Blog How to About 
+ Resources 
+ Sign In Join Now 
+ Home · Apple · Systems Software Engineer 
+ Apple 
+ San Diego, California, United States 
+ Systems Software Engineer
+ Posted yesterday
+ Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple TV, plus explore accessories, entertainment, and expert device support.
+ $123k - $214k
+ Source-provided salary
+ Interested in this role?
+ Start for free 
+ Dreamwork can write a resume and cover letter tailored to this Systems Software Engineer role at Apple, and on Pro or Dreamer it can submit the application for you when you tap Apply.
+ View original posting 
+ Details
+ Type Full-time 
+ Department Hardware 
+ Level JUNIOR 
+ Function Engineering 
+ In this role you will be responsible for developing, debugging and maintaining internal software running on many Apple products. You will have the opportunity to work with a wide variety of worldwide cross-functional teams including Hardware Engineering, Software Engineering, Operations, and our Contract Manufacturing partners. You will engage with many products from early development through mass production where your contributions will directly impact hardware quality and end user experiences.
+ Minimum Qualifications
+ BS in CS/CE/EE and 0-2+ years of software engineer career experience
+Expertise in at least one of C++/Objective-C/Swift
+Experience developing drivers/applications in Unix, Linux, or macOS
+ Preferred Qualifications
+ Experience with building embedded system architectures and using interfaces such as I2C, USB, PCIe
+Experience building and debugging distributed applications
+Experience debugging at all levels of an operating system
+Experience with Python/Lua/Bash
+Proven task management
+Effective communication skills
+ 

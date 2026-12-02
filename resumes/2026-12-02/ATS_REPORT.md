@@ -4,6 +4,7 @@ Each tailored resume is scored against its job's own description and compared wi
 
 | Resume | Job | Master | Tailored | Change | Still missing (true gaps) |
 |---|---|---|---|---|---|
+| [Justin_Resume_Toyota.pdf](Justin_Resume_Toyota.pdf) | Engineer – Software Development Engineering (Other US) | 76 | **86** | +10 | C# / .NET, Go, GCP, Azure, Terraform, Debugging / failure diagnosis |
 | [Justin_Resume_ScoutAI.pdf](Justin_Resume_ScoutAI.pdf) | Software Engineer, Agent Harnessing (New Grad, 2027) (California) | 81 | **87** | +6 | Prompt engineering, Fine-tuning, PyTorch |
 | [Justin_Resume_OctantBio.pdf](Justin_Resume_OctantBio.pdf) | Software Engineer, Agentic Discovery (California) | 72 | **87** | +15 | Hardware test / instrumentation, Configuration management · ⚠️ addable but missing: Sensors / data acquisition |
 | [Justin_Resume_MorganStanley.pdf](Justin_Resume_MorganStanley.pdf) | Consultant Conversion - Developer - Associate (New York) | 83 | **89** | +6 | NoSQL, Configuration management |
@@ -20,12 +21,29 @@ Each tailored resume is scored against its job's own description and compared wi
 | [Justin_Resume_Cisco.pdf](Justin_Resume_Cisco.pdf) | Software Engineer Full Stack / Backend II (Full-Time) - United States (California) | 76 | **80** | +4 | Go, GCP, Azure, Terraform, Debugging / failure diagnosis |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Flight Software Engineer (Starlink Mobile) (Seattle) | 67 | **79** | +12 | Rust, Operating systems |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Ads Serving (California) | 68 | **75** | +7 | Rust, Scala, Operating systems |
+| [Justin_Resume_MiniMed.pdf](Justin_Resume_MiniMed.pdf) | Software Development Engineer in Test I (California) | 62 | **92** | +30 | Hardware test / instrumentation, Debugging / failure diagnosis |
 | [Justin_Resume_GeneralDynamicsMissionSystems.pdf](Justin_Resume_GeneralDynamicsMissionSystems.pdf) | Software Engineer Entry Level (Other US) | 94 | **97** | +3 | - |
 | [Justin_Resume_RTX.pdf](Justin_Resume_RTX.pdf) | Associate Software Engineer I - CDS / Engine System Software (Onsite) (Other US) | 86 | **98** | +12 | - |
 | [Justin_Resume_OccidentalPetroleum.pdf](Justin_Resume_OccidentalPetroleum.pdf) | Full-Stack Software Engineer (University Relations) (Other US) | 69 | **81** | +12 | C# / .NET, Angular, PostgreSQL, Azure, Terraform |
 | [Justin_Resume_RedTechRecruitment.pdf](Justin_Resume_RedTechRecruitment.pdf) | Infrastructure Engineer | Kubernetes & Python (California) | 84 | **89** | +5 | GCP, Azure, Terraform |
 | [Justin_Resume_Tencent.pdf](Justin_Resume_Tencent.pdf) | Multimodal Large Language Model Data Engineer (California) | 74 | **80** | +6 | Go, Rust, Spark, Flink, Ray, Inference / serving |
 | [Justin_Resume_FullStory.pdf](Justin_Resume_FullStory.pdf) | Data Engineer (Other US) | 73 | **81** | +8 | Go, Spark, Airflow, Debugging / failure diagnosis |
+
+## Toyota: Engineer – Software Development Engineering (Other US)
+
+**ATS score: 86/100** (tailored) · based on full JD
+
+| Part | Score | Detail |
+|---|---|---|
+| Hard-skill match | 31.3/45 | 15/21 keywords |
+| Skills placement | 10.0/10 | 0 matched keywords only in bullets |
+| Job title | 10/10 | all 4 title words found |
+| Education | 10/10 | requires BS |
+| Experience | 10/10 | no years stated |
+| Parseability | 15/15 | ✅ Text is machine-readable (609 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+
+- **Matched:** REST APIs (req), Testing (req), Python (req), Java (req), TypeScript (req), JavaScript (req), AWS (req), Git (req), Security (req), AI agents, MCP, Docker / containers, CI/CD, Code review, Error handling / fault recovery
+- **Missing:** C# / .NET (req), Go (req), GCP (req), Azure (req), Debugging / failure diagnosis (req), Terraform
 
 ## Scout AI: Software Engineer, Agent Harnessing (New Grad, 2027) (California)
 
@@ -288,6 +306,22 @@ Each tailored resume is scored against its job's own description and compared wi
 - **Matched:** Observability / monitoring, Performance / real-time, Python, Java, C++, Distributed systems
 - **Missing:** Rust, Scala, Operating systems
 - **In bullets but not in Skills:** Performance / real-time
+
+## MiniMed: Software Development Engineer in Test I (California)
+
+**ATS score: 92/100** (tailored) · based on full JD
+
+| Part | Score | Detail |
+|---|---|---|
+| Hard-skill match | 37.0/45 | 7/9 keywords |
+| Skills placement | 10.0/10 | 0 matched keywords only in bullets |
+| Job title | 10/10 | all 5 title words found |
+| Education | 10/10 | requires BS |
+| Experience | 10/10 | no years stated |
+| Parseability | 15/15 | ✅ Text is machine-readable (600 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+
+- **Matched:** Testing (req), Python (req), JavaScript (req), Git (req), Embedded / firmware, Device communication (serial/BLE/I2C), Security
+- **Missing:** Debugging / failure diagnosis (req), Hardware test / instrumentation
 
 ## General Dynamics Mission Systems: Software Engineer Entry Level (Other US)
 

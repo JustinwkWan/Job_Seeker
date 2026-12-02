@@ -2,10 +2,11 @@
 
 Each resume is graded by a mock of the ATS its job is posted on (Workday for myworkdayjobs.com links, Greenhouse for everything else). How the mocks work and which numbers are guesses: top of `scripts/mock_ats.py`. Research: project docs `workday-ats-research.md` and `greenhouse-ats-research.md`.
 
-**20/22 pass.**
+**21/24 pass.**
 
 | Resume | Job | ATS | Result | Pass |
 |---|---|---|---|---|
+| [Justin_Resume_Toyota.pdf](Justin_Resume_Toyota.pdf) | Engineer – Software Development Engineering (Other US) | Workday | A | ✅ |
 | [Justin_Resume_ScoutAI.pdf](Justin_Resume_ScoutAI.pdf) | Software Engineer, Agent Harnessing (New Grad, 2027) (California) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_OctantBio.pdf](Justin_Resume_OctantBio.pdf) | Software Engineer, Agentic Discovery (California) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_MorganStanley.pdf](Justin_Resume_MorganStanley.pdf) | Consultant Conversion - Developer - Associate (New York) | Workday | A | ✅ |
@@ -22,12 +23,43 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 | [Justin_Resume_Cisco.pdf](Justin_Resume_Cisco.pdf) | Software Engineer Full Stack / Backend II (Full-Time) - United States (California) | Workday | D | ❌ |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Flight Software Engineer (Starlink Mobile) (Seattle) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer, Ads Serving (California) | Greenhouse | Good Match | ✅ |
+| [Justin_Resume_MiniMed.pdf](Justin_Resume_MiniMed.pdf) | Software Development Engineer in Test I (California) | Workday | C | ❌ |
 | [Justin_Resume_GeneralDynamicsMissionSystems.pdf](Justin_Resume_GeneralDynamicsMissionSystems.pdf) | Software Engineer Entry Level (Other US) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_RTX.pdf](Justin_Resume_RTX.pdf) | Associate Software Engineer I - CDS / Engine System Software (Onsite) (Other US) | Workday | A | ✅ |
 | [Justin_Resume_OccidentalPetroleum.pdf](Justin_Resume_OccidentalPetroleum.pdf) | Full-Stack Software Engineer (University Relations) (Other US) | Workday | A | ✅ |
 | [Justin_Resume_RedTechRecruitment.pdf](Justin_Resume_RedTechRecruitment.pdf) | Infrastructure Engineer | Kubernetes & Python (California) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_Tencent.pdf](Justin_Resume_Tencent.pdf) | Multimodal Large Language Model Data Engineer (California) | Workday | A | ✅ |
 | [Justin_Resume_FullStory.pdf](Justin_Resume_FullStory.pdf) | Data Engineer (Other US) | Greenhouse | Partial Match | ❌ |
+
+## Toyota: Engineer – Software Development Engineering (Other US)
+
+**Workday mock: A** ✅ PASS · basic 5/5 met · preferred 4/4 met · avg match 1.00
+- ✅ *basic* — Bachelor’s degree in Computer Science, Engineering, Information Technology, or a related field, or equivalent  → degree found: B.S.
+- ✅ *basic* — Hands-on experience writing, debugging, and testing software in at least one programming language, such as Pyt → any of Python, Java, TypeScript, JavaScript, C# / .NET, Go, Testing, Debugging / failure diagnosis; found Python, Java, TypeScript, JavaScript, Testing
+- ✅ *basic* — Experience using Git (ex: create branches, commit changes, push changes to remote, merge changes into the main → needs Git; found Git
+- ✅ *basic* — Working with REST APIs and writing automated tests in a software project → needs REST APIs, Testing; found REST APIs, Testing
+- ✅ *basic* — Foundational knowledge of at least one cloud platform, such as AWS, Azure, or Google Cloud, including basic in → any of AWS, GCP, Azure, Security; found AWS, Security
+- ⚪ *basic* — Experience contributing to a team project, including documenting technical work, discussing implementation dec → not screenable from a resume
+- ✅ *preferred* — Coursework or project experience building an AI assistant, agent, or AI-native application using language mode → any of REST APIs, AI agents; found REST APIs, AI agents
+- ✅ *preferred* — Project experience building or troubleshooting MCP servers, MCP clients, or integrations between developer too → any of MCP; found MCP
+- ✅ *preferred* — Hands-on exposure to infrastructure as code tools, such as Terraform or AWS CloudFormation, or container tools → any of AWS, Docker / containers, Terraform; found AWS, Docker / containers
+- ✅ *preferred* — Experience configuring a continuous integration pipeline or implementing automated test generation and validat → any of CI/CD; found CI/CD
+- ⚪ *preferred* — What We’ll Bring → not screenable from a resume
+- ⚪ *preferred* — During your interview process, our team can fill you in on all the details of our industry-leading benefits an → not screenable from a resume
+- ⚪ *preferred* — A work environment built on teamwork, flexibility, and respect → not screenable from a resume
+- ⚪ *preferred* — Professional growth and development programs to help advance your career, as well as tuition reimbursement → not screenable from a resume
+- ⚪ *preferred* — Toyota Team Member Lease Vehicle Program (if applicable) → not screenable from a resume
+- ⚪ *preferred* — Comprehensive health care and wellness plans for your entire family → not screenable from a resume
+- ⚪ *preferred* — Toyota 401(k) Savings Plan featuring a company match, as well as an annual retirement contribution from Toyota → not screenable from a resume
+- ⚪ *preferred* — Referral services related to prenatal services, adoption, childcare, schools and more → not screenable from a resume
+- ⚪ *preferred* — Tax Advantaged Accounts (Health Savings Account, Health Care FSA, Dependent Care FSA) → not screenable from a resume
+- ⚪ *preferred* — Relocation assistance (if applicable) → not screenable from a resume
+- ⚪ *preferred* — Our success begins and ends with our people. We embrace all perspectives and value unique human experiences. R → not screenable from a resume
+- ⚪ *preferred* — Applicants for our positions are considered without regard to race, ethnicity, national origin, sex, sexual or → not screenable from a resume
+- ⚪ *preferred* — Have a question, need assistance with your application or do you require any special accommodations? Please se → not screenable from a resume
+- Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
+- ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
+- 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**; **Visa sponsorship**; **Relocation**
 
 ## Scout AI: Software Engineer, Agent Harnessing (New Grad, 2027) (California)
 
@@ -168,6 +200,26 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**
+
+## MiniMed: Software Development Engineer in Test I (California)
+
+**Workday mock: C** ❌ FAIL · basic 5/6 met · preferred 2/2 met · avg match 0.88
+- ✅ *basic* — Bachelor's degree in Computer Science, Computer/Electrical Engineering, or a related field. → degree found: B.S.
+- ✅ *basic* — 0–1 years of software engineering or test automation experience. Internships, co-ops and academic projects cou → any of Testing; found Testing
+- ✅ *basic* — Programming: working knowledge of JavaScript and/or Python. → any of Python, JavaScript; found Python, JavaScript
+- ✅ *basic* — Testing fundamentals: understanding of functional, regression and end-to-end testing concepts. → needs Testing; found Testing
+- ✅ *basic* — Source control: familiarity with Git. → needs Git; found Git
+- ❌ *basic* — Problem solving: good debugging and analytical skills, and an eagerness to learn. → needs Debugging / failure diagnosis; found none
+- ⚪ *basic* — #BetterDaysStartNow → not screenable from a resume
+- ⚪ *basic* — The above statements are intended to describe the general nature and level of work being performed by employee → not screenable from a resume
+- ⚪ *basic* — The physical demands described within the Responsibilities section of this job description are representative  → not screenable from a resume
+- ✅ *preferred* — Exposure to embedded systems or firmware testing, through coursework, projects or internships. → any of Testing, Embedded / firmware; found Testing, Embedded / firmware
+- ⚪ *preferred* — Exposure to lab equipment. → not screenable from a resume
+- ✅ *preferred* — Basic knowledge of communication protocols such as BLE. → any of Device communication (serial/BLE/I2C); found Device communication (serial/BLE/I2C)
+- ⚪ *preferred* — Interest in medical devices or other safety-critical systems. → not screenable from a resume
+- Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
+- ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
+- 📝 Knockout questions to expect (answered on the form, not graded from the resume): **On-site / in-office days**
 
 ## General Dynamics Mission Systems: Software Engineer Entry Level (Other US)
 

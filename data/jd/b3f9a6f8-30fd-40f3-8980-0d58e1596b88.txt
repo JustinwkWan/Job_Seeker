@@ -1,0 +1,60 @@
+Associate Software Engineer
+Software Engineer at Veradigm in Raleigh, North Carolina | Dreamwork 
+ dreamwork _ Pricing Resume editor Research Ghosting Index Blog How to About Pricing Resume editor Research Ghosting Index Blog How to About 
+ Resources 
+ Sign In Join Now 
+ Home · Veradigm · Associate Software Engineer 
+ Veradigm 
+ Raleigh, North Carolina, United States 
+ Associate Software Engineer
+ Posted yesterday
+ $75k - $105k
+ Dreamwork estimate — not employer-provided
+ Interested in this role?
+ Start for free 
+ Dreamwork can write a resume and cover letter tailored to this Associate Software Engineer role at Veradigm, and on Pro or Dreamer it can submit the application for you when you tap Apply.
+ View original posting 
+ Details
+ Type Full-time 
+ Level JUNIOR 
+ Function Engineering 
+ This team builds and runs cloud-based healthcare applications that exchange clinical data securely with internal and external clients. The applications run on AWS using serverless and event-driven services, handle protected health information (PHI), and integrate with data platforms and outside systems through secure file transfer and APIs.
+ As an Associate Software Engineer, you will turn requirements and acceptance criteria into working, tested code. You will apply computer science and engineering fundamentals in one or more programming or scripting languages to build new features and to enhance and maintain existing services. Senior engineers and architects will mentor you, and you will take on more of the design work as you grow.
+ This is a hybrid position, expectation is 2 days a week onsite in our Raleigh office. 
+ Job Responsibilities: 
+ Work with Business Analysts and Product to make sure requirements and acceptance criteria are understood before work starts
+ Design, develop and test application components, such as backend services, APIs, data integrations and scheduled jobs
+ Write and run unit and integration tests as defined by the team, and fix the defects they find
+ Follow team coding standards, secure-coding practices and HIPAA/PHI handling rules in every change
+ Write technical specifications, code and unit test plans that trace back to the functional specification
+ Produce technical, runbook and installation documentation for internal and external use as needed
+ Deliver committed development, testing and documentation work on schedule
+ Help with production support and troubleshooting, using logs and monitoring
+ Job Requirements: 
+ Education: Bachelor’s Degree or equivalent Technical / Business experience
+ Work Experience: 0-2 years
+ Required:
+ Working knowledge of at least one programming or scripting language (for example C#/.NET, Python, TypeScript/Node.js or Java), from coursework, internships, projects or work
+ Understanding of core computer science concepts: data structures, algorithms, object-oriented design and basic database concepts
+ Familiarity with source control (Git) and pull-request-based code review
+ Ability to write clear unit tests and read existing code to find and fix defects
+ Clear written and verbal communication, and willingness to ask questions and take feedback
+ Preferred:
+ Exposure to AWS or another cloud platform, especially serverless and managed services such as Lambda, ECS, SQS, DynamoDB and S3
+ Familiarity with REST APIs, JSON, and common authentication methods such as OAuth 2.0
+ Exposure to Infrastructure as Code (Terraform) and CI/CD pipelines
+ Basic SQL; exposure to a data warehouse is a plus
+ Awareness of event-driven and messaging patterns such as queues, retries and idempotency
+ Interest in or exposure to healthcare data and standards (HIPAA, PHI, HL7/FHIR, clinical documents)
+ Basic security awareness: encryption in transit and at rest, least-privilege IAM, and secrets management
+ Compensation for this job is subject to market conditions, geographic considerations, the candidate’s unique skills and experience, state and local laws, and budget. Our commitment to pay transparency is a testament to our dedication to creating a fair, equitable, and inclusive workplace. By continuously analyzing market trends, staying abreast of changes in state laws, and making budgetary adjustments accordingly, we strive to ensure that our compensation practices reflect the value we place on our associates’ unique contributions and support their professional growth. 
+ Enhancing Lives and Building Careers 
+ Veradigm believes in empowering our associates with the tools and flexibility to bring the best version of themselves to work and to further their professional development. Together, we are In the Network. Interested in learning more?
+ Take a look at our Culture , Benefits , Early Talent Program , and Additional Openings .
+ Visa Sponsorship is not offered for this position.
+ At Veradigm, our greatest strength comes from bringing together talented people with diverse perspectives to support the needs of healthcare providers, life science companies, health plans, and the patients they serve. The Veradigm Network is a dynamic, open community of solutions, external partners, and cutting-edge artificial intelligence technologies that provide advanced insights, technology, and data-driven solutions. Veradigm offers a comprehensive compensation and benefits package, including holidays, vacation, medical, dental, and vision insurance, company paid life insurance and retirement savings.
+ Veradigm’s policy is to provide equal employment opportunity and affirmative action in all of its employment practices without regard to race, color, religion, sex, national origin, ancestry, marital status, protected veteran status, age, individuals with disabilities, sexual orientation or gender identity or expression or any other legally protected category. Applicants for North American based positions with Veradigm must be legally authorized to work in the United States or Canada. Verification of employment eligibility will be required as a condition of hire. Veradigm is proud to be an equal opportunity workplace dedicated to pursuing and hiring a diverse and inclusive workforce.
+ From a "VEVRAA Federal Contractor" We request Priority Referral of Protected Veterans
+ This is an official Veradigm Job posting. To avoid identity theft, please only consider applying to jobs posted on our official corporate site.
+ Thank you for reviewing this Veradigm opportunity. Does this look like a great match for your skill set? If so, scroll on down and tell us more about yourself!
+ 
