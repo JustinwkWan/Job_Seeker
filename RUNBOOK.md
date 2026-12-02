@@ -33,10 +33,12 @@ excludes (QA/test, embedded, data, solutions/support engineer) so the score deci
 clearance and non-engineering titles are still dropped. This roughly quintuples the candidate count (20 → ~100
 on 2026-11-30).
 
-**No reading cap, and read in parallel.** Read the description of **every** fresh candidate. With ~100 a day,
-split the candidate list into 4–5 chunks and give each to a subagent (model `sonnet`) that returns, per job:
-posting date, fresh/stale, required and preferred quals, YOE, degree, grad window, location, salary, clearance,
-named technologies and the official link. Score and write the materials yourself from those extracts.
+**No reading cap; read in the main run, in parallel batches.** Read the description of **every** fresh candidate.
+**Do not hand page reading to subagents:** in an unattended scheduled run their WebSearch/WebFetch calls wait on a
+permission prompt nobody answers, and every fetch fails (2026-12-01 and 12-02: 165 postings left "Not read").
+Instead issue 8–10 WebSearch/WebFetch calls per turn from the main run. Greenhouse, Ashby and Lever postings can
+also be read through their public JSON APIs from the shell. A run that ends with more than 10 "Not read" postings
+must say why at the top of the daily file.
 
 1. **Pull candidates**
    ```bash
@@ -233,8 +235,10 @@ button left**. He reviews and presses Submit himself. **Never click Submit / Sen
    opens its **own** new tabs, never touches another agent's tab, focuses a field in its own tab immediately
    before typing, and reads every field back at the end. It returns, per row: status, tab id, blanks left,
    agreements left for Justin, new questions. The main run merges the results into QUEUE.md and commits once.
-   If a subagent reports text landing in the wrong field or tab, or has no Chrome tools, stop the parallel
-   run and finish the remaining rows one at a time.
+   If a subagent reports text landing in the wrong field or tab, has no Chrome tools, or its tool calls are
+   refused or time out waiting for permission (seen with subagent web fetches in unattended runs), stop the
+   parallel run and finish the remaining rows one at a time in the main run.
+   The apply run must run **on Justin's computer** (the scheduled task requires it): a cloud run has no Chrome.
 1. **Check the browser first.** Load the `chrome-browser` skill and use Claude in Chrome (his signed-in Chrome),
    one new tab per application. Materials are already built (step 6). If Chrome or the computer can't be reached, skip step 2 and
    say "Browser not reachable: forms not filled" at the top of the daily file's Apply section and in the notification.
