@@ -1,0 +1,3 @@
+Associate Software Engineer I - CDS / Engine System Software
+RTX Pratt & Whitney, East Hartford CT (on-site), Engineering Development Program rotations. Bachelor's in Aerospace, Mechanical, Electrical Engineering, Computer Science or other STEM obtained by start date; minimum 3.0 GPA. Develop and verify mission critical embedded engine control software in an Agile team; verification reports.
+Preferred: Matlab, Simulink, Python; multidisciplinary teamwork.

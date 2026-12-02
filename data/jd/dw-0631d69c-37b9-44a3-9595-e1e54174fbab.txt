@@ -1,0 +1,3 @@
+Platform Service Engineer
+Microsoft Cloud Operations & Innovation, Charlotte NC. Bachelor's or trade certification in Computer Science, IT, Engineering, Data Science, Cybersecurity or related, or equivalent experience. Microsoft Cloud background check.
+Preferred: Bachelor's plus software, network, service or systems engineering internship. Enterprise large-scale cloud or distributed systems. Windows Server and Linux administration. Configuration management (PowerShell DSC, Puppet, Chef). Python, PowerShell scripting, CI/CD DevOps tooling, Hyper-V, Active Directory, DNS, Azure Arc.

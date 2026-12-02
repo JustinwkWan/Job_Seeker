@@ -1,0 +1,4 @@
+Software Engineering - Commercial Engineering & AI (CEAI)
+Microsoft, Redmond WA. Rapidly prototype and deliver POCs using an experimentation-driven approach. Design, build and ship scalable, production-quality features and intelligent services. Collaborate across teams to integrate systems, data and signals into AI-powered workflows and agentic workflows; debug and improve reliability using telemetry.
+Required: Bachelor's Degree in Computer Science or related technical discipline with proven experience coding in languages including C, C++, C#, Java, JavaScript, or Python, or equivalent experience.
+Preferred: Master's Degree in Computer Science with coding experience, or Bachelor's plus 2+ years technical engineering experience coding in C, C++, C#, Java, JavaScript, or Python.

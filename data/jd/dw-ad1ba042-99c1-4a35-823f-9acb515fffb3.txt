@@ -1,0 +1,3 @@
+Infrastructure Engineer | Kubernetes & Python
+RedTech Recruitment for a software company, San Francisco (on-site). Strong hands-on Kubernetes (deploy, operate, troubleshoot production). Strong Python engineering with a shipped production system, service or tool. Hands-on AWS, Google Cloud or Azure. Owning a deployment or recurring operational issue and fixing it. Graduates with Kubernetes and Python internship experience considered.
+Preferred: Helm and Terraform; Docker and CI/CD; Linux, Prometheus, Grafana, Argo CD, OpenTelemetry, observability; infrastructure or SRE background.

@@ -1,0 +1,3 @@
+Full-Stack Software Engineer (University Relations)
+Occidental Petroleum, Houston TX. 1-2 years building front-end web applications and backend services (REST APIs, scheduled services). Object-oriented programming (dependency injection, inheritance, generics). 1 year with AWS or Azure. Building CI/CD pipelines in GitHub Actions or Azure DevOps. Database schema design. Async processing and job queues. Knowledge of AI coding tools (GitHub Copilot), LLMs and agentic AI architecture.
+Technologies: Python, React, Angular, C#, .NET, JavaScript, SQL, PostgreSQL, Terraform, Docker, Git, Postman. Preferred education: Computer Science, MIS or Engineering degree.

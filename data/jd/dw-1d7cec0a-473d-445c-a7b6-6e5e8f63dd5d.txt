@@ -1,0 +1,3 @@
+Software Engineer Full Stack / Backend II
+Cisco, San Jose CA. Minimum: Master's with 0 years, or Bachelor's with 2 years of work experience (degree within past 3 years or expected within 12 months) in Computer Engineering, Software Development or related. Proficiency in Python, Java, or Go; writing, debugging and maintaining code; building software applications or services including APIs; Git and Linux.
+Preferred: frontend development with JavaScript, TypeScript, HTML, CSS and React; full-stack with RESTful APIs, OOP, Git; backend distributed systems and microservices in C/C++, Go, Python or Java; cloud platforms (AWS, Azure, GCP), infrastructure-as-code (Terraform, Ansible), containers (Docker, Kubernetes), CI/CD automation.

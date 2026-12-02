@@ -1,0 +1,3 @@
+Multimodal Large Language Model Data Engineer
+Tencent, Palo Alto CA. Bachelor's or above in Computer Science or related. Proficiency in at least one of Java, C++, Go, Rust, Python. Backend system development experience. Ray, Spark or Flink architecture; large-scale data processing via coursework, projects or internships. Object storage, data lakes, distributed caching. Vector search (Faiss, Milvus) or indexing; ANN retrieval.
+Preferred: multimedia data platforms; AI coding tools, CLI, Skills, Agent technologies; LLM inference frameworks (vLLM, SGLang); Kubernetes batch or GPU scheduling; cross-modal retrieval.

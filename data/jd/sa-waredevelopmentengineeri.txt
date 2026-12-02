@@ -1,0 +1,3 @@
+Software Development Engineer I
+CloudFit Software, Lynchburg VA (on-site). 0-2+ years of demonstrated software development experience (projects, coursework, internships count). Foundational knowledge of application development, APIs, testing, cloud. Familiarity with Agile, CI/CD, and cloud platforms (Azure, AWS, GCP). Hands-on experience with at least one programming language. On-call support. US citizenship; ability to obtain a federal security clearance.
+Preferred: application monitoring and observability tools; Java, Node.js, .NET, React, C#, Docker, Kubernetes.

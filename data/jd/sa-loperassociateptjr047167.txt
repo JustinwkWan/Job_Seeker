@@ -1,0 +1,4 @@
+Consultant Conversion - Developer - Associate
+Morgan Stanley. Software Engineer to build an enterprise AI platform coordinating AI agents and enterprise applications: backend services, workflow checkpointing and retries, authentication, authorization, audit logging, human approval controls.
+Required: Bachelor's in Computer Science, Engineering or related discipline, or equivalent practical experience. Strong Python; Java or another backend language is beneficial. Backend services, REST APIs, relational or NoSQL databases. Distributed systems, async programming, concurrency, fault handling. Automated testing, version control, CI/CD.
+Preferred: LLM applications, tool calling, agent orchestration, or RAG; LangGraph and MCP (Model Context Protocol); workflow engines, event-driven systems, caching, persistent state; containers, cloud platforms, application monitoring; interest in financial services.

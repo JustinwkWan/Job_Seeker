@@ -1,0 +1,3 @@
+Software Engineer - AI Assisted Engineering
+Transamerica, Denver CO (hybrid). Bachelor's in computer science, information systems, math, engineering or equivalent. Exposure to Core Java or .NET and object-oriented programming. Understanding of relational and NoSQL databases, cloud services (AWS, Azure), CI/CD tools (Git, Maven, Jenkins, Docker), microservices and REST APIs, modern frontend frameworks (Angular, React, Vue.js, HTML, JavaScript, CSS), and AI coding assistants (Kiro, Amazon Q Developer, GitHub Copilot).
+Preferred: Kiro specs, steering files or agent hooks; real-time data processing, data mappings and ETL; financial services.

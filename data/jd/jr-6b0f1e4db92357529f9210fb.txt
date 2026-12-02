@@ -1,0 +1,3 @@
+Software Engineer (Junior Level)
+Visa, Foster City CA, Corporate IT Legal Technology. Required: a Bachelor's degree (candidates without a degree may qualify through relevant work experience instead).
+Preferred: Bachelor's in Computer Science, Engineering or Information Systems. 1-2 years hands-on software engineering, ideally Java/J2EE enterprise applications, Spring Boot, RESTful APIs, microservices, Angular or React. Hands-on use of AI coding assistants (Claude Code CLI, GitHub Copilot, Cline). Applied AI concepts: large language models, embeddings, retrieval-augmented generation (RAG), agentic workflows, generative AI. Strong OOP, data structures, algorithms, distributed systems. Payments experience a plus.
