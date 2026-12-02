@@ -1,0 +1,208 @@
+Platform Automation and Infrastructure Engineer
+   Company Overview 
+
+ Kairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the environment. This goal will be accomplished through the commercialization of the fluoride-salt-cooled, high-temperature reactor (FHR) that can be deployed with robust safety, affordable costs, and flexible operation to accommodate the expansion of variable renewables.
+
+   Job Summary     
+
+  Kairos Power is looking for an early-career Platform Automation and Infrastructure Engineer to work within a small software and infrastructure team that supports the needs of our design, research, and development organizations. You will help build and operate the cloud, Linux, and high-performance computing platforms that engineering teams depend on, and you will automate the security and operational work that keeps those platforms healthy. You will work closely with senior engineers who will mentor you through design review, code review, and hands-on collaboration.    
+
+  The role combines project work with a rotation through the team’s engineering help queue. On the project side, you will implement infrastructure as code and configuration management, build and test machine images, remediate security findings and configuration drift, automate identity and certificate tasks, and build monitoring and recovery capability. On the queue side, you will own intake and initial diagnosis, resolve well-defined work, and escalate anything that carries significant risk. This position suits an engineer with strong fundamentals who wants to grow into a broad platform engineer rather than a narrow administrator.    
+
+   Responsibilities     
+
+   Infrastructure as code and configuration management     
+
+ 
+  Implement and maintain infrastructure as code with Terraform, working from designs developed with senior engineers.    
+
+  Implement configuration management with Ansible, and convert manual procedures into repeatable, reviewable configuration.    
+
+  Investigate and remediate infrastructure drift, escalating cases where the correct remediation is unclear or carries risk.    
+
+  Support AWS and Google Cloud environments, including routine provisioning, configuration, and validation of new accounts and projects.    
+
+ 
+   Machine images and platform maintenance     
+
+ 
+  Support machine image pipelines, including image building, automated testing, validation, vulnerability scan review, and release support, and consolidate one-off images into the standard pipeline while verifying that the workflows built on them still function.    
+
+  Perform routine platform upgrades and maintenance, including patching, version updates, and agent maintenance, and routine networking and connectivity work under guidance, including DNS, certificates, and access configuration.    
+
+ 
+   Security automation and remediation     
+
+ 
+  Remediate security findings on cloud and Linux systems, and implement hardening measures and platform security controls defined with senior engineers, verifying in each case that the change took effect.    
+
+  Build and maintain automation for identity and access management tasks, including access provisioning, deprovisioning, and periodic access review.    
+
+  Build and maintain resource inventory automation, so that coverage gaps across cloud and self-hosted systems are visible.    
+
+  Automate certificate and secrets handling, including issuance, renewal, rotation, and expiry monitoring.    
+
+  Help replace recurring manual security checks with automated ones, and document what each check does and does not cover.    
+
+ 
+   Monitoring, backup, and recovery     
+
+ 
+  Build and maintain monitoring integrations, dashboards, and alerts, including dashboards in AWS Managed Grafana, and connect new services and controls to existing monitoring so that coverage keeps pace with the platform.    
+
+  Run backup and recovery tests, verify that restoration procedures work as documented, and report the gaps you find.    
+
+  Support incident response by gathering diagnostic information, executing documented mitigations, and keeping affected users informed.    
+
+  Identify recurring operational work that should be automated, and propose the automation.    
+
+ 
+   Support queue rotation     
+
+ 
+  Rotate through first-line responsibility for the team’s engineering help queue.    
+
+  Own intake and initial diagnosis of incoming requests across access and permissions, service failures, monitoring and alerting, networking and connectivity, certificates and secrets, security-related requests, and platform configuration.    
+
+  Resolve well-defined and low-risk requests, following documented runbooks.    
+
+  Communicate clearly with the engineers and scientists who submit requests, document resolutions, and improve runbooks as gaps are found.    
+
+  Escalate work that involves high production impact, sensitive data, security boundaries, architectural decisions, broad access, or high blast radius to senior engineers.    
+
+ 
+   Growth and engineering practice     
+
+ 
+  Participate actively in code review and technical design discussions, and apply the feedback you receive.    
+
+  Write tests, documentation, and runbooks for the automation and systems you work on, and treat all three as part of the deliverable rather than an afterthought.    
+
+  Take gradual ownership of bounded infrastructure and automation components as your experience and judgment develop.    
+
+  Learn through close mentorship from senior engineers, and ask for help early when a problem exceeds your current experience.    
+
+ 
+   Qualifications     
+
+ 
+  Bachelor’s degree in computer science, engineering, physics, mathematics, or a related technical field, an advanced degree, or equivalent practical experience.    
+
+  Solid Linux fundamentals, including the command line, shell scripting, file systems, processes, permissions, and basic troubleshooting.    
+
+  Working proficiency in Python, including the ability to write clear, tested automation code.    
+
+  Familiarity with version control using Git, and with collaborative development practices such as branching and pull requests.    
+
+  Exposure to cloud platforms such as AWS or Google Cloud.    
+
+  Exposure to infrastructure as code, such as Terraform, or a clear aptitude and interest in learning it.    
+
+  Understanding of basic networking concepts such as DNS, IP addressing, ports, and TLS, and of basic security concepts such as least privilege, authentication and authorization, and why credentials should not live in source code.    
+
+  Strong analytical and problem-solving skills, including a methodical approach to diagnosing unfamiliar systems.    
+
+  Excellent written and verbal communication, particularly the ability to explain a technical status clearly to the person waiting on it.    
+
+  Receptiveness to code review and design feedback, and a demonstrated interest in learning from more experienced engineers.    
+
+  Sound judgment about the limits of your own experience, and a willingness to escalate work that carries risk.    
+
+  Care and discretion when working with privileged access and sensitive systems.    
+
+ 
+   Desired Qualifications     
+
+ 
+  Experience with configuration management using Ansible or a comparable tool.    
+
+  Exposure to identity and access management, secrets management, or certificate automation.    
+
+  Exposure to vulnerability scanning, patching, or security remediation work.    
+
+  Experience with containerization using Docker or Apptainer, or with CI/CD systems such as GitHub Actions.    
+
+  Exposure to monitoring and observability tooling such as Grafana, or to high-performance computing environments such as Slurm or MPI.    
+
+  Coursework, internship, or project experience in scientific or engineering computing.    
+
+  Advanced degree in a related technical field.    
+
+ 
+   Functional Competencies     
+
+ 
+  Ability to work with a highly collaborative team.    
+
+  Ability to solve problems quickly and efficiently.    
+
+  Prioritizes and ensures safety of oneself and others.    
+
+  Ability to proactively collect, manage and transfer knowledge.    
+
+  Ability to create efficiencies when working on problems, challenges, and issues, where each improvement is tied to a measurable engineering need such as safety, reliability, performance, usability, or maintainability.    
+
+  Ability to learn quickly across unfamiliar technologies and to build durable understanding rather than one-time fixes.    
+
+  Ability to receive code and design feedback constructively and to apply it.    
+
+  Ability to recognize the boundary of your own authority, to escalate high-risk work promptly and clearly, and to handle privileged access responsibly.    
+
+  Ability to document work so that the next engineer can repeat it.    
+
+ 
+   Environmental Conditions     
+
+ 
+  Remote work    
+
+  General office environment    
+
+  High-concentration, demanding and fast-paced.    
+
+ 
+   Travel     
+
+ 
+  Some travel may be required for workshops and project assistance (less than 10%). 
+
+ 
+   Additional Requirements     
+
+ 
+  Occasionally requires working weekends.    
+
+  Occasionally requires schedule flexibility.    
+
+  Occasionally requires extended hours to support launch and critical project timelines.    
+
+ 
+ The salary range for this position is $106,322 to $125,085 for employees working onsite at our Alameda, CA headquarters. The range provided in this job posting represents the typical range or starting rate of candidates hired in California. Factors that maybe used to determine your actual salary may include your education, experience, knowledge, skills, ability and the market data for your work location, and a comparison to other employees already in the role. 
+
+ #LI-Remote
+
+    
+
+  
+   About our Benefits 
+
+ We know that we have some of the most talented and dedicated employees, and we believe in rewarding them accordingly. If you work here, full-time employees (excludes interns) expect to have access to the benefits below:
+
+ 
+ Competitive compensation packages
+
+ Medical, dental and vision benefits for employees and their dependents
+
+ Paid Vacation
+
+ 401(k) and pre-tax health insurance, dependent care, and commuter benefits (FSA)
+
+ 
+ Kairos Power is committed to building a diverse workforce that reflects the communities where we do business. Kairos Power is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status. We actively welcome people of different experiences, abilities, and perspectives.
+
+ Kairos Power participates in E-Verify.
+
+ Candidates only, no recruiters or agencies please.
+
+ Note: You are applying for a position that is located in a facility that handles information that is subject to export control restrictions by the Department of Energy under 10 CFR Part 810. To work in this facility, you need to be authorized by the Department of Energy to access Part 810-controlled information. Foreign nationals who are citizens of countries that are not on the Department of Energy’s general authorization list (link below) are not permitted to work in our facility unless the Department of Energy issues an export control license to the company to permit that individual to have access to Part 810-controlled information. The following questions are intended to determine the licensing requirements that may apply. https://www.law.cornell.edu/cfr/text/10/appendix-A_to_part_810
+
