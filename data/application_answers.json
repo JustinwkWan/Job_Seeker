@@ -1,6 +1,6 @@
 {
   "_note": "Justin's saved answers for job application forms. Fill every field from here. Anything not covered: leave it blank, add it to questions_for_justin, ask him, then move his answer into the right section and delete it from questions_for_justin so he is never asked twice. Never press Submit: stop with only the Submit button left. Work authorization and self-ID are kept here at Justin's request (2026-11-30); the repo is public.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "contact": {
     "first_name": "Justin",
     "last_name": "Wan",
@@ -13,7 +13,8 @@
     "source": "resume/base.json; GitHub per Justin ('the link on my resume', i.e. justinwkwan.github.io -> github.com/JustinwkWan)",
     "legal_name": "Justin Wei-Kang Wan",
     "zip_code": "98006",
-    "street_address": "Kept out of this public repo; stored privately (ask Claude / private memory)"
+    "street_address": "Kept out of this public repo; stored privately (ask Claude / private memory)",
+    "preferred_name": "Justin"
   },
   "education": {
     "school": "University of Washington",
@@ -37,14 +38,21 @@
     "relatives_at_company": "No (default for every company)",
     "source_2": "legal name, ZIP, current title/employer, relatives, East Asian stated by Justin 2026-11-30",
     "outside_business_activities": "No",
-    "government_official": "No (never worked for the government; not referred by or related to an official)"
+    "government_official": "No (never worked for the government; not referred by or related to an official)",
+    "applied_before_to_company": "No, unless applications/QUEUE.md shows an earlier application to that company",
+    "part_810_authorization": "No (never subject to a DOE 10 CFR Part 810 specific authorization)",
+    "source_2026_12_03": "Stated by Justin 2026-12-03"
   },
   "work_authorization": {
     "us_citizen": "Yes (U.S. citizen)",
     "legally_authorized_to_work_in_us": "Yes, for any employer",
     "requires_visa_sponsorship_now_or_future": "No",
     "us_person_itar_ear": "Yes (U.S. citizen)",
-    "source": "Stated by Justin 2026-11-30; sponsorship and ITAR answers follow from citizenship"
+    "source": "Stated by Justin 2026-11-30; sponsorship and ITAR answers follow from citizenship",
+    "other_citizenships": "None (U.S. citizen only)",
+    "canada_sponsorship": "Yes, would need sponsorship to work in Canada (no Canadian status)",
+    "us_residency_3_of_past_5_years": "Yes",
+    "source_2026_12_03": "Stated by Justin 2026-12-03"
   },
   "logistics": {
     "willing_to_obtain_clearance": "Yes",
@@ -57,7 +65,19 @@
     "cover_letter_location_line": "Always state he is willing to work from anywhere (stated by Justin 2026-11-30)",
     "active_security_clearance": "None (willing to obtain one)",
     "can_perform_essential_functions": "Yes",
-    "source_2026_11_30_b": "gre, active_security_clearance, can_perform_essential_functions stated by Justin 2026-11-30"
+    "source_2026_11_30_b": "gre, active_security_clearance, can_perform_essential_functions stated by Justin 2026-11-30",
+    "drug_test_and_background_check": "Yes, willing upon an offer",
+    "can_meet_clearance_requirements_incl_no_marijuana": "Yes",
+    "age_18_or_older": "Yes",
+    "how_did_you_hear_if_no_linkedin_option": "Online Job Board (fallback: Social Media, then Other with text LinkedIn)",
+    "sms_text_consent": "No, do not consent to texts (always pick the decline option)",
+    "consider_for_other_openings": "Yes",
+    "unavailable_days_or_times": "None",
+    "preferred_contact_method": "Email",
+    "numeric_salary_field": "Leave blank if optional; if a number is required, stop and ask Justin",
+    "drives_has_license": "Yes",
+    "internal_only_roles_ok": "Yes (e.g. Metis Strategy internal AI Engineer)",
+    "source_2026_12_03": "Stated by Justin 2026-12-03"
   },
   "voluntary_self_identification": {
     "gender": "Male",
@@ -66,7 +86,10 @@
     "veteran_status": "Not a protected veteran",
     "disability_status": "No, I do not have a disability",
     "source": "Stated by Justin 2026-11-30",
-    "asian_subgroup": "East Asian"
+    "asian_subgroup": "East Asian",
+    "pronouns": "He/him",
+    "sexual_orientation_transgender": "Prefer not to say (pick the decline option, else leave blank)",
+    "source_2026_12_03": "Stated by Justin 2026-12-03"
   },
   "experience_for_questions": {
     "_note": "Use for form questions like 'years/experience with <language>', 'describe a project using X', or 'link a project'. Primary source is the master resume (resume/base.json = resume/Justin_Resume_base.pdf). Extra projects come from Justin's own descriptions and his portfolio site (justinwkwan.github.io). Only claim what is listed here; if a question asks about something not covered, ask Justin once and add the answer.",
@@ -138,36 +161,22 @@
         "summary": "AI-powered restaurant review analyzer (team project)"
       }
     ],
-    "source": "resume/base.json; Justin's statements (memory); justinwkwan.github.io portfolio, read 2026-11-30. Repo contents not yet read (this session's GitHub access covers only the job_seeker repo)."
+    "source": "resume/base.json; Justin's statements (memory); justinwkwan.github.io portfolio, read 2026-11-30. Repo contents not yet read (this session's GitHub access covers only the job_seeker repo).",
+    "llm_project_users": "NetSentinel is a personal project; no outside users yet (stated 2026-12-03)"
   },
   "questions_for_justin": {
     "_note": "Questions forms ask that the bank doesn't answer yet. Ask Justin, then move the answer to its section and remove it here.",
-    "pronouns": "Some forms ask for pronouns (optional). Answer or leave blank?",
-    "sexual_orientation_transgender": "Some forms (Workday, Ashby) ask optional LGBTQ+ self-ID questions. Answer or decline?",
     "workday_account_email_password": "Workday needs a separate account per company. Justin creates or signs in himself; confirm he wants to use justinwan777@gmail.com for these accounts.",
     "nda_and_privacy_acknowledgments": "Some forms require you to type your name to agree to an NDA or acknowledge a privacy notice (Rubrik). Claude leaves these for you to complete yourself.",
-    "us_residency_3_of_5_years": "Sparksoft (Public Trust): Have you lived in the U.S. for at least 3 of the past 5 years? (Yes?)",
-    "drug_test_background_check": "Sparksoft: Are you willing to submit to a drug test and background check upon an offer?",
-    "clearance_drug_use_compliance": "CloudFit: Clearance requires full compliance with federal rules incl. no marijuana use. Are you able to meet this requirement?",
-    "age_18_or_older": "Space Dynamics Lab: Are you 18 years or older?",
-    "applied_before_to_company": "Paylocity forms (Meyer, TOGA): Have you applied for a job with us before? (default No?)",
-    "how_heard_when_no_linkedin": "Talkdesk / TOGA dropdowns have no LinkedIn option. Which to pick instead (Social Media / Online Job Board / Other)?",
-    "kairos_other_openings": "Kairos Power: Would you like to be considered for other openings?",
-    "other_citizenships": "Kairos Power (export control): Are you a citizen of any country besides the U.S.?",
-    "doe_part_810_authorization": "Kairos Power: Have you ever been subject to a specific authorization under 10 CFR Part 810? (likely No)",
-    "unavailable_days_times": "Kairos Power: Other than religion/disability/medical, any days or times you are unavailable to work?",
-    "professional_references": "Kairos Power (optional): 3 professional references (name, title, contact).",
-    "preferred_name": "Affirm requires Preferred Name: is it Justin?",
-    "canada_sponsorship": "Affirm: Would you require immigration sponsorship to work for Affirm in Canada?",
-    "llm_project_users": "Metis Strategy: link to something you built with an LLM; who uses it other than you? (NetSentinel?)",
-    "internal_only_role_ok": "Metis Strategy: Role is 100% internal (no client delivery). Is that what you want?",
+    "professional_references": "Kairos Power (optional): Justin wants to provide 3 references. Needs names, titles and contact info (note: repo is public).",
     "vercel_supabase_experience": "Metis Strategy (optional): years/depth of Vercel and Supabase experience.",
-    "marcus_thomas_residence": "Marcus Thomas: Where will you live and work if selected (their approved-state list)?",
-    "client_service_pm_experience": "Marcus Thomas: Experience managing projects in an advertising/marketing/media client-service environment?",
-    "data_team_types_supported": "Marcus Thomas (optional): which team types have you supported through data engineering?",
-    "preferred_contact_method": "ASRC Federal (Dayforce): Preferred contact method: Email, Mobile or Home phone?",
-    "minimum_salary_number": "RedTech (optional): minimum expected salary must be a number. Give a figure or leave blank?",
-    "do_you_drive": "RedTech (optional): Do you drive?",
-    "sms_text_consent": "Paylocity, Rippling and JazzHR forms ask permission to text you (often required). Claude leaves consent to you; say if you want a standing answer."
+    "client_service_pm_experience": "Marcus Thomas: Justin says he has SOME experience managing projects in an advertising/marketing/media client-service environment. Needs his short description.",
+    "data_team_types_supported": "Marcus Thomas (optional): which team types have you supported through data engineering?"
+  },
+  "job_specific": {
+    "marcus_thomas": {
+      "residence_if_hired": "Ohio (would relocate to Cleveland)",
+      "source": "Stated by Justin 2026-12-03"
+    }
   }
 }
