@@ -116,6 +116,11 @@
       "section": "AI & ML",
       "evidence": "ChromaDB in Skills"
     },
+    "prompt-engineering": {
+      "label": "Prompt Engineering",
+      "section": "AI & ML",
+      "evidence": "bullet a2 (prompt chaining in the LangGraph investigation pipeline)"
+    },
     "ai-assisted-dev": {
       "label": "AI-Assisted Development (Claude Code)",
       "section": "AI & ML",
