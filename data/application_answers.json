@@ -41,7 +41,10 @@
     "government_official": "No (never worked for the government; not referred by or related to an official)",
     "applied_before_to_company": "No, unless applications/QUEUE.md shows an earlier application to that company",
     "part_810_authorization": "No (never subject to a DOE 10 CFR Part 810 specific authorization)",
-    "source_2026_12_03": "Stated by Justin 2026-12-03"
+    "source_2026_12_03": "Stated by Justin 2026-12-03",
+    "restrictive_covenant_agreement": "No (no non-compete, non-solicit, trade-secret or IP agreement with any employer)",
+    "gov_employee_reimbursement_compliance": "Yes (not a government employee; answer Yes where asked)",
+    "source_2026_12_03_b": "Stated by Justin 2026-12-03"
   },
   "work_authorization": {
     "us_citizen": "Yes (U.S. citizen)",
@@ -170,7 +173,6 @@
     "nda_and_privacy_acknowledgments": "Some forms require you to type your name to agree to an NDA or acknowledge a privacy notice (Rubrik). Claude leaves these for you to complete yourself.",
     "professional_references": "Kairos Power (optional): Justin wants to provide 3 references. Needs names, titles and contact info (note: repo is public).",
     "vercel_supabase_experience": "Metis Strategy (optional): years/depth of Vercel and Supabase experience.",
-    "client_service_pm_experience": "Marcus Thomas: Justin says he has SOME experience managing projects in an advertising/marketing/media client-service environment. Needs his short description.",
     "data_team_types_supported": "Marcus Thomas (optional): which team types have you supported through data engineering?"
   },
   "job_specific": {
