@@ -1,0 +1,148 @@
+Engineer, Integrations
+   Pinwheel - Building the future of financial services in partnership with the biggest brands 
+
+ “I love my banking app!” said no one, ever.
+
+ Pinwheel is on a mission to change that. We believe banks and financial service providers represent the greatest opportunity to build 10x better experiences, especially in the AI age. We’re building the next generation of financial products alongside some of the biggest names in the market including Robinhood, DoorDash, Chime, Cash App, Credit Karma, American Express, Discover, Intuit, Acorns, Visa and more. 
+
+ If you’re excited by the idea of having your work touch and impact the lives of hundreds of millions of consumers, Pinwheel is the place for you. 
+
+ If you get stoked about building products alongside the biggest brands in the world, Pinwheel is the place for you. 
+
+ If you want to join a scrappy, hustling team that is obsessed with defining the future of financial services, Pinwheel is the place for you! 
+
+ Pinwheel has raised $77M from top-tier investors such as Coatue, Notable, First Round, Upfront, Primary, American Express, Franklin Templeton, Indeed, Semper Virens and more.
+
+ **This role is hybrid with 3 days a week in our NYC office.**
+
+ **This position does not offer visa sponsorship now or in the future.**
+
+  
+
+  Pinwheel - Building the future of financial services in partnership with the biggest brands 
+
+ “I love my banking app!” said no one, ever.
+
+ Pinwheel is on a mission to change that. We believe banks and financial service providers represent the greatest opportunity to build 10x better experiences, especially in the AI age. We’re building the next generation of financial products alongside some of the biggest names in the market including Robinhood, DoorDash, Chime, Cash App, Credit Karma, American Express, Discover, Intuit, Acorns, Visa and more. 
+
+ If you’re excited by the idea of having your work touch and impact the lives of hundreds of millions of consumers, Pinwheel is the place for you. 
+
+ If you get stoked about building products alongside the biggest brands in the world, Pinwheel is the place for you. 
+
+ If you want to join a scrappy, hustling team that is obsessed with defining the future of financial services, Pinwheel is the place for you! 
+
+ Pinwheel has raised $77M from top-tier investors such as Coatue, Notable, First Round, Upfront, Primary, American Express, Franklin Templeton, Indeed, Semper Virens and more.
+
+  Who are we looking for? 
+
+ We are looking for a driven Engineer to join our Integrations Engineering team. This team is responsible for the core business function at Pinwheel of building and maintaining code that interacts with thousands of different platforms and payroll providers. If you're the type of person that loves detective work and creating your own tools to integrate different data sources, you could be a great addition to our team. 
+
+ Pinwheel is a hybrid environment, with a 3-day in-office requirement here in our NYC headquarters, near Union Square.
+
+  What will you do? 
+
+ 
+ Write new integrations that range from implementing well-documented APIs to enabling clean data access on otherwise tricky, undocumented or unfriendly systems
+
+ Monitor and support live integrations to keep them healthy and up to date as platforms change and evolve
+
+ Work and grow with a team of engineers, collaborating cross-functionally with product management and operations teams
+
+ 
+  What qualifications are necessary? 
+
+ 
+ BS in Computer Science or Information Sciences
+
+ 1+ internship, or 1+ year of industry experience
+
+ Python proficiency (or transferrable scripting language experience)
+
+ Strong grasp of how the web works (HTTP, webservers)
+
+ Experience with processing, manipulating, and cleaning data
+
+ Desire to focus on customer needs and solve real problems
+
+ Strong listening, communication, and collaboration skills, providing and sharing timely and helpful information to others
+
+ Willingness to work onsite at NYC headquarters 3 days a week
+
+ Interest in incident management process
+
+ Excited to use AI tools to create workflow efficiencies
+
+ Experience with JIRA or agile
+
+ Experience looking at browser devtools and network call tracing
+
+ 
+  Why join Pinwheel? 
+
+  Best time to join  - Our company is small but well-funded, meaning you are joining at a time where you can impact and shape the company.
+
+  Be a cultural builder  - You will have an active hand in molding the company culture and being a part of the entrepreneurial journey.
+
+  Build something revolutionary  - Help build the products on the bleeding edge of financial services!
+
+  Benefits included: 
+
+ 
+ Great compensation & equity packages
+
+ Full medical, dental, and vision benefits
+
+ Life & short-term disability insurance
+
+ Flexible PTO policy that prioritizes recharge and balance
+
+ Paid parental leave
+
+ 401K for retirement planning
+
+ Mentorship opportunities
+
+ Free Citibike membership
+
+ Pet friendly offices and Zoom spaces
+
+ 
+ At Pinwheel, total compensation is made up of salary + equity + benefits. We recruit motivated and high performing talent, and work to compensate people in line with the value they can bring to the organization in delivering outsized results. The talent market is competitive, and maintaining our ability to recruit and retain the best team possible is a top priority for Pinwheel. When creating an offer, we consider interview performance, candidate experience, external market competitiveness, and internal equity in thoughtfully assessing compensation. The expected cash salary range for this role is $90,000 - $100,000 base.
+
+  Diversity & Inclusion at Pinwheel 
+
+ At Pinwheel, we are committed to building an environment that is diverse and inclusive. We believe that having people across different backgrounds, experiences, abilities, and perspectives enables us not only to build the best financial products, but to help us realize the best versions of ourselves. Pinwheel is an equal opportunity employer, and we aim to be an open and supportive place to work.
+   Why join Pinwheel? 
+
+  Best time to join  - Our company is small but well-funded, meaning you are joining at a time where you can impact and shape the company.
+
+  Be a cultural builder  - You will have an active hand in molding the company culture and being a part of the entrepreneurial journey.
+
+  Build something revolutionary  - Help build the products on the bleeding edge of financial services!
+
+  Benefits included: 
+
+ 
+ Great compensation & equity packages
+
+ Full medical, dental, and vision benefits
+
+ Life & short-term disability insurance
+
+ Flexible PTO policy that prioritizes recharge and balance
+
+ Paid parental leave
+
+ 401K for retirement planning
+
+ Mentorship opportunities
+
+ Free Citibike membership
+
+ Pet friendly offices and Zoom spaces
+
+ 
+  Diversity & Inclusion at Pinwheel 
+
+ At Pinwheel, we are committed to building an environment that is diverse and inclusive. We believe that having people across different backgrounds, experiences, abilities, and perspectives enables us not only to build the best financial products, but to help us realize the best versions of ourselves. Pinwheel is an equal opportunity employer, and we aim to be an open and supportive place to work.
+
