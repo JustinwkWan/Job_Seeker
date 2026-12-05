@@ -1,0 +1,52 @@
+TITLE Systems/Software Engineer - Interface Development | datePosted 2026-12-04T06:00:00Z | validThrough 2027-01-03T18:46:31.000Z | loc null
+Job Title: Systems/Software Engineer - Interface Development 
+Job Category: Information Technology 
+Time Type: Full time 
+Minimum Clearance Required to Start: None 
+Employee Type: Regular 
+Percentage of Travel Required: None 
+Type of Travel: None 
+* * * 
+ The Opportunity: 
+ CACI is hiring a junior Systems/Software Engineer to join our growing Financial Management Business Transformation (FMBT) Interfaces, Data Cleanse, and Conversion (ID&C 2.0) program. 
+ Responsibilities: 
+ Collaborate with functional stakeholders and technical teams to support the design, integration, implementation, and sustainment of enterprise IT systems and software solutions. 
+ Support system interface development, integration activities, and data exchange capabilities using enterprise middleware, web services, and API technologies. 
+ Analyze and resolve data quality, integrity, and consistency issues within enterprise systems through data validation, cleansing, and reconciliation efforts. 
+ Develop and maintain scripts, tools, and automated processes to support system modernization, data migration, and operational efficiency initiatives. 
+ Participate in systems engineering activities throughout the system lifecycle, including requirements analysis, design reviews, testing, implementation, and sustainment. 
+ Support system verification and validation efforts by developing test procedures, executing test activities, documenting results, and assisting with defect resolution. 
+ Assist in troubleshooting system issues, performing root cause analysis, and implementing corrective actions and system enhancements. 
+ Apply systems engineering principles, quality standards, cybersecurity requirements, and software development best practices to ensure reliable and maintainable solutions. 
+ Qualifications: 
+ Required: Bachelor's degree in Systems Engineering, Software Engineering, Computer Science, Information Systems, Engineering, or a related technical field. Relevant experience may be substituted for education. 
+- Ability to obtain and maintain a Public Trust clearance.
+- U.S. Citizenship required.
+- Strong analytical, problem-solving, and communication skills.
+- Ability to work independently and collaboratively in a team environment.
+- Ability to manage multiple priorities and adapt to changing requirements in a dynamic environment.
+- Demonstrated initiative and willingness to learn new technologies, tools, and processes.
+- Experience with Java, Python, SQL, or other scripting/programming languages used for systems integration and automation.
+- Familiarity with SOAP, REST, XML, JSON, WSDL, and related data exchange technologies.
+ Desired: 
+- Knowledge of systems engineering processes, software development lifecycle (SDLC), and Agile methodologies.
+- Experience supporting enterprise application integrations, middleware platforms, web services, or API-based architectures.
+- Experience with data migration, data management, data governance, or data quality initiatives.
+- Experience with cloud and enterprise data platforms, including Microsoft Azure services such as Azure SQL, Synapse Analytics, Azure Data Factory, Power BI, or SSAS.
+- Knowledge of test planning, verification and validation, requirements management, and configuration management processes.
+- Experience with SharePoint or other enterprise collaboration and information management platforms.
+ Internship, co-op, or professional experience supporting complex IT systems, software applications, or enterprise technology environments. 
+- -
+ What You Can Expect: 
+ A culture of integrity. 
+ At CACI, we place character and innovation at the center of everything we do. As a valued team member, you’ll be part of a high-performing group dedicated to our customer’s missions and driven by a higher purpose – to ensure the safety of our nation.
+ An environment of trust. 
+ CACI values the unique contributions that every employee brings to our company and our customers - every day. You’ll have the autonomy to take the time you need through a unique flexible time off benefit and have access to robust learning resources to make your ambitions a reality.
+ A focus on continuous growth. 
+ Together, we will advance our nation's most critical missions, build on our lengthy track record of business success, and find opportunities to break new ground — in your career and in our legacy.
+ Pay Range :
+ There are a host of factors that can influence final salary including, but not limited to, geographic location, Federal Government contract labor categories and contract wage rates, relevant prior work experience, specific skills and competencies, education, and certifications. Our employees value the flexibility at CACI that allows them to balance quality work and their personal lives. We offer competitive compensation, benefits and learning and development opportunities. Our broad and competitive mix of benefits options is designed to support and protect employees and their families. At CACI, you will receive comprehensive benefits such as; healthcare, wellness, financial, retirement, family support, continuing education, and time off benefits.
+ Since this position can be worked in more than one location, the range shown is the national average for the position.
+ The proposed salary range for this position is:
+ $58,000-$115,900 
+ CACI is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, pregnancy, sexual orientation, age, national origin, disability, status as a protected veteran, or any other protected characteristic.

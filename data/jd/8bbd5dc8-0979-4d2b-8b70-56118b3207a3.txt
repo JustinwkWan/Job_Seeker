@@ -1,0 +1,30 @@
+TITLE Junior Automation & AI Solutions Developer | datePosted 2026-12-04T18:51:00+0000 | validThrough 2027-12-04T18:52:15.000Z | loc {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Milwaukee", "addressRegion": "Wisconsin", "streetAddress": "6737 W Washington Street\n#3500", "postalCode": "53214", "addre
+Mead & Hunt, a nationally recognized professional services consulting firm, has an excellent opportunity for a full-time Junior Automation & AI Solutions Developer position available to work with our growing team and to help keep our projects running smoothly. The Junior Automation & AI Solutions Developer supports the development and improvement of business processes through automation and emerging technologies. This role works with business and technology teams to identify opportunities, build practical solutions, and support the adoption of automation and AI tools. 
+ Responsibilities include: 
+- Assist in designing, developing, testing, and maintaining automation solutions and workflows. 
+- Collaborate with cross-functional teams to understand business needs and identify process improvement opportunities. 
+- Use scripting, low-code tools, and integrations to automate repetitive tasks and improve efficiency. 
+- Support the evaluation and practical application of emerging AI and automation technologies. 
+- Help troubleshoot existing solutions and implement enhancements to improve reliability and performance. 
+- Maintain clear documentation for automation processes, solutions, and testing activities. 
+- Provide training and support to end users to encourage successful adoption. 
+- Follow established development, cybersecurity, data privacy, and responsible AI practices. 
+- Assist in tracking the effectiveness and business value of automation solutions. 
+- Stay current with relevant technology trends and continuously develop technical skills. 
+- Occasional overtime, travel, and overnight stays may be required. 
+ The successful candidate will have: 
+- A bachelor’s degree (or higher) in Computer Science, Software Engineering, Information Technology, Information Systems, Computer Engineering, or closely related degree from an accredited college or university; or expected completion within six months of hire. 
+ The ideal candidate will have any/all of the following: 
+- Programming or scripting knowledge gained through coursework, projects, internships, or related experience. 
+- Familiarity with at least one language such as Python, JavaScript, Java, C#, or PowerShell. 
+- Exposure to automation or low-code platforms, including Microsoft Power Automate or Power Apps. 
+- Basic understanding of APIs, databases, SQL, or systems integration. 
+- Interest in AI, automation, and applying new technologies to business challenges. 
+- Strong analytical, problem-solving, communication, and collaboration skills. 
+- Ability to learn quickly, document work clearly, and approach problems with curiosity and attention to detail. 
+ At Mead & Hunt we shape the future by putting people first. If you have strong communication and organizational skills, are self-motivated, and can work well both independently and as part of a team, we can help you grow your career by working with industry experts on exciting projects. Complete the online application at www.meadhunt.com/careers if this matches your career goals. 
+ Mead & Hunt proudly offers medical, dental, and vision insurance, paid time off, paid sick leave, parental leave, a 401K plan with a generous company match, life and disability insurance, and an employee assistance program. 
+ Mead & Hunt will not sponsor a visa (H-1B, etc.) for this position. 
+ Employment is contingent upon successful completion of applicable pre-employment screening requirements. 
+ All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, disability, or any other status protected by law. 
+ #LI-KB1

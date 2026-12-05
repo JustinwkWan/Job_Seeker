@@ -1,0 +1,47 @@
+TITLE Frontend Web Developer I | datePosted 2026-12-05T08:10:00Z | validThrough 2027-01-04T10:10:43.000Z | loc {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "2301 South 300 West"}}
+Frontend Web Developer l 
+ RC Willey Home Furnishings is seeking a motivated Frontend Web Developer to join our eCommerce team. This is a full-time, salaried, onsite position based at our corporate office in South Salt Lake, Utah requiring at least 4 days in-office. In this role, you will help build, enhance, and maintain customer-facing experiences across our eCommerce platform using modern web technologies. You will collaborate with developers, designers, QA professionals, and business stakeholders to deliver responsive, accessible, and engaging digital experiences. This position offers the opportunity to work on projects that directly impact customers while contributing to the continued growth and evolution of RC Willey’s online business.
+ This position requires working onsite at our Utah Corporate Office. Relocation is not available for this role. 
+ Key Responsibilities 
+- Develop and enhance frontend features using React, JavaScript, HTML, and CSS. 
+- Build reusable, responsive, and accessible user interface components from design specifications. 
+- Integrate frontend applications with REST APIs and backend services. 
+- Collaborate with developers, designers, QA teams, and business stakeholders to deliver high-quality user experiences. 
+- Write clean, maintainable code that follows established development standards and architectural patterns. 
+- Troubleshoot, debug, and resolve application issues across supported browsers, devices, and platforms. 
+- Participate in code reviews, testing efforts, and continuous improvement initiatives to improve product quality and team effectiveness. 
+- All other duties as assigned.
+ Skills and Qualifications 
+- Bachelor's degree in Computer Science, a related field, or equivalent practical experience. 
+- One or more years of professional web development experience, internship experience, or equivalent practical experience. 
+- Proficiency with JavaScript (ES6+), HTML5, and CSS3. 
+- Experience building responsive web applications and user interfaces. 
+- Familiarity with React, including functional components, hooks, and state management concepts. 
+- Understanding of REST APIs and asynchronous data fetching. 
+- Experience using Git and standard source control workflows. 
+- Knowledge of responsive design principles and web accessibility best practices. 
+- Strong problem-solving, communication, and collaboration skills. 
+- Ability to learn quickly, incorporate feedback, and work effectively within established development standards. 
+ Helpful but Not Required 
+- Experience with Next.js and TypeScript. 
+- Familiarity with SCSS, Bootstrap, jQuery, or similar frontend technologies. 
+- Experience with automated testing frameworks and frontend debugging tools. 
+- Understanding of web performance optimization, Core Web Vitals, SEO best practices, and WCAG accessibility standards. 
+- Familiarity with Java, Spring Boot, and backend API development. 
+- Experience developing eCommerce or other high-traffic, customer-facing applications. 
+ Ready to join the team? 
+ Working with us is more than just a paycheck– it’s about being part of an organization that values connection and community. At RC Willey, we are not just about home furnishings; we are about designing a place where both customers and associates feel at home. Not only will you assist customers in creating "their home, their way," but you’ll also have the opportunity to enhance your own home with one of our most popular benefits: our merchandise discounts!
+ If you’re ready to grow in a supportive, fun environment, we offer a comprehensive benefits package, which includes: 
+- Paid Time Off, starting your first day 
+- Paid holidays 
+- Medical, dental, vision and life insurance
+- Generous discounts on merchandise 
+- Tuition Reimbursement 
+- Company medical clinic
+- Paid parental leave 
+- Pet insurance
+- Annual profit-sharing incentive 
+- 401(k) with company match 
+- Opportunities for career advancement 
+- And more! 
+ To help keep our associates and customers safe, we perform a criminal background check and a pre-employment drug screen.
