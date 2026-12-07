@@ -1,0 +1,45 @@
+Early Career Web Software Developer
+Job Title: Early Career NASA Spacecraft Data Services Web Software Developer
+Job Category: Engineering
+Time Type: Full time
+Minimum Clearance Required to Start: None
+Employee Type: Regular
+Percentage of Travel Required: Up to 10%
+Type of Travel: Continental US
+* * *
+The Opportunity:
+CACI is looking for an early career Web Software Developer to provide NASA Johnson Space Center (JSC) with software skills in the design, development, and testing of NASA’s Spacecraft Data Production Environment, including the Space System Data Model and Data Production Services to be used on NASA’s Artemis Program.  Moon Base, a vital component of Artemis, will serve as humanity’s first long-term outpost near the lunar South Pole, acting as “home base” for Artemis astronauts to live, work, and conduct science on the lunar surface.
+This software engineering position involves the development of web and database applications for generating flight software data products to configure the data-driven flight software. The position also includes working with a team of developers, interacting with users, developing, and prioritizing new features based on customer needs, customer service, managing schedule, and supporting presentations and demonstrations.
+This position requires a self-motivated engineer with strong technical depth, communication skills, problem-solving ability, and a collaborative, customer-focused mindset. The strongest candidates will be flexible, team-oriented, and able to explain complex technical ideas clearly and convincingly while sharing our passion for the nation's space program and the development of the next generation of space vehicles. This work is performed onsite at NASA/JSC in Houston, Texas, in a highly dynamic environment that is central to human spaceflight and space exploration.
+Responsibilities:
+Develop Space System Data Models and Data Production Services web and database applications and APIs.
+Develop new software features based on customer needs.
+Perform testing to ensure requirements are being met.
+Perform troubleshooting of Galactic Data Services discrepancies.
+Adhere to JSC standard software process practices.
+Qualifications:
+Required:
+Must be a U.S. Citizen or Permanent Resident to facilitate access to USG facilities.
+B.S. in Computer Science; Computer, Software, Aerospace, Electrical, or Systems Engineering, or related discipline required.
+Full stack development experience.
+Experience developing web applications and web services, including database back-end, middleware, and front-end.
+Experience with C#, XML, SQL.
+Relevant intern experience if new graduate or one to two years professional software experience in relevant project. Greater experience is valued.
+Must be flexible, open to new challenges in a dynamic environment, and possess strong technical expertise combined with strong verbal and written communication skills.
+Ability to manage multiple priorities with little supervision.
+Must be a highly responsible, team-oriented individual with strong work ethic.
+Must have highly developed coordination and organization skills.
+Desired:
+M.S. in Computer Science; Computer, Software, Aerospace, Electrical, or Systems Engineering, or related discipline.
+Experience with Entity Framework Core.
+Experience with .NET Core.
+Experience with Amazon Web Services (AWS), Azure, or Google Cloud.
+Experience with Security Assertion Markup Language (SAML).
+Experience with OAuth.
+Experience with Continuous Integration (CI).
+Experience with software tool requirements.
+Experience using GitLab and the Git version control system.
+Experience using Jira.
+Experience in the full life cycle of human-rated flight projects.
+-
+

@@ -1,0 +1,34 @@
+Specialist, Software Engineering
+Job Description
+Position Overview
+Our Company is a premier research-intensive biopharmaceutical organization committed to delivering innovative health solutions that advance the prevention and treatment of diseases in people and animals. Using leading-edge science, we work to improve lives around the world.
+Join our Company and help build innovative software solutions that accelerate scientific discovery and support human and animal health. As a Software Engineering Specialist, you will work alongside experienced engineers, scientists, and product teams to develop applications and digital solutions that support research and development activities.
+This role is ideal for professionals who are passionate about technology, enjoy solving complex problems, and are eager to learn new tools, platforms, and approaches.
+Responsibilities
+Design, develop, test, and deploy AI-powered solutions, automation tools, business applications, and data-driven solutions that improve productivity, self-service capabilities, and operational efficiency across Research, Clinical, and IT organizations.
+Collaborate with software engineers, scientists, and product teams to deliver solutions that address real-world business and scientific challenges.
+Contribute to applications developed using technologies such as AWS, React, Python, Databricks, Power Platform, GitHub, and SharePoint.
+Support the adoption of AI-enabled solutions and evaluate emerging technologies that create business value.
+Support FinOps and cloud technology initiatives by developing interactive dashboards, advanced visualizations, and AI-enabled solutions that optimize cloud resources and application environments and improve cloud spend efficiency.
+Provide technical and business insights to product teams through a strong understanding of Total Cost of Ownership (TCO).
+Learn and apply modern technologies, including cloud platforms, AI-assisted development tools, web frameworks, and data platforms.
+Participate in code reviews, testing, troubleshooting, and continuous improvement initiatives.
+Document solutions and share technical knowledge with team members.
+Contribute to Agile product teams through planning, development, and delivery activities.
+Required Qualifications
+HS Diploma.
+Understanding of software development fundamentals, including programming, testing, debugging, and version control.
+Strong curiosity, creativity, and willingness to learn new technologies.
+Strong problem-solving and collaboration skills.
+Ability to communicate technical concepts effectively to both technical and non-technical audiences.
+Preferred Qualifications
+Experience gained through enterprise projects, research initiatives, open-source contributions, personal projects, or academic coursework.
+Bachelor’s degree in Computer Science, Software Engineering, Information Technology, or a related field, or equivalent practical experience
+Exposure to one or more of the following technologies: Agentic AI Power Platform Python JavaScript / TypeScript React AWS Azure Databricks GitHub Database Engineering Data Analytics and Reporting
+Interest in cloud computing or scientific computing.
+Background or interest in life sciences, bioinformatics, computational chemistry, or related scientific disciplines.
+Familiarity with Agile development methodologies.
+Required Skills:
+Agile Methodology, Agile Methodology, Agile Product Development, Agile Scrum Development, Animal Health Care, Artificial Intelligence Software, Bioinformatics, Business Acumen, Cloud Computing, Code Reviews, Computational Chemistry, Computational Sciences, Computer Science, Continuous Improvement Techniques, Curious Mindset, Dashboard Development, Data Engineering, Data Visualization, Design Applications, Engineering Software, Information Technology (IT), Life Science, Software Configurations, Software Development, Software Development Life Cycle (SDLC) {+ 4 more}
+Preferred Skills:
+

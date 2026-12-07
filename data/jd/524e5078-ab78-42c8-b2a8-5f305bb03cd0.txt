@@ -1,0 +1,71 @@
+Associate Simulation Software Engineer
+RELOCATION ASSISTANCE:  Relocation assistance may be available
+CLEARANCE REQUIRED FOR START:  No
+CLEARANCE TYPE: None
+TRAVEL:  Yes, 10% of the Time
+Description
+At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. Our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the Atlantic Ocean, to stealth bombers, to landing on the moon. We look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. Our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work — and we have an insatiable drive to do what others think is impossible. Our employees are not only part of history, they're making history.
+We have an opening for an
+Associate Simulation Software Engineer / Simulation Software Engineer
+to join our team of qualified, diverse individuals in the Space Systems organization developing space simulation software for NSS space programs. The individual we seek will be self-motivated, proactive, and goal-oriented. This position will be in
+Dulles, VA.
+In this role you will (based on need):
+Establish simulation requirements.
+Plan, organize and be involved in the full software lifecycle to develop spacecraft simulation software using modern tools and software best practices.
+Develop spacecraft component models from hardware documentation to support modeling and simulation activities across multiple projects.
+Work with other engineering disciplines to integrate and validate space vehicle models and simulations.
+Develop new and/or integrate existing system simulation frameworks.
+Support simulated real-time operations, operational analysis, and mission effectiveness analysis.
+Develop and integrate advanced graphical user interfaces and visualization tools.
+Model Thermosphere and Exosphere environments.
+Perform trade studies via computer simulation and recommend alternative architectures.
+Prepare design documentation, analysis, test results, and presentation materials for internal and external customers.
+Work in an innovative environment across diverse assignments and in collaborative team settings across all levels.
+This position will work a 9/80 schedule, with every other Friday off.
+This position is 100% onsite and cannot accommodate telecommute work.
+This position is contingent upon the candidate obtaining final clearances and program access(es) within a reasonable period of time as determined by the company.
+This position can be filled at
+Level 1 or 2,
+depending on experience and qualifications
+Basic Qualifications (Associate Simulation Software Engineer):
+Bachelor’s degree in Software/Electrical/Computer/Aerospace Engineering, Computer Science, Physics, or closely related field.
+Must have the
+ability to obtain and maintain
+an active U.S. Government Top-Secret [TS] security clearance and Sensitive Compartmented Information (SCI)[TS/SCI];
+U.S. citizenship required
+Advanced programming proficiency with: C/C++, Python.
+Advanced programming proficiency with Matlab/Simulink, Windows/Linux scripting.
+Solid communication and teamwork skills.
+Understanding of waterfall, spiral and/or Agile software development processes and continuous development / continuous integration practices.
+Ability to use software revision control tools such as Subversion and/or Git.
+Ability to clearly document technical and programmatic status to management.
+Basic Qualifications (Simulation Software Engineer):
+Bachelor’s degree and
+2
+years of experience or a Master's degree in Software/Electrical/Computer/Aerospace Engineering, Computer Science, Physics, or closely related field.
+Must have the
+ability to obtain and maintain
+an active U.S. Government Top-Secret [TS] security clearance and Sensitive Compartmented Information (SCI)[TS/SCI];
+U.S. citizenship required
+Advanced programming proficiency with: C/C++, Python.
+Advanced programming proficiency with Matlab/Simulink, Windows/Linux scripting.
+Solid communication and teamwork skills.
+Understanding of waterfall, spiral and/or Agile software development processes and continuous development / continuous integration practices.
+Ability to use software revision control tools such as Subversion and/or Git.
+Ability to clearly document technical and programmatic status to management.
+Preferred Qualifications:
+TS/SCI with SAP
+System knowledge in one or more of the following domains: Spacecraft Command & Control, Mission Planning, Space Situational Awareness.
+Ability to develop and use simulation models of sensors, actuators and space environments to demonstrate closed-loop spacecraft system performance and general integration and test of aerospace systems.
+Understanding of Jenkins, Jira (Agile, Scrum and Kanban), Bitbucket and related DevSecOps tools.
+Hardware interfacing, integration and test and controls experience.
+Understanding of common embedded system tools, real-time operating systems and avionics integration and test practices.
+Excellent communication, interpersonal skills, and the ability to interface with all levels of employees and management.
+#SpaceEngJobs
+#SpaceSoftwareJobs
+#SpaceGNCJobs
+#NoVASpace
+#SPEnhancedERAP
+Primary Level Salary Range: $78,500.00 - $118,000.00
+Secondary Level Salary Range: $94,000.00 - $141,500.00
+

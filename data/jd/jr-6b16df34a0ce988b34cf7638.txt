@@ -1,0 +1,23 @@
+Software Engineer I
+Software Engineer I
+Description
+_Who We Are_
+We are Textron Systems, best known for innovative defense technologies and services. We are a part of Textron Inc, one of the world’s leading multi-industry companies, recognized for its powerful brands such as Bell, Cessna, Beechcraft, E-Z-GO, Arctic Cat and many more. Our company leverages its global network of aircraft, defense, industrial and finance businesses to provide customers with innovative products and services.
+But our business is all about people – the customers who rely on us and the exceptional team that brings our mission to life.
+We've been in the industry for more than 50 years and embraced the unique capabilities that come with being a mid-sized player. We bring the agility of a small business to meet our customers' most urgent requirements and empower our team members to push past possible. We can scale quickly to solve the big problems, working across functions, sites, and business lines to make it happen. We’re comprised of 7 domains specializing in Air, Sea, Land, Weapons Systems, Electronic Systems, Propulsion, and Testing and Training Simulations.
+Start your career in a big way by joining Textron Systems. We are here to provide necessary and life-changing services and products to our customers. We are right where the real work happens. By joining our team, you will gain exciting and versatile experiences from day one to fuel your growth. Talent development is a big part of who we are. Don't just start your career - go big.
+Visit TextronSystems.com to read more about who we are and the products we make!
+About This Role
+Ruggedized tools and tests develops and produced RF and EO/IR devices that help insure that military aircraft can safely perform their missions. These devices test the communications and aircraft survivability equipment that keep the warfighter in the air
+The A2PATS provides real RF simulations of signals and effects a radar receiver would experience when in operational use
+In this role, you will be responsible for:
+* Develop, enhance and maintain software code for advanced simulators and automated test equipment
+* Design and maintain applications in various software languages, including C, C++, C#, etc
+* Work in a cross-functional team and laboratory environment
+Qualifications
+Qualifications:
+* Currently pursuing bachelor’s degree in Computer Science/Computer Engineering/CIS/MIS or a related field
+* C/C++/C# programming languages, database application knowledge, basic computer skills (e.g. word processing, spreadsheet, presentation)
+* Object Oriented Analysis (OOA) / Object Oriented Design (OOD) experience
+* This position requires an individual to be a U.S citizen with the ability to obtain a security clearance
+

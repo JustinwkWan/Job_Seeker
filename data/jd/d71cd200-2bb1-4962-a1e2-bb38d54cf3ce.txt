@@ -1,0 +1,36 @@
+Systems Engineer (2027 New College Graduate)
+GlobalFoundries (GF) is a leading manufacturer of essential semiconductors that enable AI at scale, from the cloud to the physical world. We partner closely with our customers to deliver differentiated, power-efficient, high-performance solutions for high-growth markets. Across our global footprint in the United States, Europe and Asia, our teams are solving complex challenges that shape the future of technology. At GF, you'll find the opportunity to make an impact, work with world-class talent and contribute to a more secure, sustainable future.
+About GlobalFoundries
+GlobalFoundries (GF) is a leading manufacturer of essential semiconductors, enabling AI at scale from the cloud to the physical world. Through deep partnerships with customers, GF delivers differentiated, power‑efficient and high‑performance solutions for high‑growth markets. GF is a trusted and holistic technology partner for customers around the world. GF’s talented, global team remains focused every day on security, longevity, and sustainability. For more information, visit
+www.gf.com
+.
+New College Graduates Overview:
+We offer many full-time employment paths for recent graduates, which provide accelerated training in a fast-paced work environment, cross-functional working opportunities, and talent mobility. New college graduates are provided with mentorship, networking, and leadership opportunities, which give our new team members life-long connections and skills.​
+Summary of Role:
+Based in Richardson, Texas, the Systems Engineering team is seeking a new college graduate to support robotics and intelligent systems development. The engineer will help ensure hardware, software, kinematics, and AI frameworks operate together effectively through system design, integration, validation, and performance optimization.
+Essential Responsibilities include:
+Perform integrated design and simulation activities using industry-standard tools to evaluate how AI models interact with robotic systems before deployment.
+Support sensor fusion and perception development by integrating and calibrating vision, touch sensors, and motor-control systems.
+Contribute to system requirements definition and architecture development, including data flows between compute platforms, sensors, motors, and neural-network controllers.
+Develop prototypes and execute testing and validation activities, including hardware-in-the-loop testing, to ensure reliable real-world performance.
+Other Responsibilities:
+Perform all activities in a safe and responsible manner and support all Environmental, Health, Safety & Security requirements and programs.
+Required Qualifications:
+Education – Graduating with Bachelor’s or Master’s degree in Electrical Engineering, Computer Engineering, Computer Sciences or related field from an accredited degree program.
+Must have at least an overall 3.0 GPA and proven good academic standing.
+Language Fluency - English (Written & Verbal)
+Preferred Qualifications:
+Prior related internship or co-op experience.
+Demonstrated prior leadership experience in the workplace, school projects, competitions, etc.
+Strong interest in leveraging AI tools and emerging technologies to enhance productivity, streamline workflows, and support effective decision-making.
+Project management skills, i.e. the ability to innovate and execute solutions that matter; the ability to navigate ambiguity.
+Strong written and verbal communication skills
+Strong planning & organizational skills
+Experience with robotics frameworks such as ROS2, MoveIt, or Drake.
+Experience with Python, C/C++, AI/ML frameworks, embedded systems, MATLAB/Simulink, Docker, or related systems-engineering tools.
+#NCGPro
+gramUS
+Expected Salary Range
+$72,000.00 - $124,800.00
+The exact Salary will be determined based on qualifications, experience and location.
+
