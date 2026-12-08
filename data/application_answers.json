@@ -1,6 +1,6 @@
 {
   "_note": "Justin's saved answers for job application forms. Fill every field from here. Anything not covered: leave it blank, add it to questions_for_justin, ask him, then move his answer into the right section and delete it from questions_for_justin so he is never asked twice. Never press Submit: stop with only the Submit button left. Work authorization and self-ID are kept here at Justin's request (2026-11-30); the repo is public.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-08",
   "contact": {
     "first_name": "Justin",
     "last_name": "Wan",
@@ -173,7 +173,12 @@
     "nda_and_privacy_acknowledgments": "Some forms require you to type your name to agree to an NDA or acknowledge a privacy notice (Rubrik). Claude leaves these for you to complete yourself.",
     "professional_references": "Kairos Power (optional): Justin wants to provide 3 references. Needs names, titles and contact info (note: repo is public).",
     "vercel_supabase_experience": "Metis Strategy (optional): years/depth of Vercel and Supabase experience.",
-    "data_team_types_supported": "Marcus Thomas (optional): which team types have you supported through data engineering?"
+    "data_team_types_supported": "Marcus Thomas (optional): which team types have you supported through data engineering?",
+    "start_september_2027": "ION Group (required): available to begin full-time employment in September 2027? Yes / No.",
+    "transcript_pdf": "ION Group (required): needs an unofficial transcript PDF to upload.",
+    "referrer_name_when_none": "Global Lending Services (required): \"If referred by a current employee, who referred you?\" What to enter when nobody referred you (e.g. N/A)?",
+    "optional_blank_fields": "Affirm (optional): name pronunciation, Twitter, other links. Is it OK to leave optional fields like these blank and still auto-submit?",
+    "phone_implies_text_consent": "Built Technologies: giving a phone number counts as consent to application texts, with no opt-out. OK to submit forms like this?"
   },
   "job_specific": {
     "marcus_thomas": {
