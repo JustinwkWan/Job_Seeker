@@ -20,14 +20,17 @@
     "school": "University of Washington",
     "degree": "B.S. Computer Science",
     "major_gpa": "3.73",
-    "overall_gpa": "3.68",
-    "graduation": "June 2026",
+    "overall_gpa": "3.59",
+    "graduation": "March 2026 (degree earned 2026-03-20, Winter quarter 2026)",
     "graduation_on_resume": "No. Justin wants the graduation date kept OFF the resume; enter it only in form fields that ask for it.",
     "sat": "1450",
     "act": "None (did not take the ACT)",
     "source": "Stated by Justin 2026-11-30",
     "gre": "Did not take",
-    "campus": "University of Washington, Seattle, WA, USA"
+    "campus": "University of Washington Bothell, Bothell, WA, USA",
+    "degree_on_transcript": "B.S. Computer Science & Software Engineering (pick this where a form offers it; otherwise Computer Science)",
+    "transcript": "When a form asks for a transcript, upload Justin's unofficial UW transcript: 'Justin_Wan_UW_Unofficial_Transcript.pdf' in his private Google Drive (find it by title with the Drive connector and download it outside this repo). Never commit it: this repo is public.",
+    "source_2026_12_08": "Overall GPA, graduation, campus and transcript: Justin chose to match his UW transcript on 2026-12-08 (replaces 3.68 / June 2026 / Seattle). Major GPA 3.73 kept at his request."
   },
   "history": {
     "ever_worked_for_government": "No",
@@ -80,7 +83,8 @@
     "numeric_salary_field": "Leave blank if optional; if a number is required, stop and ask Justin",
     "drives_has_license": "Yes",
     "internal_only_roles_ok": "Yes (e.g. Metis Strategy internal AI Engineer)",
-    "source_2026_12_03": "Stated by Justin 2026-12-03"
+    "source_2026_12_03": "Stated by Justin 2026-12-03",
+    "referrer_name_when_none": "N/A (what Justin entered on the Global Lending Services form, 2026-12-08)"
   },
   "voluntary_self_identification": {
     "gender": "Male",
@@ -174,9 +178,6 @@
     "professional_references": "Kairos Power (optional): Justin wants to provide 3 references. Needs names, titles and contact info (note: repo is public).",
     "vercel_supabase_experience": "Metis Strategy (optional): years/depth of Vercel and Supabase experience.",
     "data_team_types_supported": "Marcus Thomas (optional): which team types have you supported through data engineering?",
-    "start_september_2027": "ION Group (required): available to begin full-time employment in September 2027? Yes / No.",
-    "transcript_pdf": "ION Group (required): needs an unofficial transcript PDF to upload.",
-    "referrer_name_when_none": "Global Lending Services (required): \"If referred by a current employee, who referred you?\" What to enter when nobody referred you (e.g. N/A)?",
     "optional_blank_fields": "Affirm (optional): name pronunciation, Twitter, other links. Is it OK to leave optional fields like these blank and still auto-submit?",
     "phone_implies_text_consent": "Built Technologies: giving a phone number counts as consent to application texts, with no opt-out. OK to submit forms like this?"
   },
@@ -184,6 +185,10 @@
     "marcus_thomas": {
       "residence_if_hired": "Ohio (would relocate to Cleveland)",
       "source": "Stated by Justin 2026-12-03"
+    },
+    "ion_group": {
+      "available_full_time_september_2027": "Yes",
+      "source": "Selected by Justin on the ION form 2026-12-08"
     }
   }
 }

@@ -250,6 +250,9 @@ button left**. He reviews and presses Submit himself. **Never click Submit / Sen
      (see "Fallback: AppleScript Chrome control" below); don't spend the run debugging the fallback.
    - Upload the tailored resume `resumes/YYYY-MM-DD/Justin_Resume_<Company>.pdf` and the cover-letter PDF with
      `file_upload` from the local clone. Greenhouse's CSP blocks fetching them from GitHub inside the page.
+   - Transcript asked for: upload `Justin_Wan_UW_Unofficial_Transcript.pdf` from Justin's private Google Drive (Drive
+     connector; download it outside the clone and never commit it, the repo is public). Education facts (GPA 3.59, March 2026,
+     Bothell) follow the transcript since 2026-12-08; the answer bank wins over any older "June 2026" wording.
    - "How did you hear": LinkedIn. "Worked here before": No. Start date: two weeks from today's date.
    - A question the saved answers don't cover: leave it blank, add it to `questions_for_justin` in
      `data/application_answers.json`, list it in the daily file, and ask Justin in the notification. When he
@@ -275,7 +278,7 @@ focus the field's input by its label with `javascript_tool`, then use real keyst
 and press Return to pick the highlighted option; wait 2 s before Return on School/Degree/Discipline/Location, and
 press Escape after the multi-select Active Security Clearance. Batch a whole form in one `browser_batch`. School, Degree and Discipline
 search as you type; Location (City) needs the typed city, then pick "Bellevue, Washington, United States".
-GPA is a 0.1-step list: 3.68 → "3.7 out of 4.0". Race appears only after Hispanic/Latino = No.
+GPA is a 0.1-step list: 3.59 → "3.6 out of 4.0". Race appears only after Hispanic/Latino = No.
 
 **Workday** (`*.myworkdayjobs.com`): **skipped by the apply run since 2026-11-30** (Justin applies himself). Notes
 kept for when he asks for help on one. Every company is a separate tenant with its own account.
@@ -287,7 +290,7 @@ kept for when he asks for help on one. Every company is a separate tenant with i
 - My Information: "How did you hear" is a nested picker (pick the source category, then LinkedIn); "Previously
   worked here": No; country United States; phone type Mobile.
 - My Experience: add the Digital Omni internship and the UW roles from `resume/base.json`, Education (UW, B.S.
-  Computer Science, end June 2026), then upload the tailored resume with `file_upload` on the resume drop zone.
+  Computer Science & Software Engineering if listed, else Computer Science; end March 2026, per his transcript), then upload the tailored resume with `file_upload` on the resume drop zone.
   Leave Websites/LinkedIn filled from the answer bank.
 - Dropdowns are buttons that open a listbox; multi-selects are search boxes with checkboxes. Dates are MM/YYYY
   segmented fields: type the digits into each segment.
