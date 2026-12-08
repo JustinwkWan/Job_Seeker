@@ -1,0 +1,62 @@
+LIMS/LIS Software Engineer
+Job Description
+Pay Range: $107,000.00 - $137,000.00 / year
+Salary offers are based on a wide range of factors including relevant skills, training, experience, education, and, where applicable, certifications obtained. Market and organizational factors are also considered. Successful candidates may be eligible to receive annual performance bonus compensation.
+Benefits Information:
+We are proud to offer best-in-class benefits and programs to support employees and their families in living healthy, happy lives. Our pay and benefit plans have been designed to promote employee health in all respects – physical, financial, and developmental. Depending on whether it is a part-time or full-time position, some of the benefits offered may include:
+· Day 1 Medical, supplemental health, dental & vision for FT employees who work 30+ hours
+· Best-in-class well-being programs
+· Annual, no-cost health assessment program Blueprint for Wellness®
+· healthyMINDS mental health program
+· Vacation and Health/Flex Time
+· 6 Holidays plus 1 'MyDay' off
+· FinFit financial coaching and services
+· 401(k) pre-tax and/or Roth IRA with company match up to 5% after 12 months of service
+· Employee stock purchase plan
+· Life and disability insurance, plus buy-up option
+· Flexible Spending Accounts
+· Annual incentive plans
+· Matching gifts program
+· Education assistance through MyQuest for Education
+· Career advancement opportunities
+· and so much more!
+This professional will work in a hybrid capacity out of one of the following offices:
+Baltimore, MD
+Secaucus, NJ
+Marlborough, MA
+Other locations nationwide are available. 
+We are seeking a LIMS Software Engineer to join our Bioinformatics team, focused on advancing patient care through innovative software solutions. The successful candidate will implement and maintain applications handling genetic data. Collaborating closely with the Data Science, Bioinformatics and lab teams, the developer will work in an agile environment, contributing to the modernization of our systems while enhancing their own technical skills.
+Responsibilities: Feature Development:
+Implement, and maintain software application.
+Ensure user requirements and performance standards are met.
+Cloud Deployment:
+Deploy and manage applications for scalability and reliability.
+Agile Collaboration:
+Participate in agile workflows, including sprint planning, daily stand-ups, and retrospectives.
+Collaborate with cross-functional teams to ensure seamless integration and delivery.
+Quality Assurance:
+Write automated unit, integration, and end-to-end tests to ensure code quality.
+Conduct peer code reviews to uphold development standards.
+Qualifications: Required Work Experience:
+1+ Years of Relevant Experience.
+Proficiency in modern software development practices and tools (e.g., CI/CD pipelines, version control, testing frameworks).
+Experience with Python, Javascript.
+Familiarity with agile methodologies.
+Test-driven development mindset and experience writing tests.
+Excellent communication skills to engage with both technical and non-technical stakeholders.
+Preferred Work Experience:
+Knowledge of the health industry or interest in genetics and bioinformatics.
+Experience implementing solutions in the cloud. AWS is preferred.
+Experience with designing and working with application programming interfaces (e.g. JSON based RESTful APIs).
+Knowledge:
+Proficiency in full stack development, including front-end, back-end, and databases.
+Strong problem-solving abilities and a commitment to continuous learning.
+Skills:
+Adaptability to new tools and technologies.
+Education:
+Bachelor’s degree in computer science, Engineering, or a related field. (Required)
+Advanced degree. (Preferred)
+76137
+Quest Diagnostics honors our service members and encourages veterans to apply.
+      While we appreciate and value our staffing partners, we do not accept unsolicited resumes from agencies. Quest will not be responsible for paying agency fees for any individual as to whom an agency has sent an unsolicited resume.
+      Equal Opportunity Employer: Race/Color/Sex/Sexual Orientation/Gender Identity/Religion/National Origin/Disability/Vets or any other legally protected status.

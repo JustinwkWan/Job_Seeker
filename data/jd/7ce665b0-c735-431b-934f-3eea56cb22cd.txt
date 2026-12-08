@@ -1,0 +1,37 @@
+Entry-Level Full Stack Engineering (or Externship)
+Want to see how a website comes together from the database all the way to the browser? As an Entry-Level Full Stack Engineer (or Full Stack Engineering Extern) at Nebo, you'll work alongside our experienced engineers on both sides of the stack, turning our clients' visions into fast, accessible, working products. It's a hands-on way to build real skills and launch your career in web development.
+About Nebo:
+Nebo is a human-centered agency built on a culture of respect, professional growth and care for every employee. With numerous perks, including hybrid in-office/remote work options designed to fit your needs and free attendance to local marketing events, join this fun-loving team that occasionally talks Slack Smack.
+About the Position:
+This is an hourly, full-time position. Some example responsibilities of an Entry-Level Full Stack Engineer (or Full Stack Engineering Extern) include:
+Building and maintaining responsive websites and features using HTML, CSS, and JavaScript
+Building small back-end features for CMS-based websites
+Creating data models and migrations
+Collaborating with designers and other engineers to bring features from design to deployment
+Testing for device and cross-browser compatibility
+Documenting and presenting solutions for new and existing features
+Using Git for version control and opening pull requests for code review
+Becoming familiar with server deployment and dependency management
+Learning project planning and estimation from senior engineers
+Here are some of the technologies we use on a daily basis:
+HTML, CSS/Sass
+JavaScript/TypeScript/jQuery
+React/React Native
+Ruby on Rails
+Node.js
+Postgres and MySQL
+Nginx/Apache
+Git/GitHub
+Nebo CMS (our in-house content management system)
+WordPress
+Skills Required:
+Willingness and ability to learn a range of web technologies across the stack, including Ruby on Rails, headless stacks, JavaScript, and React
+Recent graduate of a computer science or related program
+Experience with content management systems
+A portfolio showing web development work (front-end, back-end, or both)
+Strong written and verbal communication skills
+The things that will set you apart (AKA Bonus Skills):
+Prior web development experience on the front end, back end, or both
+A project you've built end to end, from data model to user interface
+Experience documenting solutions
+Experience QA-testing web applications

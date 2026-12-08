@@ -1,0 +1,20 @@
+Home Energy Software Engineer
+jobSummary
+Imagine helping millions of people see exactly how their home uses energy, and giving them simple ways to use less of it. Apple’s Home Energy team builds software that helps people understand their energy use, lower their bills, and reduce their impact on the environment. You’ll join a collaborative group of engineers, designers, and data scientists to turn complex energy data into experiences that are clear, helpful, and delightful to use.
+description
+In this role, you’ll build features that connect Apple devices, smart home accessories, and energy data to help people make better energy choices at home. Day to day, you’ll write Swift code for Apple platforms, work with machine learning engineers to turn energy usage data into useful forecasts and recommendations, and partner with designers to create clear visualizations and insights. You’ll work with data from sources such as utility rates, electricity grid conditions, and connected devices like thermostats, EV chargers, solar panels, and home batteries. You’ll also help build automations that shift energy use to times when electricity is cleaner or cheaper. You’ll join a team that values curiosity, careful engineering, and learning from others. You’ll get hands-on mentorship and the chance to see your work reach customers.
+Minimum Qualifications
+Bachelor's degree in Computer Science, Engineering, or a related field, or equivalent practical experience
+Experience writing software in Swift, Objective-C, or another modern programming language
+Understanding of core computer science fundamentals, including data structures, algorithms, and software design
+Experience building or contributing to an app, project, internship, or coursework that you can discuss in depth
+Ability to work effectively with others and communicate clearly in writing and conversation
+Preferred Qualifications
+Experience developing for iOS, macOS, or watchOS using SwiftUI or UIKit
+Familiarity with machine learning concepts, or experience applying models to time-series or usage data
+Experience working with APIs, data pipelines, or backend services
+Knowledge of smart home technologies or connectivity standards such as HomeKit or Matter
+Interest in energy, sustainability, or the electricity grid, including utility rates and time-of-use pricing
+Experience with data visualization or building charts and insights in an app
+Familiarity with automated testing and continuous integration practices
+Passion for building products that make a positive impact on people and the planet

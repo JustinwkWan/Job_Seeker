@@ -1,0 +1,87 @@
+Software Engineer
+ABOUT BABA
+
+Baba is an applied AI lab modernizing risk and care delivery for people with Medicare. We've become the fastest growing digital health system matching people with Medicare and their family caregivers with expert advocates, physicians, medications, lab testing, and AI agents to deliver insurance-covered care across all 50 states. In the last 8 months, we've completed tens of thousands of appointments and partnered with health plans covering more than 4 million Medicare beneficiaries. On any given day, our team's work spans population health research, applied AI research, clinical care delivery, and fintech infrastructure.
+
+We're a Series A company with $47M+ in funding. Our team is half engineers, a third former founders, and comes from places like Ramp, Stripe, Liquid AI, Palantir, MIT, and CMU. Our clinical operations are led by the former Executive Director of Care Transitions from the Mount Sinai Health System. We believe that talent density is our greatest competitive advantage.
+
+
+
+
+ABOUT THE ROLE
+
+Baba is the largest digital health system for people with Medicare and Medicaid, spanning care coordination and behavioral health. A lot of our work takes weeks, not minutes - following up on a referral, sorting out a prior authorization, calling the pharmacy and then the doctor about a refill. Our AI agents handle much of it alongside a team of nurses, social workers and benefits experts, and the care is reimbursed by Medicare and Medicaid. We've completed nearly 100,000 appointments in the last 8 months.
+
+The engineering team is small and product-minded. Engineers own whole areas, work directly with the advocates and clinicians who use what they build, and decide a lot about what gets built next. The role is in person in our SoHo office.
+
+
+
+
+HOW WE THINK ABOUT AI
+
+AI writes a lot of our code now, so the scarce skill is judgment - knowing what's worth building and catching what's wrong. We hand work to agents, but we're still the maintainers of a well-engineered system, and we need to understand how all of it works.
+
+
+
+
+WHAT YOU'LL DO
+
+Depending on where you spike, your work might include:
+
+ - Building and evaluating the voice and workflow agents that act on behalf of patients, including the evals that tell us when they're ready
+
+ - Shipping the internal tools our advocates and clinicians use every day
+
+ - Designing the data models, integrations and pipelines that connect patients, providers and health plans
+
+
+
+
+WHO YOU ARE
+
+ - You know systems down to the fundamentals, so you can tell when an agent is confidently wrong
+
+ - You run AI the way a good lead runs a team - you delegate a lot, review everything, and have taste in what's worth building
+
+ - You move fast and own what you ship, including keeping it well-engineered after it's live
+
+ - You want a huge problem and to find out how much you can take on
+
+ - People get better working next to you
+
+
+
+
+WHAT YOU NEED
+
+ - Experience shipping production software you owned from the database to the UI. We hire both early-career generalists with real projects and experienced engineers with a clear specialty
+
+ - Fluency in at least one backend language (e.g. Python, Go, Rust, TypeScript)
+
+ - Care for reliability and safety in production systems
+
+
+
+
+BONUS
+
+ - Former founder, or early engineer at a startup
+
+ - Built agents that run in production
+
+ - Moved up quickly, e.g. engineer to tech lead in 2-3 years
+
+
+
+
+BENEFITS
+
+ - Medical, dental & vision insurance coverage
+
+ - 401k
+
+ - Flexible PTO
+
+ - Free lunch & dinner in office
+
+ - Relocation support to NYC (as needed)

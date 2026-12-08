@@ -1,0 +1,89 @@
+Junior Machine Learning Engineer
+About Machina Cognita Technologies
+
+Machina Cognita Technologies is an R&D-driven company advancing machine learning innovations for government, commercial, and educational applications. We work at the forefront of machine learning, tackling ambitious challenges across uncrewed autonomous systems, large language models, realistic simulation environments, computer vision, and reinforcement learning.
+
+
+
+Junior Machine Learning Engineer
+
+We’re looking for a Junior Machine Learning Engineer who is energized by research problems and excited to turn exploratory ideas into working prototypes.
+
+
+
+Who You Are
+
+ - Energized by open-ended research challenges in early-stage product development
+
+ - Curious and excited about emerging machine learning methodologies, concepts, and tools
+
+ - Able to turn setbacks and failed experiments into learning opportunities
+
+ - Bachelor’s or Master’s degree in Computer Science, Engineering, Physics, or related field
+
+ - 0–3 years experience building ML prototypes or research projects
+
+ - Proficient in Python and ML frameworks such as PyTorch, TensorFlow, or JAX
+
+ - Comfortable with version control and collaborative coding workflows
+
+ - Solid foundation in statistics, linear algebra, and software engineering best practices
+
+ - Strong communication and collaboration skills for cross-functional R&D teams
+
+
+
+We encourage you to apply even if you don’t meet 100% of these qualifications.
+We are looking for the right people - not just the right skill set. If you have the work ethic, adaptability, and creativity to make a difference in our products and future, we’d love to hear from you.
+
+
+
+Responsibilities
+
+ - Build proof-of-concept prototypes and client demonstrations to win contract bids and drive new business opportunities
+
+ - Design, develop, and deploy scalable machine learning systems
+
+ - Contribute to system architecture and technical design discussions
+
+ - Build and train models for computer vision, reinforcement learning, and LLM-enabled applications
+
+ - Profile and debug models and systems for performance, reliability, and bias
+
+ - Document experiments, results, and findings for internal knowledge sharing and client reporting
+
+ - Travel to client destinations to facilitate product field testing and provide ongoing support and optimization
+
+ - Stay current with emerging ML methodologies and contribute ideas for next-generation prototypes
+
+ - Help drive the overall corporate vision toward new cutting-edge technologies
+
+
+
+Compensation
+
+Compensation is based on a variety of factors, including but not limited to relevant experience, ability, education, certifications, specialized skills, business needs, and scope and responsibilities of the position. The estimated range for this role is $90,000-$120,000.
+
+
+
+Benefits
+
+ - Safe Harbor 401(k) with 4% employer match
+
+ - Health, dental, and vision insurance with 99% employer contribution towards employee premiums
+
+ - Medical and Dependent Care FSA
+
+ - Flexible work hours + inclusive PTO policy to support work-life balance
+
+ - Onsite gym
+
+ - Professional development reimbursement for continual learning
+
+ - Freedom to explore, create, play, and problem-solve while receiving support and guidance from senior leaders
+
+ - Every engineer, at every level, has a voice in what projects we pursue and how we accomplish our technical goals
+
+
+
+Machina Cognita Technologies does not discriminate on the basis of race, color, religion, gender, sexual orientation, marital status, disability, genetic information, age, or other non-merit factors. We recognize and appreciate the value of a diverse workforce and encourage all qualified individuals to apply.
