@@ -1,0 +1,59 @@
+
+About Intelliguard
+Intelliguard is redefining how hospitals manage their most critical medications. With more than 25 years of experience and the most RFID patents in the field, we combine trusted technology with deep pharmacy expertise to bring accuracy, intelligence, and control to every step of the medication journey.
+We’re a fast-growing healthcare technology company that believes innovation should make life better for the people who save lives. Our Mira Ecosystem™ connects RFID automation, real-time visibility, and predictive insights to help hospitals reduce waste, prevent shortages, and strengthen compliance. Trusted by hundreds of leading hospitals and health systems across North America, Intelliguard is helping shape the future of medication intelligence.
+We move fast, solve hard problems, and look for people who thrive in an environment where curiosity, collaboration, and accountability matter. If you’re motivated by building technology that improves healthcare and want to be part of a team that’s making a real impact, we’d love to meet you.
+About the Role
+You'll work across the full stack, from Angular screens to C# services to SQL Server queries. You'll learn how a large, long-lived healthcare platform fits together. Senior engineers will mentor you, and your work will go through code review on every change.
+What You'll Be Doing
+Build features end to end:
+Angular and TypeScript on the frontend.
+ASP.NET Core Web APIs in C#.
+Data access against a SQL Server relational database.
+Write and tune SQL, including stored procedures.
+Maintain and improve established .NET services that support our products in production.
+Implement business rules in shared services, so each rule is enforced in one place across every workflow.
+Write automated tests for the code you build, from unit tests to tests that exercise the database, and help QA extend end-to-end coverage.
+Diagnose production issues using logs and monitoring, and explain what you find clearly.
+Help with integrations with hospital systems that exchange patient and medication data.
+Take part in code review through pull requests, and work in agile sprints.
+We Would Love To Hear From You, If
+Professional experience, an internship, or substantial project work building full-stack applications.
+A working knowledge of C# or a similar object-oriented language (Java, Kotlin, TypeScript).
+Basic SQL: joins, filtering, aggregation, and an understanding of indexes and why they matter.
+Exposure to a frontend framework (Angular preferred; React or Vue experience counts too).
+An understanding of REST APIs, HTTP, and how a web app's client, server and database talk to each other.
+Comfort with Git and pull-request workflows.
+Curiosity about why the code behaves the way it does, and patience to trace a problem through several layers.
+Nice to Have
+ASP.NET Core and dependency injection.
+SQL Server and T-SQL, including stored procedures and reading query plans.
+Familiarity with containers and cloud platforms.
+Familiarity with healthcare data standards such as HL7.
+Interest in healthcare, pharmacy, or regulated, audit-heavy software.
+What Success Looks Like
+First 90 days:
+ you ship small changes across the frontend, the API and the database, with tests, through code review.
+By six months:
+ you own a feature from database to screen, you can trace a production issue through the logs to the code, and you can state the business rule behind the behavior.
+How We Work
+Every change goes through pull-request review, and we expect tests with new behavior.
+We write down business rules and review them with Product before we build.
+We use AI coding assistants under a written engineering policy. You'll be trained on it, and you're responsible for understanding every line you submit.
+Healthcare data rules apply. You'll complete HIPAA and security training, and handle patient and controlled-substance data with care.
+Why You Should Join Us
+Generous Paid Time Off (Vacation, Sick, 10 Holidays, Floating Holiday Time)
+Medical, Dental, Vision Plans
+401K with Employer Match
+Life/AD&D and Long-Term Disability (LTD)
+Flexible Spending Account (FSA)
+Voluntary Life/AD&D Optional Plans
+Parental Leave
+Pet Plan
+To play a part in helping hospitals and health systems continuously improve the environment of safety around every medication decision!
+Other Information
+Hybrid 
+role in Columbus, OH (4 days onsite, 1 day remote)
+Relocation assistance is NOT available for this role.
+The essential functions of the job are usually performed in an office setting, in an indoor, temperature controlled environment. The office environment noise level in the work environment is typically low to moderate. While performing the job duties, the employee is regularly required to sit for extended periods, standing and walking intermittently, reach with hands, arms, talk or hear. The employee is required to use office equipment such as a computer, mouse, keyboard, printer. The employee may sometimes be required to lift and/or move up to 35 pounds. Specific vision abilities required by this job include close vision, distance vision, color vision and the ability to adjust focus. We are committed to providing equal employment opportunities to all qualified individuals. If you require a reasonable accommodation to participate in the application or interview process, or to perform the essential functions of the job, we will work with you to provide an appropriate accommodation in accordance with applicable laws.
+

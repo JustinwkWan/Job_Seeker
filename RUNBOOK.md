@@ -13,6 +13,13 @@ A job list adding a req that the company posted weeks ago is **stale**, and stal
 not shown, just counted. If a page shows no posting date at all, fall back to the list's date and say so.
 The run is daily, weekends included, so nothing ages out between runs.
 
+**Catch-up window (added 2026-12-09, Justin's request).** The job lists lag by hours, so a req posted in the morning
+before the previous run often reaches the lists only after that run, and the strict 24-hour rule then drops it
+forever (Dec 9: Persona AI, Rockwell, JPMorgan and 8 more). So a posting also counts when its company posting date
+is **up to 36 hours old** (the 12 hours before the previous run) **and it is not already in `data/jobs.csv`**.
+Score it like any other posting, with freshness **2**, and mark it **⏪** in the daily file. Older than 36 hours
+is stale. The watchlist and board scans use `--days 1.5` so their exact-timestamp boards cover the same window.
+
 **Excluded companies:** skip every company listed in `data/excluded_companies.json` (currently Amazon/AWS,
 TikTok and ByteDance). `fetch_listings.py` drops them automatically; also leave them out of web searches,
 the "Not read yet" table, and every section of the daily file.
@@ -52,7 +59,7 @@ must say why at the top of the daily file.
 
 1b. **Check the watchlist companies** (`data/watchlist.json`, ~20 Seattle-area employers Justin picked)
    ```bash
-   python3 scripts/fetch_watchlist.py --days 1 --out /tmp/watchlist.json
+   python3 scripts/fetch_watchlist.py --days 1.5 --out /tmp/watchlist.json
    ```
    This queries Workday, Greenhouse, and Ashby boards directly (exact first-published timestamps on
    Greenhouse/Ashby) and returns entry-level software roles in his locations **with the full job description
@@ -68,7 +75,7 @@ must say why at the top of the daily file.
 
 1c. **Wider net: plain Software Engineer / Backend Engineer roles** (`data/boards.json`, ~120 tech-company boards)
    ```bash
-   python3 scripts/fetch_watchlist.py --file data/boards.json --days 1 --out /tmp/boards.json
+   python3 scripts/fetch_watchlist.py --file data/boards.json --days 1.5 --out /tmp/boards.json
    ```
    Same script and output fields as 1b, but over a wider set of Greenhouse / Ashby / Lever boards, and these
    jobs are **not** labeled ⭐ Watchlist (source `boards`). Titles don't need "new grad" or "I": any software /

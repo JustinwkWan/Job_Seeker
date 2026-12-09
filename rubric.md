@@ -32,7 +32,7 @@ clearance eligibility, no visa sponsorship, on-site only, travel >25%.
 | **Preferred / domain match** | 15 | Preferred quals met + overlap with his domains: AI agents/LLM/RAG, backend APIs, distributed systems/K8s, concurrency/C++, networking/security |
 | **ATS keyword coverage** | 15 | Of the JD's ~10 most important technical keywords, how many appear **literally** on the resume. A skill he has but doesn't name counts as a miss here, which is the point: it becomes a resume tweak. |
 | **Location** | 10 | Seattle area = 10 · Remote US = 9 · California / New York = 8 · any other US location = 7 |
-| **Freshness** | 5 | Company posting date within the last 12 hours or dated today = 5 · 12–24 hours or dated yesterday = 3. Anything older is stale and never scored (see RUNBOOK freshness rule) |
+| **Freshness** | 5 | Company posting date within the last 12 hours or dated today = 5 · 12–24 hours or dated yesterday = 3 · 24–36 hours and not seen by the previous run (catch-up ⏪) = 2. Anything older is stale and never scored (see RUNBOOK freshness rule) |
 
 ## Tiers
 - **80+ Apply today**: strong match, apply within 24 hours. **Every** fresh job scoring 80+ is listed; there's no

@@ -282,7 +282,7 @@ def load_seen():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--days", type=int, default=1,
+    ap.add_argument("--days", type=float, default=1,
                     help="posted within N days (default 1 = last 24 hours; Greenhouse/Ashby use exact timestamps)")
     ap.add_argument("--out", default="watchlist_candidates.json")
     ap.add_argument("--file", default=WATCHLIST, help="board list (data/watchlist.json or data/boards.json)")

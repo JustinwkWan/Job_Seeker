@@ -1,0 +1,38 @@
+
+Job Title: Engineer I, Machine Learning
+Department: Robot Intelligence
+Employment Type: Full-Time
+FLSA Status: Exempt
+Location: Houston, TX
+Travel: 10%
+WHO WE ARE
+Persona is building humanoid robots for the most demanding environments in heavy industry — shipyards, steel mills, fabrication facilities, and offshore platforms — performing welding, grinding, maintenance, inspection, and material-handling work that is dangerous, physically demanding, and increasingly difficult to staff.
+We are backed by leading strategic and financial investors and engaged with global industrial leaders across Korea, Japan, the United States, and Singapore. Korea is the center of gravity for our early commercial strategy, anchored by relationships with the world’s leading shipbuilders and steelmakers. Our work spans both the robot platform itself and the systems, partners, and playbooks required to deploy it at scale.
+WHY JOIN PERSONA?
+ - We offer competitive compensation, a performance-based bonus, 100% employer covered medical benefits for most healthcare plans, early-stage equity, competitive PTO, and a one-week, company-wide paid winter break.
+ - You’ll shape technology that’s redefining the possibilities of robotics and human interaction.
+ - Work alongside passionate teammates who value creativity, and continuous learning.
+ABOUT THE ROLE
+We're growing our Machine Learning team, part of our Robot Intelligence group, and want to hear from engineers early in their careers who want to work on the learned models behind Persona's humanoid robots, including robot foundation models that turn data and human demonstrations into skills the robot can use on real jobs. This posting covers machine learning work across the team, including robot learning, foundation models, deep learning manipulation, and training and evaluation infrastructure. When you apply, tell us which areas interest you most, and we'll match you with the right work.
+This is a hands-on role. You'll learn from experienced engineers, own real pieces of work, and see them running on the robot. Our robots work in shipyards, steel mills, and fabrication facilities, so the work has to hold up in the real world.
+If you want to build humanoid robots that do real work in heavy industry, this role is for you.
+WHAT YOU WILL BE DOING
+ - Train, evaluate, and deploy machine learning models that control humanoid robots doing industrial work.
+ - Build and improve robot foundation models, such as vision-language-action models, and adapt them to new tasks.
+ - Develop learning approaches such as imitation learning and reinforcement learning, from simulation to the real robot.
+ - Build data pipelines, training infrastructure, and evaluation tools at scale.
+ - Work with the teleoperation, data collection, and robot software teams to get models running reliably on the robot.
+ - Keep up with the state of the art in robot learning and bring the best ideas into our work.
+WHAT WE ARE LOOKING FOR:
+ - Bachelor's degree or higher in Computer Science, Machine Learning, Robotics, or a related field.
+ - 0–2 years of experience, including internships, co-ops, research, or project teams.
+ - Proficiency in Python and experience with deep learning frameworks such as PyTorch or JAX.
+ - Understanding of machine learning fundamentals and how models behave on real data.
+ - Curiosity, ownership, and the drive to solve hard problems in a fast-paced team.
+BONUS SKILLS:
+ - Experience with vision-language-action models, large pretrained models, or transformers.
+ - Experience with imitation learning or reinforcement learning on real robots.
+ - Experience with large-scale or distributed training on GPUs.
+ - Publications or projects in machine learning or robotics.
+Persona is an Equal Opportunity Employer.
+All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, age, disability, veteran status, or any other characteristic protected by applicable federal, state, or local law.

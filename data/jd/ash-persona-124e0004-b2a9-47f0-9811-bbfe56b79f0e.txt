@@ -1,0 +1,38 @@
+
+Job Title: Engineer I, Simulation
+Department: Robot Intelligence
+Employment Type: Full-Time
+FLSA Status: Exempt
+Location: Houston, TX
+Travel: 10%
+WHO WE ARE
+Persona is building humanoid robots for the most demanding environments in heavy industry — shipyards, steel mills, fabrication facilities, and offshore platforms — performing welding, grinding, maintenance, inspection, and material-handling work that is dangerous, physically demanding, and increasingly difficult to staff.
+We are backed by leading strategic and financial investors and engaged with global industrial leaders across Korea, Japan, the United States, and Singapore. Korea is the center of gravity for our early commercial strategy, anchored by relationships with the world’s leading shipbuilders and steelmakers. Our work spans both the robot platform itself and the systems, partners, and playbooks required to deploy it at scale.
+WHY JOIN PERSONA?
+ - We offer competitive compensation, a performance-based bonus, 100% employer covered medical benefits for most healthcare plans, early-stage equity, competitive PTO, and a one-week, company-wide paid winter break.
+ - You’ll shape technology that’s redefining the possibilities of robotics and human interaction.
+ - Work alongside passionate teammates who value creativity, and continuous learning.
+ABOUT THE ROLE
+We're growing our Simulation team, part of our Robot Intelligence group, and want to hear from engineers early in their careers who want to work on the simulation that Persona's humanoid robots learn and are tested in, from physics-accurate digital twins to large-scale training environments. This posting covers simulation work across the team, including robot simulation, digital twins, sim-to-real transfer, and synthetic data. When you apply, tell us which areas interest you most, and we'll match you with the right work.
+This is a hands-on role. You'll learn from experienced engineers, own real pieces of work, and see them running on the robot. Our robots work in shipyards, steel mills, and fabrication facilities, so the work has to hold up in the real world.
+If you want to build humanoid robots that do real work in heavy industry, this role is for you.
+WHAT YOU WILL BE DOING
+ - Build and improve simulation environments and digital twins of Persona's humanoid robots and the sites they work in.
+ - Model robot dynamics, contacts, sensors, and actuators so results carry over to the real robot.
+ - Build tools to run large numbers of simulations for training and testing.
+ - Generate synthetic data and scenarios for machine learning and autonomy.
+ - Compare simulation with real robot data and close the gap between them.
+ - Work with the machine learning, autonomy, and controls teams to make simulation part of their daily work.
+WHAT WE ARE LOOKING FOR:
+ - Bachelor's degree or higher in Computer Science, Robotics, Mechanical Engineering, Physics, or a related field.
+ - 0–2 years of experience, including internships, co-ops, research, or project teams.
+ - Proficiency in Python and/or C++.
+ - Understanding of rigid-body dynamics, physics simulation, or 3D graphics.
+ - Curiosity, ownership, and the drive to solve hard problems in a fast-paced team.
+BONUS SKILLS:
+ - Experience with Isaac Sim, MuJoCo, Gazebo, or similar simulators.
+ - Experience with USD, game engines, or rendering.
+ - Experience with GPU computing or parallel simulation at scale.
+ - Experience with sim-to-real transfer.
+Persona is an Equal Opportunity Employer.
+All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, age, disability, veteran status, or any other characteristic protected by applicable federal, state, or local law.
