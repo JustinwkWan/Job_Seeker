@@ -2,7 +2,7 @@
 
 Each resume is graded by a mock of the ATS its job is posted on (Workday for myworkdayjobs.com links, Greenhouse for everything else). How the mocks work and which numbers are guesses: top of `scripts/mock_ats.py`. Research: project docs `workday-ats-research.md` and `greenhouse-ats-research.md`.
 
-**26/29 pass.**
+**28/29 pass.**
 
 | Resume | Job | ATS | Result | Pass |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 | [Justin_Resume_MetroStar.pdf](Justin_Resume_MetroStar.pdf) | Associate Software Engineer (6932) (Other US) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_Transamerica.pdf](Justin_Resume_Transamerica.pdf) | Software Engineer (Other US) | Workday | A | ✅ |
 | [Justin_Resume_Oracle.pdf](Justin_Resume_Oracle.pdf) | Cloud LAUNCH Solution Engineer (COSE) - Summer 2027 (Other US) | Greenhouse | Good Match | ✅ |
-| [Justin_Resume_WoltersKluwer.pdf](Justin_Resume_WoltersKluwer.pdf) | AI Software Engineer (Associate Product Software Engineer) (New York) | Workday | C | ❌ |
+| [Justin_Resume_WoltersKluwer.pdf](Justin_Resume_WoltersKluwer.pdf) | AI Software Engineer (Associate Product Software Engineer) (New York) | Workday | A | ✅ |
 | [Justin_Resume_NewsBreak.pdf](Justin_Resume_NewsBreak.pdf) | Data Infra Engineer, New Grad (California) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_RockwellAutomation.pdf](Justin_Resume_RockwellAutomation.pdf) | Associate Software Engineer, Product Security (Other US) | Workday | A | ✅ |
 | [Justin_Resume_FanDuel.pdf](Justin_Resume_FanDuel.pdf) | Software Engineer (Payments Fraud and Risk) (Other US) | Greenhouse | Strong Match | ✅ |
@@ -26,7 +26,7 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 | [Justin_Resume_Peraton.pdf](Justin_Resume_Peraton.pdf) | Software Engineer Associate (Entry Level) (Other US) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_Aurex.pdf](Justin_Resume_Aurex.pdf) | Software Engineer I - Game UI and Backend Development (Other US) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer (Thermal & Fluid Analysis) (Other US) | Greenhouse | Strong Match | ✅ |
-| [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Security Engineer (Platform Security) (California) | Greenhouse | Partial Match | ❌ |
+| [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Security Engineer (Platform Security) (California) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_NorthropGrumman.pdf](Justin_Resume_NorthropGrumman.pdf) | 2027 Associate Software Systems Engineer / Software Systems Engineer - Huntsville AL (Other US) | Workday | A | ✅ |
 | [Justin_Resume_Uber.pdf](Justin_Resume_Uber.pdf) | Machine Learning Engineer I - Semantics - AV Labs (California) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_OldMission.pdf](Justin_Resume_OldMission.pdf) | Software Engineer - Trading Applications (Other US) | Greenhouse | Strong Match | ✅ |
@@ -38,8 +38,8 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## H-E-B: Software Engineer I - Kubernetes (Other US)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.84 = skills 0.85×0.6 + title 0.67×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
-- Matched: Kubernetes, Python, AWS, Linux, Networking (TCP/IP, UDP), Git, Jira, CI/CD, AI-assisted development, Testing, Code review
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.85 = skills 0.86×0.6 + title 0.67×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
+- Matched: Kubernetes, Python, AWS, Linux, Networking (TCP/IP, UDP), Git, Jira, CI/CD, AI-assisted development, Testing, Code review, Debugging / failure diagnosis
 - Missing: Go, GCP  (keyword list only)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
@@ -47,7 +47,7 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 ## Qualcomm: Engineer, Full-Stack Platform Development (California)
 
 **Greenhouse mock: Strong Match** ✅ PASS · match 0.84 = skills 1.00×0.6 + title 0.20×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
-- Matched: C, C++, Java, Python, REST APIs, Git, LLMs, React
+- Matched: C, C++, Java, Python, REST APIs, Git, LLMs, React, Debugging / failure diagnosis
 - Missing: -  (keyword list only)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
@@ -95,7 +95,7 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## Wolters Kluwer: AI Software Engineer (Associate Product Software Engineer) (New York)
 
-**Workday mock: C** ❌ FAIL · basic 5/6 met · preferred 0/0 met · avg match 0.92
+**Workday mock: A** ✅ PASS · basic 6/6 met · preferred 0/0 met · avg match 1.00
 - ⚪ *basic* — Software Engineering: The ability to design, develop, and maintain software systems and applications by applyi → not screenable from a resume
 - ✅ *basic* — Software Development: The ability to design, write, test, and implement software programs, applications, and s → needs Testing; found Testing
 - ✅ *basic* — Programming: The ability to design, write, test, debug, and maintain the instructions, also known as code, tha → any of Python, Java, C++; found Python, Java, C++
@@ -105,7 +105,7 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 - ✅ *basic* — Agile: The ability to swiftly and effectively respond to changes, with an emphasis on continuous improvement a → needs Agile; found Agile
 - ⚪ *basic* — Source Code Repository: The ability to effectively use a source code repository, a file archive, and a web hos → not screenable from a resume
 - ✅ *basic* — Relational Database: The ability to design, implement, and manipulate a relational database, a type of databas → needs SQL; found SQL
-- ❌ *basic* — Advanced Technology Adoption and Utilization: AI Tool Proficiency: Use AI tools for basic coding, debugging, a → needs AI agents, Debugging / failure diagnosis; found AI agents
+- ✅ *basic* — Advanced Technology Adoption and Utilization: AI Tool Proficiency: Use AI tools for basic coding, debugging, a → needs AI agents, Debugging / failure diagnosis; found AI agents, Debugging / failure diagnosis
 - ⚪ *basic* — Operational Expertise Our Interview Practices To maintain a fair and genuine hiring process, we kindly ask tha → not screenable from a resume
 - ⚪ *basic* — $126,800.00 USD Compensation range listed is based on primary location of the position. Actual base salary off → not screenable from a resume
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
@@ -198,7 +198,7 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## RTX: Software Engineer I, Mission Systems (Onsite) (California)
 
-**Workday mock: A** ✅ PASS · basic 5/5 met · preferred 6/7 met · avg match 0.92
+**Workday mock: A** ✅ PASS · basic 5/5 met · preferred 7/7 met · avg match 1.00
 - ✅ *basic* — Typically requires a degree in Science, Technology, Engineering or Mathematics (STEM) and less than 2 years of → asks 2+ yrs; resume shows 2.5 yrs total
 - ✅ *basic* — Demonstrated proficiency in C/C++ and Python for application development, data processing, and automation. → needs Python, C++, C; found Python, C++, C
 - ✅ *basic* — Knowledge or experience with software design, code, integration, and testing principles. → any of Testing; found Testing
@@ -209,7 +209,7 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 - ✅ *preferred* — Familiarity with Agile lifecycle process including Scrum, Continuous Integration, and Test-Driven Development  → needs CI/CD, Agile; found CI/CD, Agile
 - ✅ *preferred* — Working knowledge of Linux, VxWorks, or other Real Time Operating Systems (RTOS). → any of Linux, Operating systems, Performance / real-time, RTOS; found Linux, Performance / real-time, RTOS
 - ⚪ *preferred* — Familiarity with radar-domain software development, signal processing, and/or system integration. → not screenable from a resume
-- ❌ *preferred* — Exposure to software debugging and lab environment with physical hardware (e.g., test benches, simulators, etc → any of Debugging / failure diagnosis; found none
+- ✅ *preferred* — Exposure to software debugging and lab environment with physical hardware (e.g., test benches, simulators, etc → any of Debugging / failure diagnosis; found Debugging / failure diagnosis
 - ✅ *preferred* — Knowledge of integration and testing of air, land or sea-based mission systems from SIL through flight test. → any of Testing; found Testing
 - ⚪ *preferred* — Exposure to data pipelines, AI/ML concepts, or integration across multiple software domains. → not screenable from a resume
 - ✅ *preferred* — Familiarity with test automation practices and CI/CD tools such as Jenkins or GitLab CI/CD. → any of CI/CD, Testing; found CI/CD, Testing
@@ -230,8 +230,8 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## Aurex: Software Engineer I - Game UI and Backend Development (Other US)
 
-**Greenhouse mock: Good Match** ✅ PASS · match 0.73 = skills 0.75×0.6 + title 0.40×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
-- Matched: C++, REST APIs, Networking (TCP/IP, UDP)
+**Greenhouse mock: Good Match** ✅ PASS · match 0.76 = skills 0.80×0.6 + title 0.40×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
+- Matched: C++, REST APIs, Networking (TCP/IP, UDP), Debugging / failure diagnosis
 - Missing: C# / .NET  (keyword list only)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
@@ -247,9 +247,9 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## SpaceX: Security Engineer (Platform Security) (California)
 
-**Greenhouse mock: Partial Match** ❌ FAIL · match 0.64 = skills 0.57×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
-- Matched: Python, C++, C, AWS, Linux, Observability / monitoring, Distributed systems, Networking (TCP/IP, UDP), Security
-- Missing: C# / .NET, Go, Rust, GCP, Azure, Operating systems, Debugging / failure diagnosis  (full JD)
+**Greenhouse mock: Good Match** ✅ PASS · match 0.67 = skills 0.61×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+- Matched: Python, C++, C, AWS, Linux, Observability / monitoring, Distributed systems, Networking (TCP/IP, UDP), Security, Debugging / failure diagnosis
+- Missing: C# / .NET, Go, Rust, GCP, Azure, Operating systems  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**; **On-site / in-office days**

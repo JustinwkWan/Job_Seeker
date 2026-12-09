@@ -161,6 +161,11 @@
       "label": "Error Handling & Fault Recovery",
       "section": "Systems & Practices",
       "evidence": "bullet w3 (dropped BLE connections), given by Justin 2026-11-27"
+    },
+    "debugging": {
+      "label": "Debugging",
+      "section": "Systems & Practices",
+      "evidence": "confirmed by Justin 2026-12-09 (debugged many times; e.g. race conditions in the multi-threaded Poker Server, bullet p1)"
     }
   },
   "already_listed": [

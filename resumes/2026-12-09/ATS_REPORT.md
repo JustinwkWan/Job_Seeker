@@ -4,14 +4,14 @@ Each tailored resume is scored against its job's own description and compared wi
 
 | Resume | Job | Master | Tailored | Change | Still missing (true gaps) |
 |---|---|---|---|---|---|
-| [Justin_Resume_HEB.pdf](Justin_Resume_HEB.pdf) | Software Engineer I - Kubernetes (Other US) ◇ | 80 | **93** | +13 | Go, GCP |
-| [Justin_Resume_Qualcomm.pdf](Justin_Resume_Qualcomm.pdf) | Engineer, Full-Stack Platform Development (California) ◇ | 93 | **96** | +3 | - |
+| [Justin_Resume_HEB.pdf](Justin_Resume_HEB.pdf) | Software Engineer I - Kubernetes (Other US) ◇ | 78 | **94** | +16 | Go, GCP |
+| [Justin_Resume_Qualcomm.pdf](Justin_Resume_Qualcomm.pdf) | Engineer, Full-Stack Platform Development (California) ◇ | 88 | **96** | +8 | - |
 | [Justin_Resume_CTG.pdf](Justin_Resume_CTG.pdf) | Junior Software Developer (Other US) ◇ | 78 | **100** | +22 | - |
 | [Justin_Resume_HireHawk.pdf](Justin_Resume_HireHawk.pdf) | Junior Backend Software Engineer (Remote) (Remote) ◇ | 67 | **85** | +18 | FastAPI, PostgreSQL, GCP |
 | [Justin_Resume_MetroStar.pdf](Justin_Resume_MetroStar.pdf) | Associate Software Engineer (6932) (Other US) ◇ | 87 | **95** | +8 | Azure |
 | [Justin_Resume_Transamerica.pdf](Justin_Resume_Transamerica.pdf) | Software Engineer (Other US) | 74 | **80** | +6 | C# / .NET, Terraform, Configuration management |
 | [Justin_Resume_Oracle.pdf](Justin_Resume_Oracle.pdf) | Cloud LAUNCH Solution Engineer (COSE) - Summer 2027 (Other US) ◇ | 77 | **84** | +7 | C# / .NET, Terraform |
-| [Justin_Resume_WoltersKluwer.pdf](Justin_Resume_WoltersKluwer.pdf) | AI Software Engineer (Associate Product Software Engineer) (New York) | 75 | **87** | +12 | Debugging / failure diagnosis, Configuration management |
+| [Justin_Resume_WoltersKluwer.pdf](Justin_Resume_WoltersKluwer.pdf) | AI Software Engineer (Associate Product Software Engineer) (New York) | 75 | **92** | +17 | Configuration management |
 | [Justin_Resume_NewsBreak.pdf](Justin_Resume_NewsBreak.pdf) | Data Infra Engineer, New Grad (California) | 83 | **92** | +9 | Scala |
 | [Justin_Resume_RockwellAutomation.pdf](Justin_Resume_RockwellAutomation.pdf) | Associate Software Engineer, Product Security (Other US) | 67 | **87** | +20 | C# / .NET |
 | [Justin_Resume_FanDuel.pdf](Justin_Resume_FanDuel.pdf) | Software Engineer (Payments Fraud and Risk) (Other US) ◇ | 78 | **87** | +9 | Kafka, Terraform |
@@ -20,11 +20,11 @@ Each tailored resume is scored against its job's own description and compared wi
 | [Justin_Resume_Intelliguard.pdf](Justin_Resume_Intelliguard.pdf) | Front-End Developer (Other US) | 66 | **82** | +16 | Angular, Vue |
 | [Justin_Resume_Intelliguard.pdf](Justin_Resume_Intelliguard.pdf) | Full-Stack Software Engineer (Other US) | 67 | **83** | +16 | C# / .NET, Kotlin, Angular, Vue |
 | [Justin_Resume_MotorolaSolutions.pdf](Justin_Resume_MotorolaSolutions.pdf) | Entry level software engineer (Other US) | 82 | **86** | +4 | Configuration management |
-| [Justin_Resume_RTX.pdf](Justin_Resume_RTX.pdf) | Software Engineer I, Mission Systems (Onsite) (California) | 69 | **83** | +14 | Operating systems, Debugging / failure diagnosis, Configuration management |
+| [Justin_Resume_RTX.pdf](Justin_Resume_RTX.pdf) | Software Engineer I, Mission Systems (Onsite) (California) | 69 | **85** | +16 | Operating systems, Configuration management |
 | [Justin_Resume_Peraton.pdf](Justin_Resume_Peraton.pdf) | Software Engineer Associate (Entry Level) (Other US) ◇ | 71 | **84** | +13 | Angular, PostgreSQL |
-| [Justin_Resume_Aurex.pdf](Justin_Resume_Aurex.pdf) | Software Engineer I - Game UI and Backend Development (Other US) ◇ | 80 | **86** | +6 | C# / .NET |
+| [Justin_Resume_Aurex.pdf](Justin_Resume_Aurex.pdf) | Software Engineer I - Game UI and Backend Development (Other US) ◇ | 74 | **88** | +14 | C# / .NET |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer (Thermal & Fluid Analysis) (Other US) | 76 | **87** | +11 | Rust |
-| [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Security Engineer (Platform Security) (California) | 69 | **76** | +7 | C# / .NET, Go, Rust, GCP, Azure, Operating systems, Debugging / failure diagnosis |
+| [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Security Engineer (Platform Security) (California) | 69 | **79** | +10 | C# / .NET, Go, Rust, GCP, Azure, Operating systems |
 | [Justin_Resume_NorthropGrumman.pdf](Justin_Resume_NorthropGrumman.pdf) | 2027 Associate Software Systems Engineer / Software Systems Engineer - Huntsville AL (Other US) | 80 | **90** | +10 | - |
 | [Justin_Resume_Uber.pdf](Justin_Resume_Uber.pdf) | Machine Learning Engineer I - Semantics - AV Labs (California) ◇ | 80 | **80** | +0 | PyTorch |
 | [Justin_Resume_OldMission.pdf](Justin_Resume_OldMission.pdf) | Software Engineer - Trading Applications (Other US) | 78 | **95** | +17 | PostgreSQL |
@@ -36,18 +36,18 @@ Each tailored resume is scored against its job's own description and compared wi
 
 ## H-E-B: Software Engineer I - Kubernetes (Other US)
 
-**ATS score: 93/100** (tailored) · based on keyword list only (JD page not reachable)
+**ATS score: 94/100** (tailored) · based on keyword list only (JD page not reachable)
 
 | Part | Score | Detail |
 |---|---|---|
-| Hard-skill match | 38.1/45 | 11/13 keywords |
+| Hard-skill match | 38.6/45 | 12/14 keywords |
 | Skills placement | 10.0/10 | 0 matched keywords only in bullets |
 | Job title | 10/10 | all 3 title words found |
 | Education | 10/10 | requires not stated |
 | Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (600 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (601 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
-- **Matched:** Kubernetes, Python, AWS, Linux, Networking (TCP/IP, UDP), Git, Jira, CI/CD, AI-assisted development, Testing, Code review
+- **Matched:** Kubernetes, Python, AWS, Linux, Networking (TCP/IP, UDP), Git, Jira, CI/CD, AI-assisted development, Testing, Code review, Debugging / failure diagnosis
 - **Missing:** Go, GCP
 
 ## Qualcomm: Engineer, Full-Stack Platform Development (California)
@@ -56,14 +56,14 @@ Each tailored resume is scored against its job's own description and compared wi
 
 | Part | Score | Detail |
 |---|---|---|
-| Hard-skill match | 45.0/45 | 8/8 keywords |
+| Hard-skill match | 45.0/45 | 9/9 keywords |
 | Skills placement | 10.0/10 | 0 matched keywords only in bullets |
 | Job title | 6/10 | 3/5 title words (full, stack missing) |
 | Education | 10/10 | requires not stated |
 | Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (580 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (584 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
-- **Matched:** C, C++, Java, Python, REST APIs, Git, LLMs, React
+- **Matched:** C, C++, Java, Python, REST APIs, Git, LLMs, React, Debugging / failure diagnosis
 - **Missing:** -
 
 ## CTG: Junior Software Developer (Other US)
@@ -148,19 +148,19 @@ Each tailored resume is scored against its job's own description and compared wi
 
 ## Wolters Kluwer: AI Software Engineer (Associate Product Software Engineer) (New York)
 
-**ATS score: 87/100** (tailored) · based on full JD
+**ATS score: 92/100** (tailored) · based on full JD
 
 | Part | Score | Detail |
 |---|---|---|
-| Hard-skill match | 37.9/45 | 9/11 keywords |
+| Hard-skill match | 43.4/45 | 10/11 keywords |
 | Skills placement | 10.0/10 | 0 matched keywords only in bullets |
-| Job title | 4/10 | 20/48 title words (about, role, join, our, innovative, where, you, have, opportunity, cutting, edge, technologies, debug, enhance, programs, your, role, will, improving, functionality, our, contributing, overall, success, satisfaction, our, users, responsibilities missing) |
+| Job title | 4/10 | 21/48 title words (about, role, join, our, innovative, where, you, have, opportunity, cutting, edge, technologies, enhance, programs, your, role, will, improving, functionality, our, contributing, overall, success, satisfaction, our, users, responsibilities missing) |
 | Education | 10/10 | requires not stated |
 | Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (598 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (599 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
-- **Matched:** AI agents (req), Testing (req), Python (req), Java (req), C++ (req), SQL (req), Agile (req), Git, Code review
-- **Missing:** Debugging / failure diagnosis (req), Configuration management
+- **Matched:** AI agents (req), Testing (req), Debugging / failure diagnosis (req), Python (req), Java (req), C++ (req), SQL (req), Agile (req), Git, Code review
+- **Missing:** Configuration management
 
 ## NewsBreak: Data Infra Engineer, New Grad (California)
 
@@ -294,19 +294,19 @@ Each tailored resume is scored against its job's own description and compared wi
 
 ## RTX: Software Engineer I, Mission Systems (Onsite) (California)
 
-**ATS score: 83/100** (tailored) · based on full JD
+**ATS score: 85/100** (tailored) · based on full JD
 
 | Part | Score | Detail |
 |---|---|---|
-| Hard-skill match | 38.5/45 | 12/15 keywords |
+| Hard-skill match | 41.1/45 | 13/15 keywords |
 | Skills placement | 9.2/10 | 1 matched keywords only in bullets |
 | Job title | 4/10 | 4/9 title words (mission, onsite, rtx, raytheon, fullerton missing) |
 | Education | 10/10 | requires not stated |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (597 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (598 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
-- **Matched:** Security (req), Testing (req), Python (req), C++ (req), C (req), CI/CD, Performance / real-time, Agile, Linux, RTOS, Distributed systems, Code review
-- **Missing:** Operating systems, Debugging / failure diagnosis, Configuration management
+- **Matched:** Security (req), Testing (req), Python (req), C++ (req), C (req), CI/CD, Performance / real-time, Agile, Linux, Debugging / failure diagnosis, RTOS, Distributed systems, Code review
+- **Missing:** Operating systems, Configuration management
 - **In bullets but not in Skills:** Performance / real-time
 
 ## Peraton: Software Engineer Associate (Entry Level) (Other US)
@@ -327,18 +327,18 @@ Each tailored resume is scored against its job's own description and compared wi
 
 ## Aurex: Software Engineer I - Game UI and Backend Development (Other US)
 
-**ATS score: 86/100** (tailored) · based on keyword list only (JD page not reachable)
+**ATS score: 88/100** (tailored) · based on keyword list only (JD page not reachable)
 
 | Part | Score | Detail |
 |---|---|---|
-| Hard-skill match | 33.8/45 | 3/4 keywords |
+| Hard-skill match | 36.0/45 | 4/5 keywords |
 | Skills placement | 10.0/10 | 0 matched keywords only in bullets |
 | Job title | 7/10 | 4/6 title words (ui, backend missing) |
 | Education | 10/10 | requires not stated |
 | Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (586 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (587 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
-- **Matched:** C++, REST APIs, Networking (TCP/IP, UDP)
+- **Matched:** C++, REST APIs, Networking (TCP/IP, UDP), Debugging / failure diagnosis
 - **Missing:** C# / .NET
 
 ## SpaceX: Software Engineer (Thermal & Fluid Analysis) (Other US)
@@ -352,7 +352,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 6/10 | 3/5 title words (thermal, fluid missing) |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | 1+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (500 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (501 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** Python (req), JavaScript (req), C++, C, Git, Performance / real-time, Testing
 - **Missing:** Rust (req)
@@ -360,19 +360,19 @@ Each tailored resume is scored against its job's own description and compared wi
 
 ## SpaceX: Security Engineer (Platform Security) (California)
 
-**ATS score: 76/100** (tailored) · based on full JD
+**ATS score: 79/100** (tailored) · based on full JD
 
 | Part | Score | Detail |
 |---|---|---|
-| Hard-skill match | 25.5/45 | 9/16 keywords |
+| Hard-skill match | 27.7/45 | 10/16 keywords |
 | Skills placement | 10.0/10 | 0 matched keywords only in bullets |
 | Job title | 10/10 | all 4 title words found |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (500 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (501 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
-- **Matched:** Security (req), Python (req), C++ (req), C (req), Distributed systems (req), AWS, Linux, Observability / monitoring, Networking (TCP/IP, UDP)
-- **Missing:** C# / .NET (req), Go (req), Rust (req), Operating systems (req), GCP, Azure, Debugging / failure diagnosis
+- **Matched:** Security (req), Python (req), C++ (req), C (req), Distributed systems (req), AWS, Linux, Observability / monitoring, Networking (TCP/IP, UDP), Debugging / failure diagnosis
+- **Missing:** C# / .NET (req), Go (req), Rust (req), Operating systems (req), GCP, Azure
 
 ## Northrop Grumman: 2027 Associate Software Systems Engineer / Software Systems Engineer - Huntsville AL (Other US)
 

@@ -13,7 +13,7 @@ My AI network security agent. It is a ReAct agent in LangGraph that investigates
 
 ## Form notes
 
-Workday (Justin applies himself). Posting may require an onsite interview step. Mock ATS C: 'debugging' isn't on the resume (confirm it to add).
+Workday (Justin applies himself). Posting may require an onsite interview step. Debugging added Dec 9 (confirmed by Justin).
 
 ## Location / work arrangement
 
