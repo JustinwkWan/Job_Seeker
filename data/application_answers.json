@@ -112,7 +112,7 @@
       "Bash": "Confirmed by Justin",
       "HTML/CSS": "Resume Skills; web front ends"
     },
-    "frameworks_tools": "React, Node.js, Nest.js, RESTful APIs (10+ built), JWT + RBAC, LangGraph, Claude API, RAG, ChromaDB, MCP, Docker, Kubernetes, AWS, Prometheus, Grafana, Redis, MySQL, Git, GitHub Actions, pytest/Jest, Jira, Agile, Linux, CMake, Zephyr RTOS, ESP32, UART/I2C, BLE",
+    "frameworks_tools": "React, Node.js, Nest.js, RESTful APIs (10+ built), JWT + RBAC, LangGraph, Claude API, RAG, ChromaDB, MCP, Docker, Kubernetes, AWS, Prometheus, Grafana, Redis, MySQL, Git, GitHub Actions, pytest/Jest, Jira, Agile, Linux, CMake, Zephyr RTOS, ESP32, UART/I2C, BLE, PyTorch (NetSentinel), PostgreSQL (Poker Server, NetSentinel), GCP (capstone project) [confirmed by Justin 2026-12-09]",
     "projects": [
       {
         "name": "NetSentinel / AI Network Security Agent",

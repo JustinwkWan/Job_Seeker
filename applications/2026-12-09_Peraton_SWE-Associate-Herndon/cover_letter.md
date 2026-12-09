@@ -13,7 +13,7 @@ I learned Java and object-oriented design in coursework and then spent time teac
 
 The program's mix of existing mission systems and new cloud-native microservices matches what I've built. As a software engineering intern at Digital Omni Consulting I built a Nest.js API layer with 10+ RESTful APIs and a JWT and role-based access model, in an Agile team with code reviews and Jira. I also led a team of 4 on a CI/CD pipeline running jobs in Docker containers on AWS with Kubernetes on EKS, so DevOps practices are familiar.
 
-I write Python for research and automation and used SQL with MySQL. I have not used Angular or Postgres in production, and I'd expect to pick them up quickly from my React and MySQL experience.
+I write Python for research and automation, and I've used PostgreSQL in my poker server and in NetSentinel, my AI security agent. I have not used Angular yet, and I'd expect to pick it up quickly from React.
 
 I'm willing to work from anywhere, including fully on-site, and the Fall 2027 target start after clearance works for me.
 

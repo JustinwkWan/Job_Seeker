@@ -4,10 +4,10 @@ Each tailored resume is scored against its job's own description and compared wi
 
 | Resume | Job | Master | Tailored | Change | Still missing (true gaps) |
 |---|---|---|---|---|---|
-| [Justin_Resume_HEB.pdf](Justin_Resume_HEB.pdf) | Software Engineer I - Kubernetes (Other US) ◇ | 78 | **94** | +16 | Go, GCP |
+| [Justin_Resume_HEB.pdf](Justin_Resume_HEB.pdf) | Software Engineer I - Kubernetes (Other US) ◇ | 78 | **97** | +19 | Go |
 | [Justin_Resume_Qualcomm.pdf](Justin_Resume_Qualcomm.pdf) | Engineer, Full-Stack Platform Development (California) ◇ | 88 | **96** | +8 | - |
+| [Justin_Resume_HireHawk.pdf](Justin_Resume_HireHawk.pdf) | Junior Backend Software Engineer (Remote) (Remote) ◇ | 67 | **92** | +25 | FastAPI |
 | [Justin_Resume_CTG.pdf](Justin_Resume_CTG.pdf) | Junior Software Developer (Other US) ◇ | 78 | **100** | +22 | - |
-| [Justin_Resume_HireHawk.pdf](Justin_Resume_HireHawk.pdf) | Junior Backend Software Engineer (Remote) (Remote) ◇ | 67 | **85** | +18 | FastAPI, PostgreSQL, GCP |
 | [Justin_Resume_MetroStar.pdf](Justin_Resume_MetroStar.pdf) | Associate Software Engineer (6932) (Other US) ◇ | 87 | **95** | +8 | Azure |
 | [Justin_Resume_Transamerica.pdf](Justin_Resume_Transamerica.pdf) | Software Engineer (Other US) | 74 | **80** | +6 | C# / .NET, Terraform, Configuration management |
 | [Justin_Resume_Oracle.pdf](Justin_Resume_Oracle.pdf) | Cloud LAUNCH Solution Engineer (COSE) - Summer 2027 (Other US) ◇ | 77 | **84** | +7 | C# / .NET, Terraform |
@@ -21,34 +21,34 @@ Each tailored resume is scored against its job's own description and compared wi
 | [Justin_Resume_Intelliguard.pdf](Justin_Resume_Intelliguard.pdf) | Full-Stack Software Engineer (Other US) | 67 | **83** | +16 | C# / .NET, Kotlin, Angular, Vue |
 | [Justin_Resume_MotorolaSolutions.pdf](Justin_Resume_MotorolaSolutions.pdf) | Entry level software engineer (Other US) | 82 | **86** | +4 | Configuration management |
 | [Justin_Resume_RTX.pdf](Justin_Resume_RTX.pdf) | Software Engineer I, Mission Systems (Onsite) (California) | 69 | **85** | +16 | Operating systems, Configuration management |
-| [Justin_Resume_Peraton.pdf](Justin_Resume_Peraton.pdf) | Software Engineer Associate (Entry Level) (Other US) ◇ | 71 | **84** | +13 | Angular, PostgreSQL |
+| [Justin_Resume_Peraton.pdf](Justin_Resume_Peraton.pdf) | Software Engineer Associate (Entry Level) (Other US) ◇ | 71 | **91** | +20 | Angular |
+| [Justin_Resume_Uber.pdf](Justin_Resume_Uber.pdf) | Machine Learning Engineer I - Semantics - AV Labs (California) ◇ | 80 | **90** | +10 | - |
 | [Justin_Resume_Aurex.pdf](Justin_Resume_Aurex.pdf) | Software Engineer I - Game UI and Backend Development (Other US) ◇ | 74 | **88** | +14 | C# / .NET |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer (Thermal & Fluid Analysis) (Other US) | 76 | **87** | +11 | Rust |
-| [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Security Engineer (Platform Security) (California) | 69 | **79** | +10 | C# / .NET, Go, Rust, GCP, Azure, Operating systems |
+| [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Security Engineer (Platform Security) (California) | 69 | **81** | +12 | C# / .NET, Go, Rust, Azure, Operating systems |
 | [Justin_Resume_NorthropGrumman.pdf](Justin_Resume_NorthropGrumman.pdf) | 2027 Associate Software Systems Engineer / Software Systems Engineer - Huntsville AL (Other US) | 80 | **90** | +10 | - |
-| [Justin_Resume_Uber.pdf](Justin_Resume_Uber.pdf) | Machine Learning Engineer I - Semantics - AV Labs (California) ◇ | 80 | **80** | +0 | PyTorch |
-| [Justin_Resume_OldMission.pdf](Justin_Resume_OldMission.pdf) | Software Engineer - Trading Applications (Other US) | 78 | **95** | +17 | PostgreSQL |
+| [Justin_Resume_OldMission.pdf](Justin_Resume_OldMission.pdf) | Software Engineer - Trading Applications (Other US) | 78 | **97** | +19 | - |
 | [Justin_Resume_JPMorganChase.pdf](Justin_Resume_JPMorganChase.pdf) | Software Engineer I-Java/Springboot/SQL (Other US) | 73 | **91** | +18 | C# / .NET |
+| [Justin_Resume_PersonaAI.pdf](Justin_Resume_PersonaAI.pdf) | Engineer I, Machine Learning (Other US) | 70 | **93** | +23 | - |
 | [Justin_Resume_PersonaAI.pdf](Justin_Resume_PersonaAI.pdf) | Engineer I, Autonomy (Other US) | 79 | **82** | +3 | ROS |
-| [Justin_Resume_PersonaAI.pdf](Justin_Resume_PersonaAI.pdf) | Engineer I, Machine Learning (Other US) | 70 | **70** | +0 | PyTorch |
 | [Justin_Resume_PersonaAI.pdf](Justin_Resume_PersonaAI.pdf) | Engineer I, Simulation (Other US) | 78 | **100** | +22 | - |
-| [Justin_Resume_AristaNetworks.pdf](Justin_Resume_AristaNetworks.pdf) | Full Stack Application Developer (California) | 75 | **87** | +12 | Next.js, GCP |
+| [Justin_Resume_AristaNetworks.pdf](Justin_Resume_AristaNetworks.pdf) | Full Stack Application Developer (California) | 75 | **91** | +16 | Next.js |
 
 ## H-E-B: Software Engineer I - Kubernetes (Other US)
 
-**ATS score: 94/100** (tailored) · based on keyword list only (JD page not reachable)
+**ATS score: 97/100** (tailored) · based on keyword list only (JD page not reachable)
 
 | Part | Score | Detail |
 |---|---|---|
-| Hard-skill match | 38.6/45 | 12/14 keywords |
+| Hard-skill match | 41.8/45 | 13/14 keywords |
 | Skills placement | 10.0/10 | 0 matched keywords only in bullets |
 | Job title | 10/10 | all 3 title words found |
 | Education | 10/10 | requires not stated |
 | Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (601 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (602 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
-- **Matched:** Kubernetes, Python, AWS, Linux, Networking (TCP/IP, UDP), Git, Jira, CI/CD, AI-assisted development, Testing, Code review, Debugging / failure diagnosis
-- **Missing:** Go, GCP
+- **Matched:** Kubernetes, Python, GCP, AWS, Linux, Networking (TCP/IP, UDP), Git, Jira, CI/CD, AI-assisted development, Testing, Code review, Debugging / failure diagnosis
+- **Missing:** Go
 
 ## Qualcomm: Engineer, Full-Stack Platform Development (California)
 
@@ -66,6 +66,22 @@ Each tailored resume is scored against its job's own description and compared wi
 - **Matched:** C, C++, Java, Python, REST APIs, Git, LLMs, React, Debugging / failure diagnosis
 - **Missing:** -
 
+## HireHawk: Junior Backend Software Engineer (Remote) (Remote)
+
+**ATS score: 92/100** (tailored) · based on keyword list only (JD page not reachable)
+
+| Part | Score | Detail |
+|---|---|---|
+| Hard-skill match | 41.5/45 | 12/13 keywords |
+| Skills placement | 10.0/10 | 0 matched keywords only in bullets |
+| Job title | 5/10 | 2/4 title words (backend, remote missing) |
+| Education | 10/10 | requires not stated |
+| Experience | 10/10 | no years stated |
+| Parseability | 15/15 | ✅ Text is machine-readable (604 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+
+- **Matched:** Python, REST APIs, SQL, PostgreSQL, AWS, Concurrency / multithreading, Distributed systems, Observability / monitoring, Docker / containers, GCP, AI-assisted development, Testing
+- **Missing:** FastAPI
+
 ## CTG: Junior Software Developer (Other US)
 
 **ATS score: 100/100** (tailored) · based on keyword list only (JD page not reachable)
@@ -81,22 +97,6 @@ Each tailored resume is scored against its job's own description and compared wi
 
 - **Matched:** Java, JavaScript, C, C++, SQL, Linux, AI-assisted development, Data structures & algorithms, Agile
 - **Missing:** -
-
-## HireHawk: Junior Backend Software Engineer (Remote) (Remote)
-
-**ATS score: 85/100** (tailored) · based on keyword list only (JD page not reachable)
-
-| Part | Score | Detail |
-|---|---|---|
-| Hard-skill match | 34.6/45 | 10/13 keywords |
-| Skills placement | 10.0/10 | 0 matched keywords only in bullets |
-| Job title | 5/10 | 2/4 title words (backend, remote missing) |
-| Education | 10/10 | requires not stated |
-| Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (602 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
-
-- **Matched:** Python, REST APIs, SQL, AWS, Concurrency / multithreading, Distributed systems, Observability / monitoring, Docker / containers, AI-assisted development, Testing
-- **Missing:** FastAPI, PostgreSQL, GCP
 
 ## MetroStar: Associate Software Engineer (6932) (Other US)
 
@@ -311,19 +311,36 @@ Each tailored resume is scored against its job's own description and compared wi
 
 ## Peraton: Software Engineer Associate (Entry Level) (Other US)
 
-**ATS score: 84/100** (tailored) · based on keyword list only (JD page not reachable)
+**ATS score: 91/100** (tailored) · based on keyword list only (JD page not reachable)
 
 | Part | Score | Detail |
 |---|---|---|
-| Hard-skill match | 32.1/45 | 5/7 keywords |
+| Hard-skill match | 38.6/45 | 6/7 keywords |
 | Skills placement | 10.0/10 | 0 matched keywords only in bullets |
 | Job title | 7/10 | 2/3 title words (entry missing) |
 | Education | 10/10 | requires not stated |
 | Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (587 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (588 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
-- **Matched:** Java, Python, SQL, Agile, Testing
-- **Missing:** Angular, PostgreSQL
+- **Matched:** Java, Python, PostgreSQL, SQL, Agile, Testing
+- **Missing:** Angular
+
+## Uber: Machine Learning Engineer I - Semantics - AV Labs (California)
+
+**ATS score: 90/100** (tailored) · based on keyword list only (JD page not reachable)
+
+| Part | Score | Detail |
+|---|---|---|
+| Hard-skill match | 45.0/45 | 5/5 keywords |
+| Skills placement | 8.0/10 | 1 matched keywords only in bullets |
+| Job title | 2/10 | 1/6 title words (machine, learning, semantics, av, labs missing) |
+| Education | 10/10 | requires not stated |
+| Experience | 10/10 | no years stated |
+| Parseability | 15/15 | ✅ Text is machine-readable (580 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+
+- **Matched:** Python, Linux, PyTorch, C++, Performance / real-time
+- **Missing:** -
+- **In bullets but not in Skills:** Performance / real-time
 
 ## Aurex: Software Engineer I - Game UI and Backend Development (Other US)
 
@@ -352,7 +369,7 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 6/10 | 3/5 title words (thermal, fluid missing) |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | 1+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (501 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (502 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** Python (req), JavaScript (req), C++, C, Git, Performance / real-time, Testing
 - **Missing:** Rust (req)
@@ -360,19 +377,19 @@ Each tailored resume is scored against its job's own description and compared wi
 
 ## SpaceX: Security Engineer (Platform Security) (California)
 
-**ATS score: 79/100** (tailored) · based on full JD
+**ATS score: 81/100** (tailored) · based on full JD
 
 | Part | Score | Detail |
 |---|---|---|
-| Hard-skill match | 27.7/45 | 10/16 keywords |
+| Hard-skill match | 29.8/45 | 11/16 keywords |
 | Skills placement | 10.0/10 | 0 matched keywords only in bullets |
 | Job title | 10/10 | all 4 title words found |
 | Education | 10/10 | requires BS |
 | Experience | 6/10 | 2+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (501 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (502 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
-- **Matched:** Security (req), Python (req), C++ (req), C (req), Distributed systems (req), AWS, Linux, Observability / monitoring, Networking (TCP/IP, UDP), Debugging / failure diagnosis
-- **Missing:** C# / .NET (req), Go (req), Rust (req), Operating systems (req), GCP, Azure
+- **Matched:** Security (req), Python (req), C++ (req), C (req), Distributed systems (req), AWS, GCP, Linux, Observability / monitoring, Networking (TCP/IP, UDP), Debugging / failure diagnosis
+- **Missing:** C# / .NET (req), Go (req), Rust (req), Operating systems (req), Azure
 
 ## Northrop Grumman: 2027 Associate Software Systems Engineer / Software Systems Engineer - Huntsville AL (Other US)
 
@@ -390,38 +407,21 @@ Each tailored resume is scored against its job's own description and compared wi
 - **Matched:** Security
 - **Missing:** -
 
-## Uber: Machine Learning Engineer I - Semantics - AV Labs (California)
-
-**ATS score: 80/100** (tailored) · based on keyword list only (JD page not reachable)
-
-| Part | Score | Detail |
-|---|---|---|
-| Hard-skill match | 36.0/45 | 4/5 keywords |
-| Skills placement | 7.5/10 | 1 matched keywords only in bullets |
-| Job title | 2/10 | 1/6 title words (machine, learning, semantics, av, labs missing) |
-| Education | 10/10 | requires not stated |
-| Experience | 10/10 | no years stated |
-| Parseability | 15/15 | ✅ Text is machine-readable (579 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
-
-- **Matched:** Python, Linux, C++, Performance / real-time
-- **Missing:** PyTorch
-- **In bullets but not in Skills:** Performance / real-time
-
 ## Old Mission: Software Engineer - Trading Applications (Other US)
 
-**ATS score: 95/100** (tailored) · based on full JD
+**ATS score: 97/100** (tailored) · based on full JD
 
 | Part | Score | Detail |
 |---|---|---|
-| Hard-skill match | 42.4/45 | 13/14 keywords |
-| Skills placement | 9.2/10 | 1 matched keywords only in bullets |
+| Hard-skill match | 45.0/45 | 14/14 keywords |
+| Skills placement | 9.3/10 | 1 matched keywords only in bullets |
 | Job title | 8/10 | 3/4 title words (trading missing) |
 | Education | 10/10 | requires not stated |
 | Experience | 10/10 | 1+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (599 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (600 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
-- **Matched:** Node.js (req), TypeScript (req), React (req), REST APIs (req), Data structures & algorithms (req), Testing (req), Performance / real-time, SQL, WebSockets, Docker / containers, Kubernetes, Linux, AI-assisted development
-- **Missing:** PostgreSQL
+- **Matched:** Node.js (req), TypeScript (req), React (req), REST APIs (req), Data structures & algorithms (req), Testing (req), Performance / real-time, SQL, WebSockets, PostgreSQL, Docker / containers, Kubernetes, Linux, AI-assisted development
+- **Missing:** -
 - **In bullets but not in Skills:** Performance / real-time
 
 ## JPMorgan Chase: Software Engineer I-Java/Springboot/SQL (Other US)
@@ -440,6 +440,22 @@ Each tailored resume is scored against its job's own description and compared wi
 - **Matched:** Security (req), Java (req), Linux (req), AI-assisted development (req), SQL, Testing, Agile
 - **Missing:** C# / .NET (req)
 
+## Persona AI: Engineer I, Machine Learning (Other US)
+
+**ATS score: 93/100** (tailored) · based on full JD
+
+| Part | Score | Detail |
+|---|---|---|
+| Hard-skill match | 45.0/45 | 2/2 keywords |
+| Skills placement | 10.0/10 | 0 matched keywords only in bullets |
+| Job title | 3/10 | 1/3 title words (machine, learning missing) |
+| Education | 10/10 | requires BS |
+| Experience | 10/10 | 0+ yrs asked |
+| Parseability | 15/15 | ✅ Text is machine-readable (599 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+
+- **Matched:** Python, PyTorch
+- **Missing:** -
+
 ## Persona AI: Engineer I, Autonomy (Other US)
 
 **ATS score: 82/100** (tailored) · based on full JD
@@ -451,26 +467,10 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 10/10 | all 2 title words found |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | 0+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (598 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (599 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** Python, C++, Data structures & algorithms
 - **Missing:** ROS
-
-## Persona AI: Engineer I, Machine Learning (Other US)
-
-**ATS score: 70/100** (tailored) · based on full JD
-
-| Part | Score | Detail |
-|---|---|---|
-| Hard-skill match | 22.5/45 | 1/2 keywords |
-| Skills placement | 10.0/10 | 0 matched keywords only in bullets |
-| Job title | 3/10 | 1/3 title words (machine, learning missing) |
-| Education | 10/10 | requires BS |
-| Experience | 10/10 | 0+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (598 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
-
-- **Matched:** Python
-- **Missing:** PyTorch
 
 ## Persona AI: Engineer I, Simulation (Other US)
 
@@ -483,24 +483,24 @@ Each tailored resume is scored against its job's own description and compared wi
 | Job title | 10/10 | all 2 title words found |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | 0+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (598 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (599 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
 - **Matched:** Python, C++, Testing, Sensors / data acquisition
 - **Missing:** -
 
 ## Arista Networks: Full Stack Application Developer (California)
 
-**ATS score: 87/100** (tailored) · based on full JD
+**ATS score: 91/100** (tailored) · based on full JD
 
 | Part | Score | Detail |
 |---|---|---|
-| Hard-skill match | 38.7/45 | 13/15 keywords |
-| Skills placement | 9.2/10 | 1 matched keywords only in bullets |
+| Hard-skill match | 42.6/45 | 14/15 keywords |
+| Skills placement | 9.3/10 | 1 matched keywords only in bullets |
 | Job title | 4/10 | 110/282 title words (arista, is, industry, leader, driven, cloud, large, center, campus, routing, environments, what, sets, apart, is, our, relentless, pursuit, innovation, latest, advancements, cloud, artificial, intelligence, defined, provide, our, competitive, edge, increasingly, interconnected, world, our, solutions, are, not, only, meet, current, demands, landscape, but, also, anticipate, future, challenges, arista, value, diversity, thought, perspectives, each, employee, brings, table, believe, fostering, inclusive, environment, where, individuals, various, backgrounds, feel, welcome, is, essential, driving, innovation, our, commitment, excellence, has, earned, several, prestigious, awards, such, best, best, company, diversity, compensation, balance, arista, take, pride, our, record, success, strive, maintain, highest, quality, everything, are, seeking, full, stack, join, our, this, role, you, will, key, contributor, overhaul, our, business, intelligence, environment, you, will, take, complete, ownership, frontend, backend, directly, influence, visibility, our, global, support, organization, helping, move, towards, modern, high, stack, who, you, you, will, join, business, intelligence, collaborative, group, dedicated, building, powers, arista, world, support, act, innovation, hub, visualizations, allow, our, support, organization, scale, pace, matches, arista, rapid, growth, you, will, have, seat, table, discussions, opportunity, own, concept, what, you missing) |
 | Education | 10/10 | requires BS |
 | Experience | 10/10 | 1+ yrs asked |
-| Parseability | 15/15 | ✅ Text is machine-readable (604 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
+| Parseability | 15/15 | ✅ Text is machine-readable (605 words extracted); ✅ Standard section headings (experience, education, skills, projects); ✅ Email and phone found; ✅ Dates readable (Month YYYY); ✅ Length 1-2 pages (1 page(s)); ✅ No images or text-in-graphics (0 image(s)) |
 
-- **Matched:** React, REST APIs, LLMs, Security, Testing, Python, AI agents, Performance / real-time, Code review, TypeScript, JavaScript, Docker / containers, CI/CD
-- **Missing:** GCP, Next.js
+- **Matched:** React, REST APIs, GCP, LLMs, Security, Testing, Python, AI agents, Performance / real-time, Code review, TypeScript, JavaScript, Docker / containers, CI/CD
+- **Missing:** Next.js
 - **In bullets but not in Skills:** Performance / real-time

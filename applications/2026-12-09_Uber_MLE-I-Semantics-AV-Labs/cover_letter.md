@@ -11,7 +11,7 @@ I'm applying for the Machine Learning Engineer I role on the Semantics team in A
 
 At the University of Washington I built a Python packet-capture pipeline on Linux that processed 802.11 traffic asynchronously and extracted 500,000+ MAC addresses for occupancy detection. I then trained LSTM models on signal and context features that detected spoofed GPS coordinates with 92% accuracy. Before modeling, I threat-modeled how an adversary would fabricate sensor data, which taught me to look for the rare cases that break a model.
 
-I have also built ML-adjacent systems: a ReAct agent in LangGraph that investigates network flows and writes structured reports, with an LLM-as-judge harness to evaluate them, and a pipeline that ran simulation jobs in Docker containers on AWS with Kubernetes on EKS and Prometheus and Grafana monitoring. I was a teaching assistant for Neural Networks for 250+ students.
+I use PyTorch, including in NetSentinel, my AI network security agent. I have also built ML-adjacent systems: a ReAct agent in LangGraph that investigates network flows and writes structured reports, with an LLM-as-judge harness to evaluate them, and a pipeline that ran simulation jobs in Docker containers on AWS with Kubernetes on EKS and Prometheus and Grafana monitoring. I was a teaching assistant for Neural Networks for 250+ students.
 
 I write C++ too, including a multi-threaded server and ESP32 firmware that reads IMU data. I have no autonomous driving experience and no graduate degree, and I'd expect to learn the sensor stack and labeling workflows from the team.
 

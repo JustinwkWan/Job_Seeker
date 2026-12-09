@@ -4,10 +4,10 @@ Built by `scripts/tailor_resume.py` from `resume/base.json`. Keywords are added 
 
 | Resume | Jobs | Added keywords | Checks |
 |---|---|---|---|
-| [Justin_Resume_HEB.pdf](Justin_Resume_HEB.pdf) | 87 · Software Engineer I - Kubernetes (Other US) | AWS (EKS), TCP/IP, UDP, HTTP, CI/CD, AI-Assisted Development (Claude Code), Unit Testing (pytest, Jest), Code Review, Debugging | ✅ all 8 passed |
+| [Justin_Resume_HEB.pdf](Justin_Resume_HEB.pdf) | 87 · Software Engineer I - Kubernetes (Other US) | GCP, AWS (EKS), TCP/IP, UDP, HTTP, CI/CD, AI-Assisted Development (Claude Code), Unit Testing (pytest, Jest), Code Review, Debugging | ✅ all 8 passed |
 | [Justin_Resume_Qualcomm.pdf](Justin_Resume_Qualcomm.pdf) | 87 · Engineer, Full-Stack Platform Development (California) | LLMs, Debugging | ✅ all 8 passed |
+| [Justin_Resume_HireHawk.pdf](Justin_Resume_HireHawk.pdf) | 87 · Junior Backend Software Engineer (Remote) (Remote) | SQL, PostgreSQL, AWS (EKS), Multithreading & Concurrency, Distributed Systems, Observability (Prometheus, Grafana), GCP, AI-Assisted Development (Claude Code), Unit Testing (pytest, Jest) | ✅ all 8 passed |
 | [Justin_Resume_CTG.pdf](Justin_Resume_CTG.pdf) | 86 · Junior Software Developer (Other US) | JavaScript, SQL, AI-Assisted Development (Claude Code), Data Structures & Algorithms | ✅ all 8 passed |
-| [Justin_Resume_HireHawk.pdf](Justin_Resume_HireHawk.pdf) | 86 · Junior Backend Software Engineer (Remote) (Remote) | SQL, AWS (EKS), Multithreading & Concurrency, Distributed Systems, Observability (Prometheus, Grafana), AI-Assisted Development (Claude Code), Unit Testing (pytest, Jest) | ✅ all 8 passed |
 | [Justin_Resume_MetroStar.pdf](Justin_Resume_MetroStar.pdf) | 86 · Associate Software Engineer (6932) (Other US) | CI/CD, AWS (EKS), Code Review, Network Security | ✅ all 8 passed |
 | [Justin_Resume_Transamerica.pdf](Justin_Resume_Transamerica.pdf) | 86 · Software Engineer (Other US) | CI/CD, AWS (EKS), AI-Assisted Development (Claude Code), GitHub Actions, AI Agents (ReAct), Network Security | ✅ all 8 passed |
 | [Justin_Resume_Oracle.pdf](Justin_Resume_Oracle.pdf) | 83 · Cloud LAUNCH Solution Engineer (COSE) - Summer 2027 (Other US) | SQL, AWS (EKS), Observability (Prometheus, Grafana), CI/CD, LLMs | ✅ all 8 passed |
@@ -20,30 +20,30 @@ Built by `scripts/tailor_resume.py` from `resume/base.json`. Keywords are added 
 | [Justin_Resume_Intelliguard.pdf](Justin_Resume_Intelliguard.pdf) | 78 · Front-End Developer (Other US)<br>77 · Full-Stack Software Engineer (Other US) | Unit Testing (pytest, Jest), Code Review, SQL, JavaScript, Observability (Prometheus, Grafana), AI-Assisted Development (Claude Code), Network Security | ✅ all 8 passed |
 | [Justin_Resume_MotorolaSolutions.pdf](Justin_Resume_MotorolaSolutions.pdf) | 78 · Entry level software engineer (Other US) | CI/CD, TCP/IP, UDP, HTTP, Embedded Firmware (ESP32), Zephyr RTOS, Unit Testing (pytest, Jest) | ✅ all 8 passed |
 | [Justin_Resume_RTX.pdf](Justin_Resume_RTX.pdf) | 77 · Software Engineer I, Mission Systems (Onsite) (California) | CI/CD, Zephyr RTOS, Distributed Systems, Unit Testing (pytest, Jest), Debugging, Network Security, Code Review | ✅ all 8 passed |
-| [Justin_Resume_Peraton.pdf](Justin_Resume_Peraton.pdf) | 76 · Software Engineer Associate (Entry Level) (Other US) | SQL, Unit Testing (pytest, Jest) | ✅ all 8 passed |
+| [Justin_Resume_Peraton.pdf](Justin_Resume_Peraton.pdf) | 77 · Software Engineer Associate (Entry Level) (Other US) | PostgreSQL, SQL, Unit Testing (pytest, Jest) | ✅ all 8 passed |
+| [Justin_Resume_Uber.pdf](Justin_Resume_Uber.pdf) | 77 · Machine Learning Engineer I - Semantics - AV Labs (California) | PyTorch | ✅ all 8 passed |
 | [Justin_Resume_Aurex.pdf](Justin_Resume_Aurex.pdf) | 75 · Software Engineer I - Game UI and Backend Development (Other US) | TCP/IP, UDP, HTTP, Debugging | ✅ all 8 passed |
-| [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | 74 · Software Engineer (Thermal & Fluid Analysis) (Other US)<br>69 · Security Engineer (Platform Security) (California) | JavaScript, Network Security, AWS (EKS), TCP/IP, UDP, HTTP, Distributed Systems, Debugging, Unit Testing (pytest, Jest), Observability (Prometheus, Grafana) | ✅ all 8 passed |
+| [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | 74 · Software Engineer (Thermal & Fluid Analysis) (Other US)<br>70 · Security Engineer (Platform Security) (California) | JavaScript, Network Security, AWS (EKS), TCP/IP, UDP, HTTP, Distributed Systems, Debugging, Unit Testing (pytest, Jest), GCP, Observability (Prometheus, Grafana) | ✅ all 8 passed |
 | [Justin_Resume_NorthropGrumman.pdf](Justin_Resume_NorthropGrumman.pdf) | 74 · 2027 Associate Software Systems Engineer / Software Systems Engineer - Huntsville AL (Other US) | Network Security | ✅ all 8 passed |
-| [Justin_Resume_Uber.pdf](Justin_Resume_Uber.pdf) | 73 · Machine Learning Engineer I - Semantics - AV Labs (California) | none needed | ✅ all 8 passed |
-| [Justin_Resume_OldMission.pdf](Justin_Resume_OldMission.pdf) | 72 · Software Engineer - Trading Applications (Other US) | Node.js, WebSockets, SQL, Unit Testing (pytest, Jest), AI-Assisted Development (Claude Code), Data Structures & Algorithms | ✅ all 8 passed |
+| [Justin_Resume_OldMission.pdf](Justin_Resume_OldMission.pdf) | 73 · Software Engineer - Trading Applications (Other US) | Node.js, WebSockets, PostgreSQL, SQL, Unit Testing (pytest, Jest), AI-Assisted Development (Claude Code), Data Structures & Algorithms | ✅ all 8 passed |
 | [Justin_Resume_JPMorganChase.pdf](Justin_Resume_JPMorganChase.pdf) | 72 · Software Engineer I-Java/Springboot/SQL (Other US) | SQL, AI-Assisted Development (Claude Code), Network Security, Unit Testing (pytest, Jest) | ✅ all 8 passed |
-| [Justin_Resume_PersonaAI.pdf](Justin_Resume_PersonaAI.pdf) | 69 · Engineer I, Autonomy (Other US)<br>66 · Engineer I, Machine Learning (Other US)<br>66 · Engineer I, Simulation (Other US) | Data Structures & Algorithms, LLMs, Distributed Systems, Unit Testing (pytest, Jest), IMU Sensors (MPU6050) | ✅ all 8 passed |
-| [Justin_Resume_AristaNetworks.pdf](Justin_Resume_AristaNetworks.pdf) | 66 · Full Stack Application Developer (California) | JavaScript, CI/CD, LLMs, AI Agents (ReAct), Unit Testing (pytest, Jest), SQL, TCP/IP, UDP, HTTP, Network Security, Code Review | ✅ all 8 passed |
+| [Justin_Resume_PersonaAI.pdf](Justin_Resume_PersonaAI.pdf) | 70 · Engineer I, Machine Learning (Other US)<br>69 · Engineer I, Autonomy (Other US)<br>66 · Engineer I, Simulation (Other US) | PyTorch, Data Structures & Algorithms, LLMs, Distributed Systems, Unit Testing (pytest, Jest), IMU Sensors (MPU6050) | ✅ all 8 passed |
+| [Justin_Resume_AristaNetworks.pdf](Justin_Resume_AristaNetworks.pdf) | 67 · Full Stack Application Developer (California) | JavaScript, CI/CD, GCP, LLMs, AI Agents (ReAct), Unit Testing (pytest, Jest), SQL, TCP/IP, UDP, HTTP, Network Security, Code Review | ✅ all 8 passed |
 
 ## H-E-B
 
 - **Project order:** Schrödinger Simulation → Poker Server → AI Network Security Agent → Wearable Badminton Performance Tracker
 - **Layout:** 10.0pt font, 0.4in margins
 - **Already on the resume:** git, kubernetes, linux, python
-- **Added (you have it):** AWS (EKS) (bullet s1 (pipeline on AWS); AWS in Skills); TCP/IP, UDP, HTTP (confirmed by Justin 2026-11-27; bullets p2, r2); CI/CD (bullet s1); AI-Assisted Development (Claude Code) (agents.md / skills.md in Skills); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27); Code Review (bullet i5); Debugging (confirmed by Justin 2026-12-09 (debugged many times; e.g. race conditions in the multi-threaded Poker Server, bullet p1))
-- **True gaps (not added):** gcp, go, jira
+- **Added (you have it):** GCP (confirmed by Justin 2026-12-09 (capstone project)); AWS (EKS) (bullet s1 (pipeline on AWS); AWS in Skills); TCP/IP, UDP, HTTP (confirmed by Justin 2026-11-27; bullets p2, r2); CI/CD (bullet s1); AI-Assisted Development (Claude Code) (agents.md / skills.md in Skills); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27); Code Review (bullet i5); Debugging (confirmed by Justin 2026-12-09 (debugged many times; e.g. race conditions in the multi-threaded Poker Server, bullet p1))
+- **True gaps (not added):** go, jira
 - **Verification:**
   - ✅ one page: 1 page(s)
   - ✅ US Letter size: 612x792 pt
   - ✅ file name: Justin_Resume_HEB.pdf
   - ✅ font size >= 9.5pt: 10.0pt
   - ✅ all bullets present: 22 bullets
-  - ✅ added keywords printed: 7 added
+  - ✅ added keywords printed: 8 added
   - ✅ every addition has evidence: ok
   - ✅ no unapproved words: ok
 
@@ -64,6 +64,23 @@ Built by `scripts/tailor_resume.py` from `resume/base.json`. Keywords are added 
   - ✅ every addition has evidence: ok
   - ✅ no unapproved words: ok
 
+## HireHawk
+
+- **Project order:** Schrödinger Simulation → Poker Server → AI Network Security Agent → Wearable Badminton Performance Tracker
+- **Layout:** 10.0pt font, 0.4in margins
+- **Already on the resume:** docker, python, rest-apis
+- **Added (you have it):** SQL (confirmed by Justin 2026-11-27 (MySQL)); PostgreSQL (confirmed by Justin 2026-12-09 (Poker Server and NetSentinel)); AWS (EKS) (bullet s1 (pipeline on AWS); AWS in Skills); Multithreading & Concurrency (bullet p1); Distributed Systems (bullet s1 (distributed CI/CD pipeline)); Observability (Prometheus, Grafana) (bullet s3); GCP (confirmed by Justin 2026-12-09 (capstone project)); AI-Assisted Development (Claude Code) (agents.md / skills.md in Skills); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27)
+- **True gaps (not added):** fastapi
+- **Verification:**
+  - ✅ one page: 1 page(s)
+  - ✅ US Letter size: 612x792 pt
+  - ✅ file name: Justin_Resume_HireHawk.pdf
+  - ✅ font size >= 9.5pt: 10.0pt
+  - ✅ all bullets present: 22 bullets
+  - ✅ added keywords printed: 9 added
+  - ✅ every addition has evidence: ok
+  - ✅ no unapproved words: ok
+
 ## CTG
 
 - **Project order:** Poker Server → Wearable Badminton Performance Tracker → AI Network Security Agent → Schrödinger Simulation
@@ -78,23 +95,6 @@ Built by `scripts/tailor_resume.py` from `resume/base.json`. Keywords are added 
   - ✅ font size >= 9.5pt: 10.0pt
   - ✅ all bullets present: 22 bullets
   - ✅ added keywords printed: 4 added
-  - ✅ every addition has evidence: ok
-  - ✅ no unapproved words: ok
-
-## HireHawk
-
-- **Project order:** Schrödinger Simulation → Poker Server → AI Network Security Agent → Wearable Badminton Performance Tracker
-- **Layout:** 10.0pt font, 0.4in margins
-- **Already on the resume:** docker, python, rest-apis
-- **Added (you have it):** SQL (confirmed by Justin 2026-11-27 (MySQL)); AWS (EKS) (bullet s1 (pipeline on AWS); AWS in Skills); Multithreading & Concurrency (bullet p1); Distributed Systems (bullet s1 (distributed CI/CD pipeline)); Observability (Prometheus, Grafana) (bullet s3); AI-Assisted Development (Claude Code) (agents.md / skills.md in Skills); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27)
-- **True gaps (not added):** fastapi, gcp, postgresql
-- **Verification:**
-  - ✅ one page: 1 page(s)
-  - ✅ US Letter size: 612x792 pt
-  - ✅ file name: Justin_Resume_HireHawk.pdf
-  - ✅ font size >= 9.5pt: 10.0pt
-  - ✅ all bullets present: 22 bullets
-  - ✅ added keywords printed: 7 added
   - ✅ every addition has evidence: ok
   - ✅ no unapproved words: ok
 
@@ -307,15 +307,32 @@ Built by `scripts/tailor_resume.py` from `resume/base.json`. Keywords are added 
 - **Project order:** Poker Server → AI Network Security Agent → Schrödinger Simulation → Wearable Badminton Performance Tracker
 - **Layout:** 10.0pt font, 0.4in margins
 - **Already on the resume:** agile, java, python
-- **Added (you have it):** SQL (confirmed by Justin 2026-11-27 (MySQL)); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27)
-- **True gaps (not added):** angular, postgresql
+- **Added (you have it):** PostgreSQL (confirmed by Justin 2026-12-09 (Poker Server and NetSentinel)); SQL (confirmed by Justin 2026-11-27 (MySQL)); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27)
+- **True gaps (not added):** angular
 - **Verification:**
   - ✅ one page: 1 page(s)
   - ✅ US Letter size: 612x792 pt
   - ✅ file name: Justin_Resume_Peraton.pdf
   - ✅ font size >= 9.5pt: 10.0pt
   - ✅ all bullets present: 22 bullets
-  - ✅ added keywords printed: 2 added
+  - ✅ added keywords printed: 3 added
+  - ✅ every addition has evidence: ok
+  - ✅ no unapproved words: ok
+
+## Uber
+
+- **Project order:** Wearable Badminton Performance Tracker → Poker Server → Schrödinger Simulation → AI Network Security Agent
+- **Layout:** 10.0pt font, 0.45in margins
+- **Already on the resume:** c++, linux, python
+- **Added (you have it):** PyTorch (confirmed by Justin 2026-12-09 (NetSentinel / AI Network Security Agent))
+- **True gaps (not added):** ml-infra, performance
+- **Verification:**
+  - ✅ one page: 1 page(s)
+  - ✅ US Letter size: 612x792 pt
+  - ✅ file name: Justin_Resume_Uber.pdf
+  - ✅ font size >= 9.5pt: 10.0pt
+  - ✅ all bullets present: 22 bullets
+  - ✅ added keywords printed: 1 added
   - ✅ every addition has evidence: ok
   - ✅ no unapproved words: ok
 
@@ -341,15 +358,15 @@ Built by `scripts/tailor_resume.py` from `resume/base.json`. Keywords are added 
 - **Project order:** Schrödinger Simulation → Poker Server → AI Network Security Agent (left out to fit one page: Wearable Badminton Performance Tracker)
 - **Layout:** 10.5pt font, 0.5in margins
 - **Already on the resume:** c, c++, git, linux, python
-- **Added (you have it):** JavaScript (confirmed by Justin 2026-11-27); Network Security (AI Network Security Agent (a1); bullets r1, p2); AWS (EKS) (bullet s1 (pipeline on AWS); AWS in Skills); TCP/IP, UDP, HTTP (confirmed by Justin 2026-11-27; bullets p2, r2); Distributed Systems (bullet s1 (distributed CI/CD pipeline)); Debugging (confirmed by Justin 2026-12-09 (debugged many times; e.g. race conditions in the multi-threaded Poker Server, bullet p1)); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27); Observability (Prometheus, Grafana) (bullet s3)
-- **True gaps (not added):** azure, c#, gcp, go, matlab, operating-systems, performance, rust, terraform
+- **Added (you have it):** JavaScript (confirmed by Justin 2026-11-27); Network Security (AI Network Security Agent (a1); bullets r1, p2); AWS (EKS) (bullet s1 (pipeline on AWS); AWS in Skills); TCP/IP, UDP, HTTP (confirmed by Justin 2026-11-27; bullets p2, r2); Distributed Systems (bullet s1 (distributed CI/CD pipeline)); Debugging (confirmed by Justin 2026-12-09 (debugged many times; e.g. race conditions in the multi-threaded Poker Server, bullet p1)); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27); GCP (confirmed by Justin 2026-12-09 (capstone project)); Observability (Prometheus, Grafana) (bullet s3)
+- **True gaps (not added):** azure, c#, go, matlab, operating-systems, performance, rust, terraform
 - **Verification:**
   - ✅ one page: 1 page(s)
   - ✅ US Letter size: 612x792 pt
   - ✅ file name: Justin_Resume_SpaceX.pdf
   - ✅ font size >= 9.5pt: 10.5pt
   - ✅ all bullets present: 18 bullets
-  - ✅ added keywords printed: 8 added
+  - ✅ added keywords printed: 9 added
   - ✅ every addition has evidence: ok
   - ✅ no unapproved words: ok
 
@@ -370,37 +387,20 @@ Built by `scripts/tailor_resume.py` from `resume/base.json`. Keywords are added 
   - ✅ every addition has evidence: ok
   - ✅ no unapproved words: ok
 
-## Uber
-
-- **Project order:** Wearable Badminton Performance Tracker → Poker Server → Schrödinger Simulation → AI Network Security Agent
-- **Layout:** 10.0pt font, 0.45in margins
-- **Already on the resume:** c++, linux, python
-- **Added (you have it):** -
-- **True gaps (not added):** ml-infra, performance, pytorch
-- **Verification:**
-  - ✅ one page: 1 page(s)
-  - ✅ US Letter size: 612x792 pt
-  - ✅ file name: Justin_Resume_Uber.pdf
-  - ✅ font size >= 9.5pt: 10.0pt
-  - ✅ all bullets present: 22 bullets
-  - ✅ added keywords printed: 0 added
-  - ✅ every addition has evidence: ok
-  - ✅ no unapproved words: ok
-
 ## Old Mission
 
 - **Project order:** Poker Server → Schrödinger Simulation → Wearable Badminton Performance Tracker → AI Network Security Agent
 - **Layout:** 10.0pt font, 0.4in margins
 - **Already on the resume:** docker, kubernetes, linux, react, rest-apis, typescript
-- **Added (you have it):** Node.js (bullet i1 (Node.js property platform)); WebSockets (bullet p2 (RFC 6455)); SQL (confirmed by Justin 2026-11-27 (MySQL)); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27); AI-Assisted Development (Claude Code) (agents.md / skills.md in Skills); Data Structures & Algorithms (bullet t1 (Data Structures TA))
-- **True gaps (not added):** performance, postgresql
+- **Added (you have it):** Node.js (bullet i1 (Node.js property platform)); WebSockets (bullet p2 (RFC 6455)); PostgreSQL (confirmed by Justin 2026-12-09 (Poker Server and NetSentinel)); SQL (confirmed by Justin 2026-11-27 (MySQL)); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27); AI-Assisted Development (Claude Code) (agents.md / skills.md in Skills); Data Structures & Algorithms (bullet t1 (Data Structures TA))
+- **True gaps (not added):** performance
 - **Verification:**
   - ✅ one page: 1 page(s)
   - ✅ US Letter size: 612x792 pt
   - ✅ file name: Justin_Resume_OldMission.pdf
   - ✅ font size >= 9.5pt: 10.0pt
   - ✅ all bullets present: 22 bullets
-  - ✅ added keywords printed: 6 added
+  - ✅ added keywords printed: 7 added
   - ✅ every addition has evidence: ok
   - ✅ no unapproved words: ok
 
@@ -426,15 +426,15 @@ Built by `scripts/tailor_resume.py` from `resume/base.json`. Keywords are added 
 - **Project order:** Wearable Badminton Performance Tracker → Poker Server → AI Network Security Agent → Schrödinger Simulation
 - **Layout:** 10.0pt font, 0.4in margins
 - **Already on the resume:** c++, python
-- **Added (you have it):** Data Structures & Algorithms (bullet t1 (Data Structures TA)); LLMs (bullets p3, a4); Distributed Systems (bullet s1 (distributed CI/CD pipeline)); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27); IMU Sensors (MPU6050) (bullet w1 (accelerometer + gyroscope))
-- **True gaps (not added):** gpu, jax, ml-infra, pytorch, ros, simulation, slam
+- **Added (you have it):** PyTorch (confirmed by Justin 2026-12-09 (NetSentinel / AI Network Security Agent)); Data Structures & Algorithms (bullet t1 (Data Structures TA)); LLMs (bullets p3, a4); Distributed Systems (bullet s1 (distributed CI/CD pipeline)); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27); IMU Sensors (MPU6050) (bullet w1 (accelerometer + gyroscope))
+- **True gaps (not added):** gpu, jax, ml-infra, ros, simulation, slam
 - **Verification:**
   - ✅ one page: 1 page(s)
   - ✅ US Letter size: 612x792 pt
   - ✅ file name: Justin_Resume_PersonaAI.pdf
   - ✅ font size >= 9.5pt: 10.0pt
   - ✅ all bullets present: 22 bullets
-  - ✅ added keywords printed: 5 added
+  - ✅ added keywords printed: 6 added
   - ✅ every addition has evidence: ok
   - ✅ no unapproved words: ok
 
@@ -443,14 +443,14 @@ Built by `scripts/tailor_resume.py` from `resume/base.json`. Keywords are added 
 - **Project order:** Poker Server → AI Network Security Agent → Schrödinger Simulation → Wearable Badminton Performance Tracker
 - **Layout:** 10.0pt font, 0.4in margins
 - **Already on the resume:** docker, python, react, rest-apis, typescript
-- **Added (you have it):** JavaScript (confirmed by Justin 2026-11-27); CI/CD (bullet s1); LLMs (bullets p3, a4); AI Agents (ReAct) (bullet a1); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27); SQL (confirmed by Justin 2026-11-27 (MySQL)); TCP/IP, UDP, HTTP (confirmed by Justin 2026-11-27; bullets p2, r2); Network Security (AI Network Security Agent (a1); bullets r1, p2); Code Review (bullet i5)
-- **True gaps (not added):** gcp, next.js, performance
+- **Added (you have it):** JavaScript (confirmed by Justin 2026-11-27); CI/CD (bullet s1); GCP (confirmed by Justin 2026-12-09 (capstone project)); LLMs (bullets p3, a4); AI Agents (ReAct) (bullet a1); Unit Testing (pytest, Jest) (confirmed by Justin 2026-11-27); SQL (confirmed by Justin 2026-11-27 (MySQL)); TCP/IP, UDP, HTTP (confirmed by Justin 2026-11-27; bullets p2, r2); Network Security (AI Network Security Agent (a1); bullets r1, p2); Code Review (bullet i5)
+- **True gaps (not added):** next.js, performance
 - **Verification:**
   - ✅ one page: 1 page(s)
   - ✅ US Letter size: 612x792 pt
   - ✅ file name: Justin_Resume_AristaNetworks.pdf
   - ✅ font size >= 9.5pt: 10.0pt
   - ✅ all bullets present: 22 bullets
-  - ✅ added keywords printed: 9 added
+  - ✅ added keywords printed: 10 added
   - ✅ every addition has evidence: ok
   - ✅ no unapproved words: ok

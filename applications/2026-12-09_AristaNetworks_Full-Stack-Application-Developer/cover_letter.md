@@ -13,7 +13,7 @@ As a software engineering intern at Digital Omni Consulting I built the web inte
 
 For deployment, I led a team of 4 on a CI/CD pipeline that ran jobs in Docker containers on AWS, with Kubernetes on EKS and Prometheus and Grafana monitoring. My Python work includes a research pipeline that processed 802.11 packets and extracted 500,000+ MAC addresses. For the posting's agentic AI item, I built a ReAct agent in LangGraph and an LLM-as-judge harness to evaluate it.
 
-The posting asks for 1 to 4 years of professional experience. Mine is a summer internship plus projects and research, so I'd be at the start of that range. I have used React rather than Next.js, AWS rather than GCP, and GitHub Actions rather than GitLab CI.
+The posting asks for 1 to 4 years of professional experience. Mine is a summer internship plus projects and research, so I'd be at the start of that range. I've used Google Cloud in my capstone project and AWS for the simulation pipeline. I have used React rather than Next.js, and GitHub Actions rather than GitLab CI.
 
 I'm willing to work from anywhere, including fully on-site, so the hybrid schedule in Santa Clara works for me.
 

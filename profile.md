@@ -24,9 +24,11 @@ Node.js, Nest.js, JWT, role-based access control (RBAC), WebSockets (RFC 6455), 
 LSTM / neural networks, PyShark / packet capture, 802.11 / networking, ReAct agents, LLM-as-judge evaluation,
 Redis (Pub/Sub), Prometheus, Grafana, CI/CD, AWS EKS, distributed systems, JSON, code review, data structures (TA)
 
+## Confirmed by Justin, not on the master resume (tailoring adds them when a JD asks)
+- PyTorch (NetSentinel), PostgreSQL (Poker Server, NetSentinel), GCP (capstone project), Debugging (confirmed 2026-12-09)
+
 ## Likely skills not on the resume (confirm before adding)
 - SQL (MySQL implies it; many JDs say "SQL" literally)
-- PyTorch or TensorFlow/Keras (whatever the LSTM was built with)
 - TCP/IP sockets, HTTP (implementing RFC 6455 from scratch requires both)
 - Wireshark / tshark (PyShark wraps tshark)
 - Vector databases / embeddings (ChromaDB + RAG)

@@ -1,5 +1,5 @@
 {
-  "_note": "Which JD keywords (canonical names from RUNBOOK.md) the tailored resumes may add, and the proof that Justin has each one. 'evidence' is either a bullet on the resume or Justin's own confirmation. Anything not listed here is never added, so a true gap can't sneak onto the resume. To allow a new skill, add it here with its evidence. PyTorch/TensorFlow is held back until Justin says which one the LSTM used.",
+  "_note": "Which JD keywords (canonical names from RUNBOOK.md) the tailored resumes may add, and the proof that Justin has each one. 'evidence' is either a bullet on the resume or Justin's own confirmation. Anything not listed here is never added, so a true gap can't sneak onto the resume. To allow a new skill, add it here with its evidence.",
   "addable": {
     "javascript": {
       "label": "JavaScript",
@@ -166,6 +166,21 @@
       "label": "Debugging",
       "section": "Systems & Practices",
       "evidence": "confirmed by Justin 2026-12-09 (debugged many times; e.g. race conditions in the multi-threaded Poker Server, bullet p1)"
+    },
+    "pytorch": {
+      "label": "PyTorch",
+      "section": "AI & ML",
+      "evidence": "confirmed by Justin 2026-12-09 (NetSentinel / AI Network Security Agent)"
+    },
+    "postgresql": {
+      "label": "PostgreSQL",
+      "section": "Frameworks & Tools",
+      "evidence": "confirmed by Justin 2026-12-09 (Poker Server and NetSentinel)"
+    },
+    "gcp": {
+      "label": "GCP",
+      "section": "Frameworks & Tools",
+      "evidence": "confirmed by Justin 2026-12-09 (capstone project)"
     }
   },
   "already_listed": [

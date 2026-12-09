@@ -2,14 +2,14 @@
 
 Each resume is graded by a mock of the ATS its job is posted on (Workday for myworkdayjobs.com links, Greenhouse for everything else). How the mocks work and which numbers are guesses: top of `scripts/mock_ats.py`. Research: project docs `workday-ats-research.md` and `greenhouse-ats-research.md`.
 
-**28/29 pass.**
+**29/29 pass.**
 
 | Resume | Job | ATS | Result | Pass |
 |---|---|---|---|---|
 | [Justin_Resume_HEB.pdf](Justin_Resume_HEB.pdf) | Software Engineer I - Kubernetes (Other US) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_Qualcomm.pdf](Justin_Resume_Qualcomm.pdf) | Engineer, Full-Stack Platform Development (California) | Greenhouse | Strong Match | ✅ |
+| [Justin_Resume_HireHawk.pdf](Justin_Resume_HireHawk.pdf) | Junior Backend Software Engineer (Remote) (Remote) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_CTG.pdf](Justin_Resume_CTG.pdf) | Junior Software Developer (Other US) | Greenhouse | Strong Match | ✅ |
-| [Justin_Resume_HireHawk.pdf](Justin_Resume_HireHawk.pdf) | Junior Backend Software Engineer (Remote) (Remote) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_MetroStar.pdf](Justin_Resume_MetroStar.pdf) | Associate Software Engineer (6932) (Other US) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_Transamerica.pdf](Justin_Resume_Transamerica.pdf) | Software Engineer (Other US) | Workday | A | ✅ |
 | [Justin_Resume_Oracle.pdf](Justin_Resume_Oracle.pdf) | Cloud LAUNCH Solution Engineer (COSE) - Summer 2027 (Other US) | Greenhouse | Good Match | ✅ |
@@ -24,23 +24,23 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 | [Justin_Resume_MotorolaSolutions.pdf](Justin_Resume_MotorolaSolutions.pdf) | Entry level software engineer (Other US) | Workday | A | ✅ |
 | [Justin_Resume_RTX.pdf](Justin_Resume_RTX.pdf) | Software Engineer I, Mission Systems (Onsite) (California) | Workday | A | ✅ |
 | [Justin_Resume_Peraton.pdf](Justin_Resume_Peraton.pdf) | Software Engineer Associate (Entry Level) (Other US) | Greenhouse | Strong Match | ✅ |
+| [Justin_Resume_Uber.pdf](Justin_Resume_Uber.pdf) | Machine Learning Engineer I - Semantics - AV Labs (California) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_Aurex.pdf](Justin_Resume_Aurex.pdf) | Software Engineer I - Game UI and Backend Development (Other US) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Software Engineer (Thermal & Fluid Analysis) (Other US) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_SpaceX.pdf](Justin_Resume_SpaceX.pdf) | Security Engineer (Platform Security) (California) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_NorthropGrumman.pdf](Justin_Resume_NorthropGrumman.pdf) | 2027 Associate Software Systems Engineer / Software Systems Engineer - Huntsville AL (Other US) | Workday | A | ✅ |
-| [Justin_Resume_Uber.pdf](Justin_Resume_Uber.pdf) | Machine Learning Engineer I - Semantics - AV Labs (California) | Greenhouse | Good Match | ✅ |
 | [Justin_Resume_OldMission.pdf](Justin_Resume_OldMission.pdf) | Software Engineer - Trading Applications (Other US) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_JPMorganChase.pdf](Justin_Resume_JPMorganChase.pdf) | Software Engineer I-Java/Springboot/SQL (Other US) | Greenhouse | Good Match | ✅ |
+| [Justin_Resume_PersonaAI.pdf](Justin_Resume_PersonaAI.pdf) | Engineer I, Machine Learning (Other US) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_PersonaAI.pdf](Justin_Resume_PersonaAI.pdf) | Engineer I, Autonomy (Other US) | Greenhouse | Good Match | ✅ |
-| [Justin_Resume_PersonaAI.pdf](Justin_Resume_PersonaAI.pdf) | Engineer I, Machine Learning (Other US) | Greenhouse | Partial Match | ❌ |
 | [Justin_Resume_PersonaAI.pdf](Justin_Resume_PersonaAI.pdf) | Engineer I, Simulation (Other US) | Greenhouse | Strong Match | ✅ |
 | [Justin_Resume_AristaNetworks.pdf](Justin_Resume_AristaNetworks.pdf) | Full Stack Application Developer (California) | Greenhouse | Good Match | ✅ |
 
 ## H-E-B: Software Engineer I - Kubernetes (Other US)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.85 = skills 0.86×0.6 + title 0.67×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
-- Matched: Kubernetes, Python, AWS, Linux, Networking (TCP/IP, UDP), Git, Jira, CI/CD, AI-assisted development, Testing, Code review, Debugging / failure diagnosis
-- Missing: Go, GCP  (keyword list only)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.89 = skills 0.93×0.6 + title 0.67×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
+- Matched: Kubernetes, Python, GCP, AWS, Linux, Networking (TCP/IP, UDP), Git, Jira, CI/CD, AI-assisted development, Testing, Code review, Debugging / failure diagnosis
+- Missing: Go  (keyword list only)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 
@@ -52,19 +52,19 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 
+## HireHawk: Junior Backend Software Engineer (Remote) (Remote)
+
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.89 = skills 0.92×0.6 + title 0.67×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
+- Matched: Python, REST APIs, SQL, PostgreSQL, AWS, Concurrency / multithreading, Distributed systems, Observability / monitoring, Docker / containers, GCP, AI-assisted development, Testing
+- Missing: FastAPI  (keyword list only)
+- Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
+- ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
+
 ## CTG: Junior Software Developer (Other US)
 
 **Greenhouse mock: Strong Match** ✅ PASS · match 0.90 = skills 1.00×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
 - Matched: Java, JavaScript, C, C++, SQL, Linux, AI-assisted development, Data structures & algorithms, Agile
 - Missing: -  (keyword list only)
-- Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
-- ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
-
-## HireHawk: Junior Backend Software Engineer (Remote) (Remote)
-
-**Greenhouse mock: Good Match** ✅ PASS · match 0.79 = skills 0.77×0.6 + title 0.67×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
-- Matched: Python, REST APIs, SQL, AWS, Concurrency / multithreading, Distributed systems, Observability / monitoring, Docker / containers, AI-assisted development, Testing
-- Missing: FastAPI, PostgreSQL, GCP  (keyword list only)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 
@@ -222,9 +222,17 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## Peraton: Software Engineer Associate (Entry Level) (Other US)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.83 = skills 0.71×0.6 + title 1.00×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
-- Matched: Java, Python, SQL, Agile, Testing
-- Missing: Angular, PostgreSQL  (keyword list only)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.91 = skills 0.86×0.6 + title 1.00×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
+- Matched: Java, Python, PostgreSQL, SQL, Agile, Testing
+- Missing: Angular  (keyword list only)
+- Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
+- ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
+
+## Uber: Machine Learning Engineer I - Semantics - AV Labs (California)
+
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.84 = skills 1.00×0.6 + title 0.20×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
+- Matched: Python, Linux, PyTorch, C++, Performance / real-time
+- Missing: -  (keyword list only)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 
@@ -247,9 +255,9 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## SpaceX: Security Engineer (Platform Security) (California)
 
-**Greenhouse mock: Good Match** ✅ PASS · match 0.67 = skills 0.61×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
-- Matched: Python, C++, C, AWS, Linux, Observability / monitoring, Distributed systems, Networking (TCP/IP, UDP), Security, Debugging / failure diagnosis
-- Missing: C# / .NET, Go, Rust, GCP, Azure, Operating systems  (full JD)
+**Greenhouse mock: Good Match** ✅ PASS · match 0.70 = skills 0.66×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks 2 yrs; resume 2.5 yrs from job dates)
+- Matched: Python, C++, C, AWS, GCP, Linux, Observability / monitoring, Distributed systems, Networking (TCP/IP, UDP), Security, Debugging / failure diagnosis
+- Missing: C# / .NET, Go, Rust, Azure, Operating systems  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**; **On-site / in-office days**
@@ -263,19 +271,11 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **US citizenship / US person**; **Security clearance**; **Relocation**
 
-## Uber: Machine Learning Engineer I - Semantics - AV Labs (California)
-
-**Greenhouse mock: Good Match** ✅ PASS · match 0.72 = skills 0.80×0.6 + title 0.20×0.2 + experience 1.00×0.2 (asks no yrs; resume 2.5 yrs from job dates)
-- Matched: Python, Linux, C++, Performance / real-time
-- Missing: PyTorch  (keyword list only)
-- Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
-- ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
-
 ## Old Mission: Software Engineer - Trading Applications (Other US)
 
-**Greenhouse mock: Strong Match** ✅ PASS · match 0.87 = skills 0.94×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks 1 yrs; resume 2.5 yrs from job dates)
-- Matched: TypeScript, SQL, React, Node.js, REST APIs, WebSockets, Docker / containers, Kubernetes, Linux, AI-assisted development, Data structures & algorithms, Performance / real-time, Testing
-- Missing: PostgreSQL  (full JD)
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.90 = skills 1.00×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks 1 yrs; resume 2.5 yrs from job dates)
+- Matched: TypeScript, SQL, React, Node.js, REST APIs, WebSockets, PostgreSQL, Docker / containers, Kubernetes, Linux, AI-assisted development, Data structures & algorithms, Performance / real-time, Testing
+- Missing: -  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **On-site / in-office days**
@@ -288,20 +288,20 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 
+## Persona AI: Engineer I, Machine Learning (Other US)
+
+**Greenhouse mock: Strong Match** ✅ PASS · match 0.87 = skills 1.00×0.6 + title 0.33×0.2 + experience 1.00×0.2 (asks 0 yrs; resume 2.5 yrs from job dates)
+- Matched: Python, PyTorch
+- Missing: -  (full JD)
+- Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
+- ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
+- 📝 Knockout questions to expect (answered on the form, not graded from the resume): **On-site / in-office days**
+
 ## Persona AI: Engineer I, Autonomy (Other US)
 
 **Greenhouse mock: Good Match** ✅ PASS · match 0.66 = skills 0.60×0.6 + title 0.50×0.2 + experience 1.00×0.2 (asks 0 yrs; resume 2.5 yrs from job dates)
 - Matched: Python, C++, Data structures & algorithms
 - Missing: ROS  (full JD)
-- Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
-- ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
-- 📝 Knockout questions to expect (answered on the form, not graded from the resume): **On-site / in-office days**
-
-## Persona AI: Engineer I, Machine Learning (Other US)
-
-**Greenhouse mock: Partial Match** ❌ FAIL · match 0.57 = skills 0.50×0.6 + title 0.33×0.2 + experience 1.00×0.2 (asks 0 yrs; resume 2.5 yrs from job dates)
-- Matched: Python
-- Missing: PyTorch  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **On-site / in-office days**
@@ -317,9 +317,9 @@ Each resume is graded by a mock of the ATS its job is posted on (Workday for myw
 
 ## Arista Networks: Full Stack Application Developer (California)
 
-**Greenhouse mock: Good Match** ✅ PASS · match 0.72 = skills 0.86×0.6 + title 0.03×0.2 + experience 1.00×0.2 (asks 1 yrs; resume 2.5 yrs from job dates)
-- Matched: Python, TypeScript, JavaScript, React, REST APIs, Docker / containers, CI/CD, LLMs, AI agents, Security, Performance / real-time, Testing, Code review
-- Missing: Next.js, GCP  (full JD)
+**Greenhouse mock: Good Match** ✅ PASS · match 0.77 = skills 0.95×0.6 + title 0.03×0.2 + experience 1.00×0.2 (asks 1 yrs; resume 2.5 yrs from job dates)
+- Matched: Python, TypeScript, JavaScript, React, REST APIs, GCP, Docker / containers, CI/CD, LLMs, AI agents, Security, Performance / real-time, Testing, Code review
+- Missing: Next.js  (full JD)
 - Parsed: B.S., grad date **missing**, 2.5 yrs total / 0.3 yrs SWE-titled; Undergrad Researcher @ University of Washington; Software Engineering Intern @ Digital Omni Consulting; Teaching Assistant @ University of Washington
 - ⚠️ Parse issues: graduation date missing (Education has no date) -> autofill leaves it blank; graduation-window questions and filters can't see it
 - 📝 Knockout questions to expect (answered on the form, not graded from the resume): **Visa sponsorship**

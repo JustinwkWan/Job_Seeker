@@ -13,7 +13,7 @@ My AI network security agent. It is a ReAct agent in LangGraph that investigates
 
 ## Form notes
 
-Ashby form. Mock ATS Partial Match: PyTorch isn't on the resume (say which framework your LSTM used).
+Ashby form. PyTorch added Dec 9 (confirmed by Justin: NetSentinel).
 
 ## Location / work arrangement
 

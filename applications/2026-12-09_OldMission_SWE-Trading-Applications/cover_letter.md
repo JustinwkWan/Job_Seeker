@@ -13,7 +13,7 @@ As a software engineering intern at Digital Omni Consulting I built features on 
 
 For real-time data, I built a multiplayer poker game: a multi-threaded C++ server with a React and TypeScript client, where I implemented the WebSocket protocol (RFC 6455) from scratch and kept shared game state consistent across connections with mutexes. Getting state to stay correct across many clients at once is the problem I enjoyed most, and it is a big part of a trading screen.
 
-The posting asks for one to two years of professional experience. Mine is a summer internship plus projects and research, so I'd be at the start of that range. I've used MySQL rather than Postgres, I work on Linux with Docker and Kubernetes, and I use Claude Code while checking what it writes.
+The posting asks for one to two years of professional experience. Mine is a summer internship plus projects and research, so I'd be at the start of that range. I've used PostgreSQL in my poker server and in NetSentinel, my AI security agent, I work on Linux with Docker and Kubernetes, and I use Claude Code while checking what it writes.
 
 I'm willing to work from anywhere, including fully on-site in Chicago five days a week.
 
