@@ -1,0 +1,88 @@
+Software Engineer - Trading Applications 
+Old Mission is a global proprietary trading firm that leverages state-of-the-art technology and research to identify and execute profitable trading strategies across multiple asset classes around the world. Our offices in Chicago, New York, and London are all composed of naturally-curious individuals who thrive in a team environment and constantly strive for improvement.
+
+
+
+About the Position
+
+You'll build the applications traders across the firm use to work with our trading systems and make real-time decisions across asset classes, desks and regions. Our team owns the whole path from those systems to the trader's screen: React front ends, the Node services that stream data to them, the Electron desktop platform they run in, and the shared libraries underneath. Most of it is written in TypeScript. These apps handle large volumes of market and trading data, so performance and reliability shape every design decision. As the firm trades more products and enters new markets, they have to scale without getting slower or harder to use. This role is for engineers with 1–2 years of experience. You'll ship production code early and take on more ownership as you learn the systems and the business, with senior engineers reviewing your code and pairing with you along the way.
+
+
+
+What You'll Work On
+
+ - Build and improve trader-facing tools: pricing and order entry screens, real-time grids of orders, trades and positions, risk and limit controls, and RFQ workflows
+
+ - Write Node services that stream live data from our trading systems to the browser over WebSockets, and store and serve data from Postgres and ClickHouse
+
+ - Keep things fast: profile rendering, move heavy work into web workers, and keep high-volume data views responsive
+
+ - Work on our Electron desktop platform, which hosts every trading app: multi-window layouts, login and app launching
+
+ - Contribute to shared component libraries, build tooling and test infrastructure used across the firm
+
+ - Talk directly with traders to understand a problem, then ship a fix and keep improving it
+
+ - Help investigate and fix production issues alongside senior engineers
+
+
+
+What We're Looking For
+
+ - 1–2 years of professional experience building and shipping web applications
+
+ - Solid TypeScript and experience with React
+
+ - Some backend experience, such as building APIs or services in Node or another language
+
+ - Strong fundamentals: data structures, asynchronous programming, and how browsers and networks work
+
+ - You write tests and care that your code is easy for the next person to read
+
+ - Clear communication, a habit of asking questions early, and openness to feedback
+
+ - Curiosity about how trading works. No finance background needed.
+
+
+
+Nice to Haves
+
+ - SQL and Postgres
+
+ - WebSockets, Protocol Buffers or other real-time data work
+
+ - Electron or other desktop app development
+
+ - Web workers, Canvas or performance profiling
+
+ - Libraries such as Zustand, Redux, TanStack Query or AG Grid
+
+ - Linux, Docker or Kubernetes, and monorepo build tools like Bazel
+
+ - Using AI coding tools well, with good judgment about what they produce
+
+
+
+Benefits and Perks
+
+ - Fully paid Medical, Dental, Vision, Disability, and Life Insurance
+
+ - Fully stocked kitchen; free breakfast and lunch every day on-site
+
+ - Tuition Reimbursement Program
+
+ - 401(k) with employer match
+
+ - Paid Vacation, Sick, and Parental leaves
+
+ - Commuter and Flexible Spending Programs
+
+ - In office M-F with 10 remote days per year
+
+
+
+Base Salary Range
+
+$175,000 - $225,000 - Salaries are based on numerous factors such as skills, experience, and education. Our compensation package also includes a discretionary bonus and a comprehensive benefits program for full-time employees. For more information, reach out to your recruiter.
+
+Old Mission is not accepting unsolicited resumes from any staffing/search firms. All resumes submitted by staffing/search firms to any employee at Old Mission via-email, the Internet or directly without a valid signed search agreement will be deemed the sole property of Old Mission, and no fee will be paid in the event the candidate is hired by Old Mission.

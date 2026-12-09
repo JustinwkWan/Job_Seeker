@@ -1,0 +1,98 @@
+Security Engineer (Platform Security)
+  SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+
+  SECURITY ENGINEER (PLATFORM SECURITY) 
+
+ SpaceX is looking for a Security Engineer (Platform Security) to join Information Security to help protect and drive the SpaceX mission.
+
+ Information drives our business. We must protect the confidentiality, integrity, and availability of systems and processes across the enterprise, and defend against loss of control or confidence in our systems. This role builds and runs the shared security platforms behind SpaceX: identity, cloud guardrails, configuration, and the controls other teams use.
+
+  RESPONSIBILITIES: 
+
+ 
+ Design, build, and maintain the security platforms that protect SpaceX systems, networks, and data.
+
+ Stand up authentication and identity services, multi-factor authentication, and network access control identity.
+
+ Automate identity lifecycle for Information Security and partner organizations.
+
+ Run the backend infrastructure that these security platforms depend on.
+
+ Enforce cloud security policy, centralized configuration, and monitoring across the environments the platform covers.
+
+ Set and maintain secure configuration baselines for the platforms and the systems that use them.
+
+ Document what you run, keep it working, and advise other teams on how to use it.
+
+ Find gaps in the platform with security and IT, then ship software and deployment changes that reduce risk.
+
+ Deliver solutions that are scalable, repeatable, maintainable, and secure.
+
+ Coordinate with information security, IT, software, and other partners.
+
+ 
+  BASIC QUALIFICATIONS: 
+
+ 
+ Bachelor's degree in computer science or another STEM discipline; OR 2+ years of professional experience in security software development in lieu of a degree.
+
+ Experience with Python, Go, C#, C/C++, or Rust.
+
+ Experience designing and implementing security solutions for operating systems, distributed systems, or other enterprise / large-scale infrastructure.
+
+ 
+  PREFERRED SKILLS AND EXPERIENCE: 
+
+ 
+ Writing, shipping, and operating security platform software.
+
+ Identity platforms, including SSO, multi-factor authentication, and lifecycle automation.
+
+ SAML, OIDC, and OAuth.
+
+ Public key infrastructure (PKI) and related technologies.
+
+ Cloud security policy and guardrails in AWS, Azure, or GCP.
+
+ Centralized configuration, infrastructure-as-code, and monitoring.
+
+ Hardening Windows, Linux, and macOS to enterprise security controls.
+
+ Linux, Windows, and macOS system internals.
+
+ TCP/IP and UDP at the level needed to build and debug services.
+
+ Root-cause debugging under time pressure.
+
+ 
+  ADDITIONAL REQUIREMENTS: 
+
+ 
+ Must be willing to work extended hours and/or weekends as needed.
+
+ This role requires you to be onsite. Hybrid or remote work will not be considered.
+
+ Ability to pass Air Force background check for Cape Canaveral.
+
+ 
+  COMPENSATION AND BENEFITS: 
+
+Pay Range:
+Level 1: $140,000.00 - $175,000.00
+Level 2: $160,000.00 - $210,000.00
+
+
+
+ Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.
+
+ Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.
+   ITAR REQUIREMENTS: 
+
+ 
+ To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR  here .  
+
+ 
+ SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+ Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to  EEOCompliance@spacex.com  .  
+
