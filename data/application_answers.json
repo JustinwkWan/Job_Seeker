@@ -1,6 +1,6 @@
 {
   "_note": "Justin's saved answers for job application forms. Fill every field from here. Anything not covered: leave it blank, add it to questions_for_justin, ask him, then move his answer into the right section and delete it from questions_for_justin so he is never asked twice. Never press Submit: stop with only the Submit button left. Work authorization and self-ID are kept here at Justin's request (2026-11-30); the repo is public.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "contact": {
     "first_name": "Justin",
     "last_name": "Wan",
@@ -179,7 +179,16 @@
     "vercel_supabase_experience": "Metis Strategy (optional): years/depth of Vercel and Supabase experience.",
     "data_team_types_supported": "Marcus Thomas (optional): which team types have you supported through data engineering?",
     "optional_blank_fields": "Affirm (optional): name pronunciation, Twitter, other links. Is it OK to leave optional fields like these blank and still auto-submit?",
-    "phone_implies_text_consent": "Built Technologies: giving a phone number counts as consent to application texts, with no opt-out. OK to submit forms like this?"
+    "phone_implies_text_consent": "Built Technologies: giving a phone number counts as consent to application texts, with no opt-out. OK to submit forms like this?",
+    "salary_number_when_required": "Rocket Lab, Pathward, nCino, HireHawk, Global Lending Services, FanDuel (base + total) and Intelliguard x2 (2026-12-10) REQUIRE a salary/compensation number. What number should forms use (or is 'Negotiable' OK where the field is text)?",
+    "education_start_date": "Old Mission and MetroStar (2026-12-10) ask for your UW start month/year. MyGreenhouse has Sep 2022: is that right?",
+    "years_experience_excluding_internships": "Rocket Lab (2026-12-10): 'years of experience excluding internships' was entered as 0. Confirm.",
+    "fastapi_or_python_web_framework": "HireHawk (2026-12-10, required): have you built REST APIs with FastAPI or a similar Python framework (Flask/Django)? Yes/No.",
+    "healthcare_industry_experience": "Intelliguard (2026-12-10, required): any healthcare-industry experience? (Strong No / No / Yes / Strong Yes)",
+    "angular_experience": "Intelliguard (2026-12-10, required): recent Angular and React experience? (bank has React only)",
+    "aspnet_dependency_injection": "Intelliguard Full-Stack (2026-12-10, required): ASP.NET and dependency-injection experience?",
+    "graduation_date_option_march_2026": "Global Lending Services (2026-12-10, required): graduation options are Dec 2025 / Spring 2026 (May/June) / Summer 2026 / Dec 2026 / May 2027 / Other. Which for March 2026?",
+    "ai_use_in_built_project": "AgentDynamics (2026-12-10): 'Tell us about something you built, what you learned, and how you used AI to build it.' How did you use AI tools while building NetSentinel (or another project)?"
   },
   "job_specific": {
     "marcus_thomas": {
