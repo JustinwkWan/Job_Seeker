@@ -21,7 +21,7 @@
     "degree": "B.S. Computer Science",
     "major_gpa": "3.73",
     "overall_gpa": "3.59",
-    "graduation": "March 2026 (degree earned 2026-03-20, Winter quarter 2026)",
+    "graduation": "June 2026 (stated by Justin 2026-12-10 for all forms' graduation / end-date fields; replaces March 2026). Start: September 2022.",
     "graduation_on_resume": "No. Justin wants the graduation date kept OFF the resume; enter it only in form fields that ask for it.",
     "sat": "1450",
     "act": "None (did not take the ACT)",
@@ -32,8 +32,8 @@
     "transcript": "When a form asks for a transcript, upload Justin's unofficial UW transcript: 'Justin_Wan_UW_Unofficial_Transcript.pdf' in his private Google Drive (find it by title with the Drive connector and download it outside this repo). Never commit it: this repo is public.",
     "source_2026_12_08": "Overall GPA, graduation, campus and transcript: Justin chose to match his UW transcript on 2026-12-08 (replaces 3.68 / June 2026 / Seattle). Major GPA 3.73 kept at his request.",
     "start_date": "September 2022",
-    "end_date_on_forms": "June 2026 (stated by Justin 2026-12-10 for form education end-date fields)",
-    "source_2026_12_10": "UW start Sep 2022 and end June 2026 stated by Justin 2026-12-10 (note: 'graduation' above says March 2026 per transcript; confirm which to use for 'graduation date' questions)"
+    "end_date_on_forms": "June 2026",
+    "source_2026_12_10": "UW start Sep 2022, end/graduation June 2026 stated by Justin 2026-12-10 (replaces the 2026-12-08 March 2026 transcript choice; GPA 3.59, Bothell and transcript upload unchanged)"
   },
   "history": {
     "ever_worked_for_government": "No",
@@ -189,8 +189,7 @@
     "angular_experience": "Intelliguard (2026-12-10, required): recent Angular and React experience? (bank has React only)",
     "aspnet_dependency_injection": "Intelliguard Full-Stack (2026-12-10, required): ASP.NET and dependency-injection experience?",
     "graduation_date_option_march_2026": "Global Lending Services (2026-12-10, required): graduation options are Dec 2025 / Spring 2026 (May/June) / Summer 2026 / Dec 2026 / May 2027 / Other. Which for March 2026?",
-    "ai_use_in_built_project": "AgentDynamics (2026-12-10): 'Tell us about something you built, what you learned, and how you used AI to build it.' How did you use AI tools while building NetSentinel (or another project)?",
-    "education_end_date_conflict": "Justin said 2026-12-10 UW ended June 2026, but on 2026-12-08 he chose March 2026 to match his transcript (degree earned 2026-03-20). Which should forms use for graduation / end date?"
+    "ai_use_in_built_project": "AgentDynamics (2026-12-10): 'Tell us about something you built, what you learned, and how you used AI to build it.' How did you use AI tools while building NetSentinel (or another project)?"
   },
   "job_specific": {
     "marcus_thomas": {
