@@ -30,7 +30,10 @@
     "campus": "University of Washington Bothell, Bothell, WA, USA",
     "degree_on_transcript": "B.S. Computer Science & Software Engineering (pick this where a form offers it; otherwise Computer Science)",
     "transcript": "When a form asks for a transcript, upload Justin's unofficial UW transcript: 'Justin_Wan_UW_Unofficial_Transcript.pdf' in his private Google Drive (find it by title with the Drive connector and download it outside this repo). Never commit it: this repo is public.",
-    "source_2026_12_08": "Overall GPA, graduation, campus and transcript: Justin chose to match his UW transcript on 2026-12-08 (replaces 3.68 / June 2026 / Seattle). Major GPA 3.73 kept at his request."
+    "source_2026_12_08": "Overall GPA, graduation, campus and transcript: Justin chose to match his UW transcript on 2026-12-08 (replaces 3.68 / June 2026 / Seattle). Major GPA 3.73 kept at his request.",
+    "start_date": "September 2022",
+    "end_date_on_forms": "June 2026 (stated by Justin 2026-12-10 for form education end-date fields)",
+    "source_2026_12_10": "UW start Sep 2022 and end June 2026 stated by Justin 2026-12-10 (note: 'graduation' above says March 2026 per transcript; confirm which to use for 'graduation date' questions)"
   },
   "history": {
     "ever_worked_for_government": "No",
@@ -65,7 +68,7 @@
     "willing_to_relocate": "Yes, willing to work from anywhere",
     "willing_to_work_onsite": "Yes, fully on-site",
     "earliest_start_date": "Two weeks from the date of the application (same for every position)",
-    "salary_expectation": "Open / negotiable",
+    "salary_expectation": "80th percentile of the posted pay band: min + 0.8 x (max - min), rounded to the nearest $1,000 (stated by Justin 2026-12-10). Use the band on the posting (base pay band when base and total are both asked; apply the same rule to the total-comp band if one is posted).",
     "how_did_you_hear": "LinkedIn",
     "source": "Stated by Justin 2026-11-30",
     "cover_letter_location_line": "Always state he is willing to work from anywhere (stated by Justin 2026-11-30)",
@@ -80,7 +83,7 @@
     "consider_for_other_openings": "Yes",
     "unavailable_days_or_times": "None",
     "preferred_contact_method": "Email",
-    "numeric_salary_field": "Leave blank if optional; if a number is required, stop and ask Justin",
+    "numeric_salary_field": "Use the 80th-percentile rule from salary_expectation. If the posting shows no band, leave blank if optional; if required, stop and ask Justin.",
     "drives_has_license": "Yes",
     "internal_only_roles_ok": "Yes (e.g. Metis Strategy internal AI Engineer)",
     "source_2026_12_03": "Stated by Justin 2026-12-03",
@@ -180,15 +183,14 @@
     "data_team_types_supported": "Marcus Thomas (optional): which team types have you supported through data engineering?",
     "optional_blank_fields": "Affirm (optional): name pronunciation, Twitter, other links. Is it OK to leave optional fields like these blank and still auto-submit?",
     "phone_implies_text_consent": "Built Technologies: giving a phone number counts as consent to application texts, with no opt-out. OK to submit forms like this?",
-    "salary_number_when_required": "Rocket Lab, Pathward, nCino, HireHawk, Global Lending Services, FanDuel (base + total) and Intelliguard x2 (2026-12-10) REQUIRE a salary/compensation number. What number should forms use (or is 'Negotiable' OK where the field is text)?",
-    "education_start_date": "Old Mission and MetroStar (2026-12-10) ask for your UW start month/year. MyGreenhouse has Sep 2022: is that right?",
     "years_experience_excluding_internships": "Rocket Lab (2026-12-10): 'years of experience excluding internships' was entered as 0. Confirm.",
     "fastapi_or_python_web_framework": "HireHawk (2026-12-10, required): have you built REST APIs with FastAPI or a similar Python framework (Flask/Django)? Yes/No.",
     "healthcare_industry_experience": "Intelliguard (2026-12-10, required): any healthcare-industry experience? (Strong No / No / Yes / Strong Yes)",
     "angular_experience": "Intelliguard (2026-12-10, required): recent Angular and React experience? (bank has React only)",
     "aspnet_dependency_injection": "Intelliguard Full-Stack (2026-12-10, required): ASP.NET and dependency-injection experience?",
     "graduation_date_option_march_2026": "Global Lending Services (2026-12-10, required): graduation options are Dec 2025 / Spring 2026 (May/June) / Summer 2026 / Dec 2026 / May 2027 / Other. Which for March 2026?",
-    "ai_use_in_built_project": "AgentDynamics (2026-12-10): 'Tell us about something you built, what you learned, and how you used AI to build it.' How did you use AI tools while building NetSentinel (or another project)?"
+    "ai_use_in_built_project": "AgentDynamics (2026-12-10): 'Tell us about something you built, what you learned, and how you used AI to build it.' How did you use AI tools while building NetSentinel (or another project)?",
+    "education_end_date_conflict": "Justin said 2026-12-10 UW ended June 2026, but on 2026-12-08 he chose March 2026 to match his transcript (degree earned 2026-03-20). Which should forms use for graduation / end date?"
   },
   "job_specific": {
     "marcus_thomas": {
