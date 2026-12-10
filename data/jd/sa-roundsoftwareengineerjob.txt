@@ -1,0 +1,54 @@
+Ground Software Engineer
+ Overview
+ Barrios Technology is an engineering solutions partner with more than 45 years of experience supporting NASA and the commercial space industry. We deliver innovative engineering, software, and technology integration services nationwide. Barrios fosters a people-focused culture that values creativity, diversity, professional growth, and a healthy work–life balance. 
+ Exciting opportunities and partnerships molding the future of space exploration have led to the need for Software Engineers with expertise in Ground Software at Barrios Technology. Working alongside our commercial spaceflight partners, our team is positioned to contribute to the future of space exploration. The successful candidate will have the opportunity to play a role in various space endeavors with our partners that include NASA, Intuitive Machines, Axiom Space, Lockheed Martin, and others.
+ Responsibilities
+ The Ground Software Engineer will:
+ Develop web-based ground systems for commanding, telemetry monitoring, and mission planning
+ Own the full software development lifecycle, including design, implementation, testing, deployment, and operational support
+ Contribute to Agile development cycles, including sprint planning, integration, and verification activities
+ Collaborate with Mission Operations teams to support system integration and readiness
+ Support mission operations simulations
+ Integrate software solutions in a multi-disciplinary engineering team
+ Interface with hardware design and development teams
+ Provide technical input during major milestones and program reviews
+ Perform other duties as assigned
+ Qualifications
+ Required Education/Experience/Skills: 
+ BS degree in Software Engineering, Computer Engineering, Technology, Physics, or Math from an accredited institution, plus one (1) year of related software development experience.
+ Experience with Git-based platforms (e.g., GitLab, GitHub)
+ Experience in at least one backend Framework (ASP.NET, Flask, etc)
+ Proficiency with Linux commands, system tools, and bash scripting
+ Proficiency in object-oriented programming (e.g., C/C++)
+ Experience working on cross-disciplinary engineering teams
+ Strong communication, coordination, and presentation skills
+ Proven ability to collaborate effectively with customers and stakeholders
+ Preferences: 
+ Hardware/software integration experience
+ Experience supporting spaceflight programs
+ Experience working in a real-time console or operations center environment
+ Familiarity with CMMI frameworks
+ Experience with software architecture and system design
+ Experience with Agile development methodologies
+ Experience with product lifecycle tools (e.g., JIRA, JAMA)
+ Experience with containerization technologies (e.g., Docker)
+ Experience with cloud platforms (e.g., AWS)
+ Experience with data visualization tools (e.g., Grafana)
+ Master's degree in related field
+ Essential Requirements  
+ Must be a U.S. Citizen and successfully complete a U.S. government background investigation.
+ Applicant selected may be subject to government security investigation and must meet eligibility requirements for access to classified information.
+ Work may involve sitting for extended periods.
+ May require lifting and carrying up to 25 lb.
+ Must have sufficient mobility to enter areas of test facilities where necessary.
+ Generally, an office environment but can involve inside or outside work depending on task.
+ Standard office equipment (PC, telephone, fax, etc.)
+ Regular attendance in accordance with established work schedule is critical.
+ Ability to work outside normal schedule and adjust schedule to meet peak periods and surge requirements when required.
+ Must be able to work in a team atmosphere.
+ Must put forward a professional behavior that enhances productivity and promotes teamwork and cooperation.
+ Grooming and dress must be appropriate for the position and must not impose a safety risk/hazard to the employee or others.
+ This position may require some commuting and traveling to other installations as needed.
+   Don’t miss out on this great opportunity; for immediate consideration, apply now! 
+ Barrios Technology is a drug-free workplace, which is imperative to the health and safety of all employees and is required as a condition of receiving contracts from federal agencies. Please remember that regardless of the legalization of marijuana in several states, possession and use continues to be illegal under the federal Controlled Substances Act. This includes the use of some CBD products. A post-offer, pre-employment drug test is a condition of employment.
+ Barrios Technology is an Equal Employment Employer.  All qualified applicants will receive consideration for employment without regard to race, color, religion, disability, sex, sexual orientation, gender identity or expression, age, national origin, veteran status, genetic information, union status and/or beliefs, or any other characteristic protected by federal, state, or local law.

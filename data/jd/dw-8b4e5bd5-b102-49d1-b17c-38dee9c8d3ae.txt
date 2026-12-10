@@ -1,0 +1,53 @@
+Software Engineer
+ Emerson's Test & Measurement business helps engineers solve some of the world's most complex challenges through industry-leading test, measurement, and analytics solutions. Our Product R&D team develops cloud-native software that enables customers to collect, analyze, and act on engineering and manufacturing data at scale.
+ We are looking for a motivated entry-level software engineer to join our team and help build the next generation of software products and services. This is an excellent opportunity for a recent graduate or early-career engineer to develop technical skills while contributing to real products used by customers around the world.
+ In This Role, Your Responsibilities Will Be:
+ - Design, develop, test, and maintain software features for cloud-connected applications and services.
+ - Collaborate with software engineers, product managers, UX designers, and quality engineers throughout the software development lifecycle.
+ - Participate in Agile team activities including sprint planning, standups, backlog refinement, and retrospectives.
+ - Write clean, maintainable, and well-tested code.
+ - Develop automated unit and integration tests to ensure product quality.
+ - Assist in troubleshooting, debugging, and resolving software defects.
+ - Contribute to code reviews and incorporate feedback from peers and mentors.
+ - Document technical decisions, design considerations, and implementation details.
+ - Build familiarity with cloud technologies, containerized applications, and modern software development practices.
+ - Learn and apply security, reliability, and compliance requirements throughout the software lifecycle.
+ Who You Are:
+ You are passionate about software development and eager to learn from experienced engineers. You enjoy solving problems, collaborating with others, and continuously improving your technical skills. You take ownership of assigned work, seek feedback, and approach challenges with curiosity and persistence. You value high-quality software, strong teamwork, and continuous improvement. You are excited to grow your career while contributing to products that help engineers and manufacturers operate more efficiently.
+ For This Role, You Will Need:
+ - Bachelor's degree in Computer Science, Computer Engineering, Software Engineering, or a related technical field.
+ - 0 - 2 years of relevant industry experience; recent graduates, December 2026 grads, or early-career professionals are encouraged to apply.
+ - Strong understanding of object-oriented programming and software engineering fundamentals.
+ - Experience with at least one modern programming language such as C#, TypeScript, Java, Python, or C++.
+ - Familiarity with source control systems such as Git.
+ - Understanding of data structures, algorithms, and debugging techniques.
+ - Strong written and verbal communication skills.
+ Preferred Qualifications That Set You Apart:
+ - Internship, co-op, personal project, open-source software development experience, or early-career professional experience.
+ - Exposure to cloud platforms such as AWS or Azure.
+ - Experience with C# and the .NET ecosystem.
+ - Familiarity with web application development and REST APIs.
+ - Understanding of microservice-based application architecture and distributed systems concepts.
+ - Experience using modern development tools, testing frameworks, or CI/CD pipelines.
+ - Knowledge of container technologies such as Docker or Kubernetes.
+ - Exposure to AI-assisted development tools such as GitHub Copilot, Claude Code, Codex, or similar agentic development tools.
+ - Coursework or project experience involving distributed systems, databases, or software architecture.
+ Our Culture & Commitment to You:
+ At Emerson, we prioritize a workplace where every employee is valued, respected, and empowered to grow. We foster an environment that encourages innovation, collaboration, and diverse perspectives—because we know that great ideas come from great teams. Our commitment to ongoing career development and growing an inclusive culture ensures you have the support to thrive. Whether through mentorship, training, or leadership opportunities, we invest in your success so you can make a lasting impact. We believe diverse teams, working together are key to driving growth and delivering business results.
+ We recognize the importance of employee wellbeing. We prioritize providing flexible, competitive benefits plans to meet you and your family’s physical, mental, financial, and social needs. We provide a variety of medical insurance plans, with dental and vision coverage, Employee Assistance Program, 401(k), tuition reimbursement, employee resource groups, recognition, and much more. Our culture offers flexible time off plans, including paid parental leave (maternal and paternal), vacation and holiday leave.
+ WHY EMERSON
+ Our Commitment to Our People
+ At Emerson, we are motivated by a spirit of collaboration that helps our diverse, multicultural teams across the world drive innovation that makes the world healthier, safer, smarter, and more sustainable. And we want you to join us in our bold aspiration.
+ We have built an engaged community of inquisitive, dedicated people who thrive knowing they are welcomed, trusted, celebrated, and empowered to solve the world’s most complex problems — for our customers, our communities, and the planet. You’ll contribute to this vital work while further developing your skills through our award-winning employee development programs. We are a proud corporate citizen in every city where we operate and are committed to our people, our communities, and the world at large. We take this responsibility seriously and strive to make a positive impact through every endeavor.
+ At Emerson, you’ll see firsthand that our people are at the center of everything we do. So, let’s go. Let’s think differently. Learn, collaborate, and grow. Seek opportunity. Push boundaries. Be empowered to make things better. Speed up to break through. Let’s go, together.
+ Work Authorization
+ Emerson will only employ those who are legally authorized to work in the United States. This is not a position for which sponsorship will be provided. Individuals with temporary visas such as E, F-1(including those with OPT or CPT) , H-1, H-2, L-1, B, J or TN, or who need sponsorship for work authorization now or in the future, are not eligible for hire.
+ Equal Opportunity Employer
+ Emerson is an Equal Opportunity/Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to sex, race, color, religion, national origin, age, marital status, political affiliation, sexual orientation, gender identity, genetic information, disability or protected veteran status. We are committed to providing a workplace free of any discrimination or harassment.
+ Accessibility Assistance or Accommodation
+ If you have a disability and are having difficulty accessing or using this website to apply for a position, please contact: idisability.administrator@emerson.com .
+ ABOUT EMERSON
+ Emerson is a global leader in automation technology and software. Through our deep domain expertise and legacy of flawless execution, Emerson helps customers in critical industries like life sciences, energy, power and renewables, chemical and advanced factory automation operate more sustainably while improving productivity, energy security and reliability.
+ With global operations and a comprehensive portfolio of software and technology, we are helping companies implement digital transformation to measurably improve their operations, conserve valuable resources and enhance their safety.
+ We offer equitable opportunities, celebrate diversity, and embrace challenges with confidence that, together, we can make an impact across a broad spectrum of countries and industries. Whether you’re an established professional looking for a career change, an undergraduate student exploring possibilities, or a recent graduate with an advanced degree, you’ll find your chance to make a difference with Emerson. Join our team – let’s go!
+ No calls or agencies please.

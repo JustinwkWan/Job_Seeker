@@ -1,0 +1,19 @@
+Full Stack Software Engineer (Java / Spring Boot) - W2
+ We provide Recruitment and Staffing services to many industries and domain through our innovative and customized solutions and passionate commitment to research. Ability to understand the hiring strategies, availability of talent and compensation benchmarking makes us proud hiring partner for various industries. We work as trusted business partners and always strive to deliver the most value and highest return on investment for our clients. We are highly trained business professionals with strong understanding of clients need. We work closely with the leading staffing trade associations, training, and research organizations to ensure we are knowledgeable of the latest industry trends and technologies.
+
+ Required Skills / Qualifications 
+ Core Skills
+• Strong programming experience in Java
+• Hands-on experience with Spring Boot for backend application development
+• Strong hands-on experience with Angular (TypeScript, HTML, CSS)
+• Hands-on experience with Oracle Database
+• Experience with Kafka messaging and event-driven patterns
+• Experience building and consuming REST APIs across full stack
+• Experience implementing WebSocket-based real-time communication
+• Experience with Hazelcast for distributed caching or in-memory data grid solutions
+ Regards, 
+ Mohammed ilyas, 
+ PH - 229-264-4024 or text - 229-469-1455 or you can share the updated resume at Mohammed@vtekis. com 
+
+
+ All your information will be kept confidential according to EEO guidelines.

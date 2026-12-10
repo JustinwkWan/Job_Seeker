@@ -1,0 +1,58 @@
+Physical AI and Construction Autonomy: Robotics, Simulation and Software Engineering
+ Career Area: 
+Enterprise Cross Functional, Technology, Digital and Data 
+ Job Description: 
+ Your Work Shapes the World at Caterpillar Inc. 
+ When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other.  We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.
+ Launch your career while helping build the connected technologies that power some of the world's most iconic machines. At Caterpillar, you'll work on products used around the globe, collaborate with talented engineers, and accelerate your growth through hands-on development, mentorship, and meaningful project ownership from day one. This opportunity is ideal for those building foundational skills, generally within the first 24 months of their career.  
+ Within the Autonomous and Intelligent Systems function, the Physical AI and Construction Autonomy teams are working with machine and jobsite autonomy through AI simulation, training and deployment ecosystem for construction and mining.​   
+ How you'll make an impact:   
+ You'll have the opportunity to contribute to projects shaping the future of robotics, artificial intelligence, and autonomous technology. Depending on your team and project assignment, you may work on developing and testing software, building AI-powered solutions, training machine learning models, creating simulation environments, or improving the quality of data used to support autonomous systems.   
+ You may also gain experience with cloud technologies, software integration, user interface testing, and deploying autonomous solutions onto real-world equipment. You'll collaborate with engineers and technical experts to solve meaningful challenges, explore emerging technologies, and contribute to solutions that help advance how machines operate in the real world.  
+ When you join the Physical AI and Construction Autonomy teams, you will focus on building technical abilities for Physical AI on one of the following teams; Data Engineering & Simulation​, ​AI Autonomy & Robotics​ or Platform Common Services.​​  
+   What You'll Have: Skills and Experiences    
+ Data Engineering & Simulation​ : Python, C++, C, Cloud (AWS/Azure), NVIDIA Omniverse and Isaac Sim, digital twins, synthetic data, Python / SQL pipelines, cloud data platforms, physics simulation, and Linux.  
+ ​ AI Autonomy & Robotics​ : Python, C++, ROS2​/ROS, robotics, including classical or learned approaches, VLA, VLM, Yolo, NVIDIA, Computer Vision, machine learning, Agentic AI, Cloud (AWS/Azure) RL and imitation learning.  
+ Platform Common Services​​ : Pyton, C++, Java, Spring Boot, Python, microservices and APIs, AWS, Docker, Kubernetes, CI/CD, ROS2, Git, physical AI, Agentic AI, Claude, Cursor, Devin, Linux, NVIDIA simulation, LanGraph, AI security and governance, debugging and testing, software engineering, cloud infrastructure and distributed systems.  
+ Top Candidates May Have:      
+ Bachelor’s degree or higher in Robotics Engineering, Computer Science, Computer Engineering, Data Science / AI Engineering, Software Engineering, Systems Engineering, Mechatronics Engineering or related degree (selected candidates must complete their degree by their start date)     
+ 0-2 years of relevant experience related to this field (internships or academic projects are a plus)     
+ Minimum cumulative GPA requirement 3.0/ 4.0 (no rounding)      
+ Experience with robotics, autonomy, mechatronics, or embedded systems through a capstone, internship, research, work experience    
+ Building, programming, testing, or integrating autonomous robots, machines, vehicles, or sensor-based systems     
+ Experience using simulation, modeling, or digital twin tools to validate machine behavior, controls, or system performance     
+ Applying AI/ML, computer vision, data analytics, or cloud-based tools to solve engineering problems     
+ Debugging complex hardware/software systems and move prototypes toward reliable, production-ready solutions   
+ Additional Information:      
+ Locations for this position are typically Dallas TX, Peoria IL  
+ Basic relocation may be available, depending on relocation qualifications      
+ Sponsorship now or in the future is NOT available for this position 
+ Summary Pay Range: 
+$89,210.00 - $144,960.00 
+ Compensation and benefits offered may vary depending on multiple individualized factors, job level, market location, job-related knowledge, skills, individual performance and experience. Please note that salary is only one component of total compensation at Caterpillar. 
+ Benefits: 
+ Subject to plan eligibility, terms, and guidelines. This is a summary list of benefits.
+ Medical, dental, and vision benefits*
+ Paid time off plan (Vacation, Holidays, Volunteer, etc.)*
+ 401(k) savings plans*
+ Health Savings Account (HSA)*
+ Flexible Spending Accounts (FSAs)*
+ Health Lifestyle Programs*
+ Employee Assistance Program*
+ Voluntary Benefits and Employee Discounts*
+ Career Development*
+ Incentive bonus*
+ Disability benefits
+ Life Insurance
+ Parental leave
+ Adoption benefits
+ Tuition Reimbursement
+ * These benefits also apply to part-time employees
+This position requires working onsite five days a week.  
+Relocation is available for this position.  
+Visa Sponsorship is not available for this position.  
+ Posting Dates: 
+December 9, 2026 - December 21, 2026 
+ Any offer of employment is conditioned upon the successful completion of a drug screen.
+ Caterpillar is an Equal Opportunity Employer, Including Veterans and Individuals with Disabilities.  Qualified applicants of any age are encouraged to apply.
+ Not ready to apply? Join our Talent Community .

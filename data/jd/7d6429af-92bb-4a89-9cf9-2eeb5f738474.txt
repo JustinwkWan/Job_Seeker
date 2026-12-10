@@ -1,0 +1,54 @@
+Analytics Engineer I
+ GROW WITH US: 
+Tandem Diabetes Care creates new possibilities for people living with diabetes, their loved ones, and their healthcare providers through a positively different experience. We’d love for you to team up with us to “innovate every day,” put “people first,” and take the “no-shortcuts” approach that has propelled us to become a leader in the diabetes technology industry.
+ STAY AWESOME: 
+Tandem Diabetes Care is proud to manufacture and sell the Tandem Mobi system and t:slim X2 insulin pump with Control-IQ+ technology — an advanced predictive algorithm that automates insulin delivery. But we’re so much more than that. Our company’s human-centered approach to design, development, and support delivers innovative products and services for people who use insulin. Because many of our own team members live with diabetes, or have a loved one impacted by diabetes, the work is personal, and we are committed to the cause. Learn more at tandemdiabetes.com 
+ A DAY IN THE LIFE: 
+The Analytics Engineering team at Tandem transforms data from disparate systems into reliable, accessible information that supports informed decisions and business outcomes. The Analytics Engineer I develops foundational skills in dimensional data modeling and supports the design, development, testing, and documentation of data models within the Unified Data Platform (UDP) on Databricks. Working with guidance from experienced team members, this role partners with stakeholders to understand data needs, contributes to data quality, and helps maintain user-friendly data products. 
+ Analytics Engineer I's at Tandem are also responsible for:
+ PRIMARY DUTIES & RESPONSIBILITIES: 
+ Design, build, and maintain dimensional data models in Databricks to turn raw data into reliable, easy-to-use structures.
+ Follow established software development workflows and team standards while continuously applying feedback to improve work quality.
+ Partner with stakeholders and senior teammates to understand business data needs and translate them into clear technical requirements.
+ Build and roll out technical solutions to handle routine data access and modeling needs.
+ Work alongside the Data Infrastructure team to test and validate data model logic, architecture, and overall performance.
+ Guide end-users through model testing to make sure the data is accessible and intuitive to work with.
+ Run data validation checks to ensure accurate outputs, catching and escalating source-system or quality issues early.
+ Write and update documentation covering data models, calculated fields, business context, and technical details.
+ Help build, iterate on, and maintain dashboards and downstream data products.
+ Collaborate on defining business metrics, tracking KPIs, and folding stakeholder feedback into ongoing updates.
+ WHEN & WHERE YOU’LL WORK: 
+ Remote: This position is fully remote and open to candidates within the United States.  Equipment for the role will be provided and training will occur virtually. 
+ WHAT YOU’LL NEED: 
+ Foundational knowledge of dimensional modeling concepts, including star and snowflake schemas.
+ Working knowledge of SQL and relational database concepts.
+ Familiarity with cloud-based data warehousing or analytics platforms; Databricks experience preferred.
+ Familiarity with Git/source control and command-line tools.
+ Basic understanding of data architecture, data warehousing, and business intelligence tools such as Power BI or Tableau.
+ Ability to analyze defined data problems, follow established procedures, and seek guidance when appropriate.
+ Ability to communicate technical information clearly and collaborate with technical and non-technical partners.
+ Strong attention to detail, organization, and commitment to data quality.
+ Ability to manage assigned priorities and incorporate feedback in a fast-paced environment.
+ EXTRA AWESOME: 
+ B.S. in Computer Science, Data Science, or equivalent combination of education and relevant experience.
+ No previous professional experience required; academic, internship, or project experience in data modeling, analytics engineering, or a related field preferred.
+ Experience using SQL or developing data models through coursework, internships, or projects preferred.
+ COMPENSATION & BENEFITS: 
+ The starting base pay range for this position is $66,200 - $82,8000 annually. Base pay will vary based on job-related knowledge, skills, experience and may also fluctuate depending on candidate’s location and the overall job market. In addition to base pay, Tandem offers a competitive compensation package that includes bonus and a robust benefits package.
+ Tandem offers health care benefits such as medical, dental, vision available your first day, as well as health savings accounts and flexible saving accounts.  You’ll also receive 11 paid holidays per year, a minimum of 20 days of paid time off (with accrual starting on day 1) and you will have access to a 401k plan with company match as well as an Employee Stock Purchase plan.  Learn more about Tandem’s benefits here !
+ YOU SHOULD KNOW:  
+ Qualified applicants with arrest or conviction records will be considered for employment in accordance with applicable state and local Fair Chance laws and regulations. A conditional offer of employment from Tandem is contingent upon successful completion of a pre-employment screening process comprised of a drug test (excluding marijuana) and background check, which includes a review of criminal history information.
+ Tandem has good cause to conduct a review of criminal history information of candidates for this position, as this role may involve access to proprietary, sensitive and/or confidential information, including customer protected health information. This review is required to ensure that individuals in such roles uphold high standards of trust and integrity so as to protect the interests of our customers, employees, and stakeholders.
+ SPONSORSHIP:  
+ Applicants must be authorized to work for any employer in the U.S. We are unable to sponsor or take over sponsorship of an employment Visa at this time.
+ WHY YOU’LL LOVE WORKING HERE: 
+At Tandem, we believe joy fuels excellence. That's why we've built a workplace that celebrates your achievements and  supports your well-being. Our team thrives on pushing boundaries and fostering growth, all while maintaining a spirit of fun and camaraderie.  This is just one of the ways we stay awesome! Explore the benefits and reasons to love Tandem at https://www.tandemdiabetes.com/careers .
+ BE YOU, WITH US! 
+ We embrace the value that every single one of us brings to the table.  But sometimes we forget that when we don’t meet 100% of a job description’s criteria – maybe you’re feeling that way right now? We encourage you to apply anyway.  Because we want you to be you, with us. 
+ Tandem is firmly committed to being an equal opportunity employer and does not discriminate on the basis of age, disability, sex, race, religion or belief, gender identity or expression, marriage/civil partnership, pregnancy/maternity, or sexual orientation.  We are an inclusive organization, and we welcome applications from a wide range of candidates.  Selection for roles will be based on individual merit alone. 
+ REFERRALS: 
+We love a good referral! If you know someone who would be a great fit for this position, please share! 
+ APPLICATION DEADLINE:  
+The position will be posted until a final candidate is selected for the requisition or the requisition has a sufficient number of applications.
+ Make a move that matters. Join Tandem Diabetes Care, where we're turning challenges into triumphs every day and where your talents will help shape a healthier, happier tomorrow. 
+ #LI-KT1 #LI-Remote 

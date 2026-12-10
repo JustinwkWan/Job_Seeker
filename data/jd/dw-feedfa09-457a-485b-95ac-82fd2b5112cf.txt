@@ -1,0 +1,40 @@
+Systems Engineer I
+ As a System Engineer I at Honeywell Aerospace, you’ll help develop and verify the core graphics systems that power aircraft cockpit displays. With guidance from experienced engineers, you’ll learn how system requirements translate into hardware and software interfaces, how those interfaces are tested in the lab, and how test results support certification. This entry-level role is open to recent graduates; prior professional avionics experience is not required.
+ You will report directly to our Engineering Manager and you’ll work out of our Phoenix, AZ location on a Hybrid work schedule.
+ Key Responsibilities
+ - Draft and update system requirements and interface documentation for avionics display and graphics functions under engineer review.
+ - Maintain links between requirements, test cases, and verification results so the team can see how each requirement is verified.
+ - Help prepare and run integration and verification tests on lab benches or in simulation. Compare observed behavior with expected results and document discrepancies.
+ - Work with hardware, software, and test engineers to reproduce issues, collect logs and test data, and verify fixes.
+ - Participate in technical reviews and help prepare engineering documentation and verification evidence for safety and certification reviews.
+ YOU MUST HAVE
+ - Bachelor’s degree from an accredited institution in a technical discipline such as science, technology, engineering, mathematics
+ - Foundational understanding of embedded systems, hardware–software interfaces, or systems engineering principles.
+ - Ability to break down a technical problem, interpret test results, and communicate findings clearly in writing and in team discussions.
+ - Relevant experience may come from coursework, capstone projects, research, internships, co-ops, or personal projects.
+ WE VALUE
+ - Exposure to cockpit displays, embedded graphics, rendering pipelines, or real-time systems.
+ - Familiarity with requirements management, test scripting, or lab debugging tools.
+ - Introductory awareness of aircraft systems development assurance or airborne software guidance such as DO-178C . [faa.gov]
+ US PERSON REQUIREMENTS
+ Due to compliance with U.S. export control laws and regulations, candidate must be a U.S. Person, which is defined as, a U.S. citizen, a U.S. permanent resident, or have protected status in the U.S. under asylum or refugee status or have the ability to obtain an export authorization.
+ BENEFITS
+ Beyond a performance-driven salary, you'll work alongside dedicated experts on technology that's advancing aviation. As a Honeywell Aerospace employee, you're eligible for a comprehensive benefits package that includes:
+ - Employer-subsidized medical, dental, vision and life insurance
+ - •Short-term and long-term disability coverage
+ - •401(k) match, flexible spending accounts and health savings accounts
+ - •Employee assistance program and educational assistance
+ - •Parental leave and 12 paid holidays
+ - •Paid time off for vacation, personal and sick time
+ Explore your benefits: https://honeywellaerospacebenefits.com/
+ ABOUT HONEYWELL AEROSPACE
+ Join a company that's reintroducing itself to the aviation community we've helped advance for more than a century. At Honeywell Aerospace (NASDAQ: HONA), we're launching as an independent, publicly traded aerospace and defense company built on a legacy of operational excellence and mission-focused execution.
+ Our new brand identity pairs that heritage with real momentum, as we build technology that helps pilots navigate with confidence, aircraft operate more efficiently, and operators stay ahead of change. With our systems on board 90% of the world's aircraft, your work here has reach that's rare to find anywhere else.
+ Focusing on our customers, investing in innovation, and building a culture of accountability and performance is how we're shaping what comes next.
+ Every horizon. Every mission. Every day.
+ ABOUT THE BUSINESS UNIT
+ Honeywell Aerospace products and services are found on aircraft across commercial aviation, defense and space — from engines and cockpit electronics to cabin systems, mechanical components and connectivity solutions. Our technology helps operators fly more safely, reduce fuel consumption, improve on-time performance and deliver a better experience for the people on board.
+ As aviation continues to evolve, we're also developing systems to support autonomous and supersonic platforms, bringing the same focus on safety and efficiency to the next era of flight. With approximately 36,000 employees worldwide and net sales of $17.4B in 2025, Honeywell Aerospace is one of the largest dedicated aerospace companies in the world. Explore our businesses: https://www.honeywellaerospace.com
+ Electronic Solutions develops the avionics, navigation systems, sensors and electromagnetic defense technology that help aircraft perform safely and with precision. Our systems are on board 90% of the world's aircraft — serving commercial aviation, defense and space operators from integrated flight deck platforms with 30-plus years in service to radiation-hardened systems trusted for human spaceflight.
+ The application period for the job is estimated to be 40 days from the job posting date; however, this may be shortened or extended depending on business needs and the availability of qualified candidates. Posting Date: 12/9/2026
+ #LI-Hybrid

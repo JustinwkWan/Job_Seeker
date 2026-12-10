@@ -1,0 +1,41 @@
+Associate Software Engineer - AWS Platform
+ Curious Minds. Bold Ideas. Extraordinary Impact .
+We're transforming financial services through bold innovation and relentless execution. You bring the ideas and drive. We'll build what's next — together.
+ Job Summary 
+ nCino is looking for an Associate Software Engineer to join the AWS Platform team and help shape the cloud foundation behind our products. The work begins with approachable tickets, then grows in size and complexity as confidence builds. Most days are spent writing clean, well tested code, reviewing changes with teammates, and sharing progress along the way. Experienced engineers are close by to talk through design choices and answer questions. AI tools are part of the everyday toolkit for code generation, testing, and debugging.
+ Responsibilities 
+ Actively learn software development principles and collaborate effectively with the team.
+ Adhere to code standards and our development process while actively improving both coding skill and domain knowledge.
+ Perform careful code reviews, seek help when needed, provide transparent status updates, and participate actively in team meetings.
+ Gradually handle more complex tasks with input from experienced engineers and gaining independence.
+ Demonstrate commitment to system hygiene by writing clean, maintainable code, automated testing, and adherence to coding standards.
+ Gain a clear understanding of the defined software retirement process and adhere to it when necessary.
+ Demonstrate commitment to system hygiene by writing clean, maintainable code and adhering to coding standards.
+ Seek out mentorship to grow their own experience.
+ Contribute to conversations based on organizational strategy and principles with their teammates when appropriate.
+ Progressively handle more complex tickets
+ Demonstrated passion in growing technical expertise and understanding within product domain.
+ Leverage AI tools and techniques to enhance software development activities, including code generation, testing, debugging, and optimization.
+ Apply AI insights to identify patterns, automate repetitive tasks, and improve overall development efficiency and product quality.
+ Evaluate and integrate AI/ML capabilities where appropriate to strengthen product functionality and user experience.
+ Maintain awareness of emerging AI trends and best practices to inform continuous learning and innovation.
+ Qualifications 
+ Required:
+ Bachelor’s Degree in Computer Science, Engineering or a related field or a combination of education and practical experience
+ Demonstrated knowledge in at least one programming language
+ General knowledge of software design principles and development tools
+ Dedication to quality and continuous improvement
+ Knowledge of code versioning tools, such as Git
+ Ability to learn quickly and work in a collaborative team environment
+ Good communication skills and the ability to work with cross-functional teams.
+ Desired:
+ Experience with web application development
+ Familiarity with agile or scrum methodologies and DevOps tools
+ Verbal and written communication skills for technical and non-technical audiences
+ The pay range for this role is based on relative market data and alignment with our compensation philosophy. The range displayed reflects the minimum and maximum of the pay range for each job posting, which is used to determine new hire rates/salaries and takes into consideration multiple factors including but not limited to knowledge, skills, abilities, proficiencies, experience, education, licensures/certifications, as well as business and organizational needs. nCino reserves the right to modify the posted range consistent with our internal practices and external market movement. The recruiter for this job posting can share more compensation details during the recruitment process, as base salary is only one component of the total compensation package per position posted. 
+ The base salary range for this job is:
+ $72,300 — $105,380 USD 
+ nCino provides equal employment opportunities to all employees and applicants for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran status, disability, genetics or other protected groups. In addition to federal law requirements, nCino complies with applicable state and local laws governing nondiscrimination in employment in every location in which the company has facilities. This policy applies to all terms and conditions of employment, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation and training.
+ nCino is committed to the full inclusion of all qualified individuals. As part of this commitment, nCino will ensure that persons with disabilities are provided reasonable accommodations. If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or to receive other benefits and privileges of employment, please contact us at recruiting@ncino.com . 
+ Our commitment to inclusion and equality includes a strong belief that the diversity of our team is instrumental to our success.  We strive to create workplaces where employees are empowered to bring their authentic selves to work. 
+ Please view our Applicant Privacy Policy here 
