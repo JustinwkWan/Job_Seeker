@@ -1,0 +1,32 @@
+Entry-Level Systems Engineer/Analyst
+Torch Technologies 
+ Thank you for your interest in employment with Torch Technologies. We are a 100% employee-owned, Certified Great Place To Work and named Best Places to Work in Huntsville/Madison County, headquartered in Huntsville, AL. Our team provides superior research, development, and engineering services to the Federal Government and Department of War. As one of the nation’s top 100 defense companies, the services we provide directly support the men and women who serve our country. Our corporate mission sums up the pride our employee-owners take in the work we do: “Lighting the Pathway of Freedom”. And, as a Certified Evergreen ESOP, we have made the commitment to grow and sustain our company for the next 100 years! Come grow with us!
+ Torch is seeking a Entry-Level Systems Engineer/Analyst to work on cutting-edge Army air and missile defense systems in a fast-paced, dynamic environment. This position involves leveraging end-to-end modeling and simulation of air and missile defense systems along with performing data analyses and software evaluations. Responsibilities include building and executing scenarios to test operational capabilities, performing comprehensive evaluations and performance analyses, documenting system behaviors, and making recommendations to government customers and stakeholders. Proficiency in Python is essential for data analysis. Excellent communication skills are required to effectively present system performance to the stakeholder community. Travel is required to support live fire events. This role offers the opportunity to contribute directly to the success and safety of the warfighter. This position is located at Redstone Arsenal in Huntsville, Alabama. 
+ As a Entry-Level Systems Engineer/Analyst your duties will include the following, but are not limited to: 
+ Analyze air and missile defense system behavior to identify potential improvements in tactical software, develop future capabilities/improvements, and assist in the creation of operational defense designs. 
+ Analyze large amounts of air and missile defense data using statistical analysis techniques to determine and communicate system performance. 
+ Develop Python-based tools capable of parsing, manipulating, and visualizing large amounts of air and missile defense data. 
+ Create, maintain, and improve existing Python-based post-processing and analysis tools suite. 
+ Translate complex technical information into clear, high-level presentations and regularly brief findings directly to the customers and stakeholders. 
+ Job Requirements: 
+ U.S. Citizenship. 
+ B.S. or B.S.E in Physics, Computer Science, Computer Eng, Mech Eng, Aerospace Eng, Math, or Statistics from an ABET accredited university. 
+ 0-2 years of applicable systems engineering and analysis experience. 
+ Using Python and Python-based libraries for data analysis. 
+ Obtain and maintain a DoW security clearance. 
+ Candidates with the following experience are preferred: 
+ Experience with IBCS, Patriot, LTAMDS, Sentinel, or other Army air and missile defense systems and components (and/or their associated digital representations). 
+ Proficiency in Python or software design. 
+ Currently possess a DoW security clearance. 
+ Schedule:  M-F; 8-5 
+ Work Location: Customer- site. 
+ Travel:  Yes,10-20% 
+ Relocation Assistance Available:  No  
+ Position Contingent Upon Award of Contract:  No 
+ Benefits: 
+ Torch Technologies is proud to offer a stable and professional work environment, a competitive salary, and an excellent, comprehensive benefit package including: ESOP participation, 401(k) match, medical, dental, vision, life insurance, short-term disability, long-term disability, flexible spending accounts, Health Saving Accounts and Health Reimbursement Accounts, EAP, education assistance, paid time off, and holidays.  
+ Applying to Torch Technologies: 
+ Only those candidates invited for an interview will be contacted. Employment at Torch Technologies is contingent upon the successful completion of a comprehensive background check. 
+ ­
+ All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, genetic information, citizenship, ancestry, marital status, protected veteran status, disability status or any other status protected by federal, state, or local law. Torch Technologies, Inc. participates in E-Verify. 
+ If you are a qualified individual with a disability or a disabled veteran, you have the right to request a reasonable accommodation if you are unable or limited in your ability to use or access Careers Link as a result of your disability. You can request reasonable accommodations by sending an email to HR@torchtechnologies.com. Thank you for your interest in Torch Technologies.

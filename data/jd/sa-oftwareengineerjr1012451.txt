@@ -1,0 +1,68 @@
+Software Engineer
+Software Engineer at Uniphore in United States | Dreamwork 
+ dreamwork _ Pricing Resume editor Research Ghosting Index Blog How to About Pricing Resume editor Research Ghosting Index Blog How to About 
+ Resources 
+ Sign In Join Now 
+ Home · Uniphore · Software Engineer 
+ Uniphore 
+ CA, United States 
+ Software Engineer
+ Posted yesterday
+ $131k - $164k
+ Source-provided salary
+ Equity Bonus Healthcare 
+ Interested in this role?
+ Start for free 
+ Dreamwork can write a resume and cover letter tailored to this Software Engineer role at Uniphore, and on Pro or Dreamer it can submit the application for you when you tap Apply.
+ View original posting 
+ Details
+ Type Full-time 
+ Department Uniphore Technologies North America Inc 
+ Level JUNIOR 
+ Function Engineering 
+ Uniphore is the Business AI company. Our sovereign, composable and secure AI platform connects enterprise data, fine-tunes AI models and deploys agentic AI across the enterprise. We empower every worker to boost productivity and help businesses grow faster, operate smarter and reduce costs. Trusted by more than 2,000 businesses globally, and recognized on the Deloitte Fast 500, Uniphore delivers on the promise of AI as a transformative force for business. 
+ Job Description: 
+ As a Software Engineer, you will contribute to the design, development, and delivery of Uniphore's enterprise AI platform. You will work within a cross-functional engineering team, writing production-quality code, participating in design reviews, and taking ownership of well-scoped features and components. 
+ This is an early-career role for engineers who are strong fundamentals-first builders — curious, rigorous, and ready to grow fast in a high-performance engineering environment. 
+ What You Will Do 
+ Design, build, and maintain backend services, APIs, and platform components that power Uniphore's AI products 
+ Write clean, well-tested, production-grade code in Python and/or Java 
+ Participate in system design discussions and contribute to technical decision-making within your team 
+ Debug and resolve issues across the stack — from application logic to infrastructure 
+ Write unit and integration tests and contribute to CI/CD pipeline quality 
+ Collaborate with senior engineers, product managers, and QA to deliver features end to end 
+ Review code from peers and incorporate feedback from code reviews into your own work 
+ Document technical decisions, APIs, and system behaviors clearly 
+ What We Are Looking For 
+ Required 
+ 1–3 years of professional software engineering experience 
+ Strong foundations in computer science — data structures, algorithms, system design basics 
+ Proficiency in Python and/or Java; comfort working in a polyglot codebase 
+ Experience building and consuming REST APIs 
+ Familiarity with relational and/or NoSQL databases (PostgreSQL, MySQL, MongoDB, or similar) 
+ Understanding of version control (Git) and collaborative development workflows 
+ Ability to write readable, testable, maintainable code 
+ Bachelor's degree in Computer Science, Engineering, or equivalent 
+ Good to Have 
+ Exposure to cloud platforms (AWS, Azure, or GCP) 
+ Familiarity with containerization (Docker, Kubernetes) 
+ Experience with message queues or event-driven systems (Kafka, RabbitMQ) 
+ Basic understanding of ML concepts or experience integrating ML model APIs 
+ Contributions to open-source projects or strong academic project work 
+ Why Uniphore 
+ Work on real AI systems at enterprise scale — billions of live interactions, not toy demos 
+ Learn from a world-class engineering team building some of the most technically ambitious AI infrastructure in the market 
+ Fast growth environment with clear paths for advancement 
+ Based in Palo Alto, CA with hybrid flexibility 
+ Hiring Pay Range: 
+$131,400 - $164,300 
+ Benefits : 
+ In addition to competitive base pay, this position also includes an annual incentive opportunity based on target achievement, pre-IPO stock options, benefits including medical, dental, vision, 401(k) with a match, and more, plus generous paid time off, paid holidays, paid day off for your birthday and other paid leave policies to support employees through all phases of life.
+ Location preference: 
+USA - CA - Palo Alto 
+ Uniphore is an equal opportunity employer committed to diversity in the workplace. We evaluate qualified applicants without regard to race, color, religion, sex, sexual orientation, disability, veteran status, and other protected characteristics.
+For more information on how Uniphore uses AI to unify—and humanize—every enterprise experience, please visit www.uniphore.com.
+ Similar jobs
+ Software Engineer jobs in the United States 19557 Software Engineer jobs in San Jose 2683 Software Engineer jobs in San Francisco 2392 
+ This listing is tracked by dreamwork from public job postings. Want it prepared into a personalized application pack? Start for free → 
+ Posted yesterday

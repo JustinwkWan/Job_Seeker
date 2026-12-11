@@ -1,0 +1,33 @@
+Mid. Software Engineer
+For More Open Positions Visit us at:
+ http://recruiting.woongjininc.com/ 
+ Our Mission 
+ WOONGJIN INC. is a rapidly growing team who provides a range of unique, exceptional, and enhanced services to our clients. We have a strong moral code that includes the service of goodness without expectations of reward. We are motivated by the sense of responsibility and servant leadership.
+ Benefits
+ Medical Insurance
+ Vision Insurance
+ Dental Insurance
+ 401(k)
+ Paid Sick hours
+We are seeking a hands-on individual contributor with strong technical skills and a proactive mindset to develop retail applications, automate workflows, and enhance internal tools. The role works directly with clients and stakeholders across multiple teams.
+ Key Responsibilities 
+ Develop and maintain applications using React.js, JavaScript, HTML, CSS, REST APIs, and SQL.
+ Work with clients and cross-functional teams to clarify requirements and deliver solutions.
+ Identify and implement automation to reduce manual effort and errors.
+ Enhance existing tools through new features, reusable components, and improvements.
+ Build and support integrations across PIM, databases, retail platforms, & third-party applications.
+ Own assigned work from requirements through deployment and support, communicating progress and risks proactively.
+ Maintain code quality, testing, technical documentation, and reliable releases.
+Hands-on development skills in React.js, JavaScript, HTML, CSS, REST APIs, and SQL.
+ Working knowledge of databases, PIM systems, and data integration.
+ Experience automating workflows and enhancing existing applications.
+ Ability to work independently, manage priorities, and proactively drive improvements.
+ Strong client communication, collaboration, and problem-solving skills.
+ Familiarity with Agile/Scrum, SDLC, Jira, Confluence, Git, and CI/CD.
+ Understanding of retail platforms, content syndication, and third-party integrations.
+ Preferred Qualifications 
+ Working knowledge with AEM, DAM, and other CMS platforms.
+ Familiarity with cloud platforms, DevOps practices, and production support.
+ Experience with performance optimization, automated testing, and data validation.
+ Experience applying AI-assisted capabilities to improve tools and workflows.
+All your information will be kept confidential according to EEO guidelines.

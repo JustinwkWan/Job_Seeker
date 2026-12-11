@@ -1,0 +1,26 @@
+HPC/Linux DevOps Engineer
+Entry Level HPC/Linux DevOps Engineer 
+ Austin, US
+ This is what you will do as HPC/Linux DevOps engineer at NXP 
+ You are expected to work very closely with your global colleagues within R&D IT and help deliver the HPC services (High Performance Computing and Virtual Desktop Infrastructure) to our engineering and R&D customers. Your AMEC team has operational responsibility for all designated services within the region and help provide backup support to our other two regions, (EMEA and APAC), when necessary to ensure good coverage and fast response for any issues requiring attention. Your work will be combination of development and operations.
+ What’s in it for me? 
+ The team keeps a healthy mix of 50% development and 50% operational activities. This requires a constant eye on innovation. You can contribute in every development phase, i.e., from problem analysis and design to implementation, testing, and bug fixing.
+ • You will receive support from your direct colleagues, a Scrum team of data engineers and data scientists
+ • You will get training and personal development opportunities from NXP in alignment with your personal and professional needs
+ • The Product Owner, representatives from the R&D business, and other stakeholders will give you guidance on the solution direction
+ • The opportunity to work with cutting-edge technologies in an AWS cloud based serverless data platform architecture
+ • The greatest work place in the Austin and a safe working environment that lives up to its company values.
+ Typically you… 
+ You can describe yourself as follows:
+ • Have Bachelor’s degree in computer science, computer engineering, computer programming, or related area, graduating soon or within the past 2 years
+ • Have knowledge and experience with Linux Operating systems as SysAdmin.
+ • Have good programming skill using Python, or Bash.
+ • Have experience with DevOps tools like Git, Ansible, Satellite, Salt, Python, Docker.
+ • Have experience working in any of the cloud environments.
+ • Familiarity with LSF or SLURM or other HPC scheduler is a plus.
+ • Experience with EDA (Electronic Design Automation) tools is a plus.
+ • Experience with AI-assisted development, code review tools, or LLM-based automation is a plus.
+ • Have an outgoing personality, who likes to connect with other people and teams
+ More information about NXP in the United States... 
+ NXP is an Equal Opportunity/Affirmative Action Employer regardless of age, color, national origin, race, religion, creed, gender, sex, sexual orientation, gender identity and/or expression, marital status, status as a disabled veteran and/or veteran of the Vietnam Era or any other characteristic protected by federal, state or local law. In addition, NXP will provide reasonable accommodations for otherwise qualified disabled individuals.
+#LI-e41b

@@ -1,0 +1,88 @@
+Software Engineer
+ABOUT CHARTA HEALTH
+
+ 
+
+In an industry where the focus should rightly be on delivering quality care to patients, healthcare providers remain burdened by the complexities of non-clinical operations. Charta is changing that.
+
+ 
+
+We're building the operating system for modern healthcare organizations. Our AI platform streamlines critical workflows across revenue cycle, clinical operations, and administrative functions, helping providers and payers operate more efficiently and deliver better patient care. Backed by Bain Capital Ventures, Charta is on a mission to make every healthcare dollar accountable and every chart accurate, reimagining healthcare infrastructure from the ground up.
+
+
+ABOUT THE OPPORTUNITY
+
+ 
+
+We are hiring SWEs of ALL levels including Senior and Staff.
+
+ 
+
+At Charta, we prioritize results compared to methods used to achieve those results. As a Senior Software Engineer, you're responsible for the software solutions you develop. The role demands making informed decisions about project priorities, keeping in mind the product's future and its roadmap. You'll leverage technology to resolve problems, design customer-centric products and features, and maintain systems that can be scaled extensively.
+
+ 
+
+
+JOINING OUR MULTIDISCIPLINARY TEAM, YOUR TASKS WOULD INCLUDE:
+
+ 
+
+ - Determining team objectives and priorities,
+
+ - Being involved from the outset in product ideation and development,
+
+ - Taking initiatives for product discovery and refinement sessions,
+
+ - Being responsible for problem analysis, crafting solutions and architectures,
+
+ - Delivering top-quality code and thorough documentation, and ensuring smooth deployment.
+
+ 
+
+
+YOU'D BE A GREAT FIT, IF YOU HAVE:
+
+ 
+
+ - Bachelor’s and/or Master’s degree in Computer Science or related field
+
+ - 0-10+ years of professional experience in software development shipping production code.
+
+ - Fluent in one or more backend languages such as Python, Node.js, Java or C/C++. Next.js and/or React experience is a plus.
+
+ - Experience building, testing and deploying microservices.
+
+ - Interest or experience developing or leveraging modern generative AI technologies, including both proprietary and open-source large language models is a plus.
+
+ - Distributed systems development experience. Performance optimization is a plus.
+
+ - Experience with AWS, PostgreSQL, Docker and ECS/Kubernetes is a plus.
+
+ - Strong communication skills to be used across engineering, product and other functional teams.
+
+
+
+
+
+WHAT WE OFFER:
+
+ 
+
+ - $149,000 - $305,000 USD depending on experience + Equity + Benefits
+
+ - Annual performance based bonus up to 30%
+
+ - Competitive and comprehensive benefits package, including health, dental, and vision.
+
+ - Equity & growth opportunities in a fast-growing, innovative tech startup.
+
+ - Ongoing professional development and access to cutting-edge AI and healthcare tools.
+
+ - Lively, in-person work culture at our SF Headquarters or NYC office
+
+
+OUR COMMITMENT TO DIVERSITY
+
+ 
+
+We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.

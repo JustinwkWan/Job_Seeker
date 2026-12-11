@@ -1,0 +1,57 @@
+AI Software Developer 1
+Join us at Entrust  
+ At Entrust, we’re shaping the future of identity centric security solutions. From our comprehensive portfolio of solutions to our flexible, global workplace, we empower careers, foster collaboration, and build solutions that help keep the world moving safely.  
+ Entrust's values are a cornerstone of who we are, our future business growth and how our people grow through it. We model our values by demonstrating that Customer Trust Is Earned , moving with purpose because Speed Is Intentional , taking accountability because We Own the Outcome , and building a collaborative culture where One Entrust Wins Together .
+ Get to Know Us  
+ Headquartered in Minnesota, Entrust is an industry leader in identity-centric security solutions, serving over 150 countries with cutting-edge, scalable technologies. But our secret weapon? Our people. It’s the curiosity, dedication, and innovation that drive our success and help us anticipate the future. 
+ Position Overview: 
+ Ready to help reinvent the way a global security works? Entrust is looking for an AI Software Developer I to power our enterprise transformation through Automation & AI. Sitting at the crossroads of AI and software development, this hands-on role lets you move fast: spin up prototypes across diverse technology stacks, build custom software harnesses, and embed cutting-edge AI capabilities directly into our solutions ecosystem. You will get your hands on modern stacks such as Vue.js or React with Node.js and MCP for AI-powered applications, and LLM, agentic and multi-agent frameworks backed by cloud DevOps/MLOps pipelines. If you are curious, proactive, and eager to use AI to code, build intelligent applications, and turn bold ideas into real business capabilities, all while having a blast, this is the place for you!
+ What You'll Do: 
+ Collaborate with business stakeholders to identify needs and uncover opportunities for AI-driven solutions
+ Develop, deploy, and optimize AI applications by writing effective scripts and code
+ Create backend scripts utilizing MCP to support data-driven functionalities
+ Write and maintain code to accelerate development and streamline testing processes
+ Design AI workflows incorporating both single-agent, multi-agent and agentic architectures
+ Document your development work thoroughly to ensure clarity, transparency, and continuity for the team
+ Develop automated testing frameworks based on ML vision modules to improve reliability and efficiency
+ Design evaluation processes to maintain consistency and ensure production-quality standards are met
+ Work closely with our Solution and UX Architect to deliver intelligent, user-friendly experiences
+ What We're Looking For: 
+ Detail-oriented, deadline-driven, and self-directed individuals
+ Good understanding of key AI frameworks and ability to adapt them to business problems
+ Strong written and verbal communication skills
+ A team player who excels in a collaborative environment
+ Basic Qualifications: 
+ BS or MS degree in Computer Engineering, Data Science or related degrees
+ Experience with development frameworks like Vue.js, React and Node.js
+ Experience with backend technologies such as ASP.NET and agent frameworks
+ Experience with the workings of LLMs, prompt engineering, context engineering and fine tuning
+ Strong knowledge and application of agile software delivery
+ Strong experience with Python, C#, Typescript
+ Preferred Qualifications: 
+ Has completed multiple front-end projects using Vue.js or React and is able to share a demonstration
+ Has experience developing with agents and serving more as an orchestrator, reviewer and approver
+ Has previous experience building, testing and deploying agents within Microsoft AI Foundry or AWS Bedrock
+ Has completed at least one smart application project
+ Familiarity with cloud DevOps or/and MLOps or/and AIOps
+ Previous LLM evaluation experience
+ Previous LLM fine tuning experience
+ At Entrust, we don’t just offer jobs – we offer career journeys. Here is what you c an expect when you join our team:  
+ Career Growth: Whether you’re a budding developer or a seasoned expert, we’re invested in your professional journey. With learning-forward initiatives and exciting challenges, your growth is our priority.  
+ Flexibility: Life is all about balance. Whether you’re remote, hybrid, or on-site, we offer flexible options that fit your lifestyle.  
+ Collaboration: Here, your voice matters. Our teams thrive on sharing ideas, brainstorming solutions, and working together to build a better tomorrow.  
+ We believe in securing identities—but it doesn’t stop there. At Entrust, we’re passionate about valuing all identities. Our culture is built on diversity, inclusion, and respect. From unconscious bias training for our leaders to global affinity groups that connect colleagues across the globe, we’re creating a community where everyone is encouraged to be themselves.  
+ Ready to Make an Impact?  
+ If you’re excited by the prospect of innovating, growing your career, and collaborating in a dynamic environment, Entrust is the place for you. Join us in making a difference. Let’s build a more secure world—together.  
+ Apply today!  
+ For more information, visit www.entrust.com .  Follow us on, LinkedIn , Facebook , Instagram , and YouTube 
+ Compensation Range:
+The anticipated starting base pay for this position is: $74,255-$108,908 per year (in the primary posting location). Actual compensation will be determined based on geographic location, education, skills and experience. This position is also eligible for the company’s discretionary annual incentive plan. In addition to your pay, Entrust offers eligible colleagues and their dependents comprehensive health and well-being programs which include medical, vision, dental, a generous 401(k) matching contribution, life and disability insurance, mental health coaching, virtual fitness programs, paid personal time off plus 12 paid holidays, parental leave and education reimbursement. Please speak with the recruiter for more details. Note: Benefit and Compensation programs are subject to eligibility requirements and other terms of the applicable plan or program. Entrust has the right to end, suspend or amend any of its plans at any time in whole or in part. 
+ For US roles, or where applicable: 
+ Entrust is an EEO/AA/Disabled/Veterans Employer 
+ For Canadian roles, or where applicable: 
+ Entrust values diversity and inclusion and we are committed to building a diverse workforce with wide perspectives and innovative ideas. We welcome applications from qualified individuals of all backgrounds, and we strive to provide an accessible experience for candidates of all abilities. 
+ If you require an accommodation, contact accessibility@entrust.com . 
+ Recruiter: 
+James Beck 
+James.Beck@entrust.com

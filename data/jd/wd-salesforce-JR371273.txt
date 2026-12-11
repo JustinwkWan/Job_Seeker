@@ -1,0 +1,46 @@
+Site Reliability Engineer - Gov Cloud
+To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. 
+ Job Category 
+Software Engineering 
+ Job Details 
+ About Salesforce 
+ Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.
+ Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.
+Applications will be accepted until 03/26/2027. 
+ What You'll Be Doing & Why It Matters 
+Trust is the #1 company value at Salesforce. At Salesforce, we define trust as security, availability and performance. The Site Reliability team keeps the Salesforce cloud and our customers protected. As a member of the Site Reliability team, you will be responsible for guiding projects that drive the primary task of detecting and resolving incidents within minutes. This objective is met by monitoring the services, reacting to problems, and proactively addressing issues before they affect performance or availability. You will work across Salesforce to drive programs that protect and secure our customers' data as well as maintains availability across our products and infrastructure.
+When not fighting fires, the team is responsible for fire prevention through monitoring, automation, self-healing and resiliency initiatives, destructive testing, and game day exercises. The incumbent in this role would demonstrate a strong focus on driving tactical programs, as well as large-scale production engineering and orchestration.
+Are you the type of person that seeks out roadblocks or problems and views those as an opportunity? Do you thrive in creating creative solutions to complex problems and driving resolution to them? Are you passionate about automation? Does the idea of constantly changing, high impact work excite you? Are you are interested in program management?
+You're a great match if you're self-directed, interest in site reliability, and are interested in program management on a global scale. This job is for those who thrive in a fast-paced collaborative environment and love working with the best teams in the world.
+ Core Responsibilities & Scope 
+ Work with multiple teams to drive the delivery of analytics initiatives related to monitoring, automation, self-healing and resiliency initiatives aimed to improve availability. 
+ Work closely with stakeholders, managers, program managers, and engineers in the Security and Technology organization. 
+ Translate business requirements into tactical plans, lead and successfully execute the plan through strong collaboration and leadership. 
+ Provide visibility to the status of projects (key decisions, issues, risks, metrics, etc.) on an ongoing basis 
+ Minimum Requirements 
+ BS or MS in Computer Science, System Engineering, Information Security, Business/Management Information Systems or related degree 
+ Working knowledge of any combination of software, database, web, or systems and network technologies. 
+ Excellent communication and interpersonal skills. 
+ Able to work well in a cross-functional, matrix management environment. 
+ Focus on quality and details. 
+ A team player. 
+ Ability to establish credibility and rapport with senior leaders and technical and non-technical team members alike. 
+ Ability to successfully collaborate with multiple technical functions in the areas of infrastructure, technical operations, software engineering and customer support. 
+ Ability to quickly learn new technologies. 
+ Strong analytical and problem-solving skills. 
+ Be a self-starter and possess a strong sense of self-motivation 
+ Preferred Qualifications 
+ Experience working in an Agile environment or knowledge of Agile principles 
+ Completion of an introductory Project Management class. 
+ Completion of an introductory Marketing class which included Product Management. 
+ Completion of an introductory Perl/Python/BASH scripting class. 
+ Knowledge of Security best practices 
+ Prior work in Data Analytics, Data Mining, Data Science or Reporting Tools 
+This candidate must be a U.S. citizen (U.S. born or naturalized) who does not hold dual citizenship and agrees to complete a U.S. federal government Minimum Background Investigation (MBI) for a Moderate Public Trust position. 
+ Unleash Your Potential 
+ When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and   be your best , and our AI agents accelerate your impact so you can   do your best . Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world. 
+ Accommodations 
+ If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this Accommodations Request Form . 
+ Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our Candidate Privacy Statement for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options. 
+ Posting Statement 
+ Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, w
