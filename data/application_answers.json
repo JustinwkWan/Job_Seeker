@@ -1,6 +1,6 @@
 {
   "_note": "Justin's saved answers for job application forms. Fill every field from here. Anything not covered: leave it blank, add it to questions_for_justin, ask him, then move his answer into the right section and delete it from questions_for_justin so he is never asked twice. Never press Submit: stop with only the Submit button left. Work authorization and self-ID are kept here at Justin's request (2026-11-30); the repo is public.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "contact": {
     "first_name": "Justin",
     "last_name": "Wan",
@@ -181,7 +181,7 @@
     "professional_references": "Kairos Power (optional): Justin wants to provide 3 references. Needs names, titles and contact info (note: repo is public).",
     "vercel_supabase_experience": "Metis Strategy (optional): years/depth of Vercel and Supabase experience.",
     "data_team_types_supported": "Marcus Thomas (optional): which team types have you supported through data engineering?",
-    "optional_blank_fields": "Affirm (optional): name pronunciation, Twitter, other links. Is it OK to leave optional fields like these blank and still auto-submit?",
+    "optional_blank_fields": "Affirm, Gauntlet (2026-12-11; Twitter / Other website, optional): is it OK to leave optional fields you have nothing for blank and still auto-submit?",
     "phone_implies_text_consent": "Built Technologies: giving a phone number counts as consent to application texts, with no opt-out. OK to submit forms like this?",
     "years_experience_excluding_internships": "Rocket Lab (2026-12-10): 'years of experience excluding internships' was entered as 0. Confirm.",
     "fastapi_or_python_web_framework": "HireHawk (2026-12-10, required): have you built REST APIs with FastAPI or a similar Python framework (Flask/Django)? Yes/No.",
@@ -189,7 +189,15 @@
     "angular_experience": "Intelliguard (2026-12-10, required): recent Angular and React experience? (bank has React only)",
     "aspnet_dependency_injection": "Intelliguard Full-Stack (2026-12-10, required): ASP.NET and dependency-injection experience?",
     "graduation_date_option_march_2026": "Global Lending Services (2026-12-10, required): graduation options are Dec 2025 / Spring 2026 (May/June) / Summer 2026 / Dec 2026 / May 2027 / Other. Which for March 2026?",
-    "ai_use_in_built_project": "AgentDynamics (2026-12-10): 'Tell us about something you built, what you learned, and how you used AI to build it.' How did you use AI tools while building NetSentinel (or another project)?"
+    "ai_use_in_built_project": "AgentDynamics (2026-12-10): 'Tell us about something you built, what you learned, and how you used AI to build it.' How did you use AI tools while building NetSentinel (or another project)?",
+    "commutable_distance_to_job_city": "Zotec Partners (2026-12-11, required): 'Do you currently live within a commutable distance to Carmel, IN?' Answer No (Bellevue, willing to relocate)?",
+    "meets_basic_preferred_qualifications": "Appian SWE II (2026-12-11, required): do you meet all Basic Qualifications? the Preferred Qualifications? (answers.md flags Go and IPsec/K8s operators as gaps)",
+    "one_plus_years_experience": "Appian SWE II (2026-12-11, required): 'Do you have 1 or greater years of experience?' (internship Jun-Sep 2025 + UW research/TA roles)",
+    "us_military_programs_ok": "Ursa Major (2026-12-11, required): comfortable working on programs directly related to US military applications?",
+    "salary_when_no_band_required": "Ursa Major (2026-12-11, required): salary expectation, but the posting shows no pay band. What number?",
+    "travel_under_20_percent": "Cohere FDE (2026-12-11, required): can you travel if needed (<20% of the time)? Yes/No",
+    "cohere_essays": "Cohere FDE (2026-12-11, required): 4 essays: hands-on agentic systems experience; working with stakeholders to define/deliver solutions; a project shipped to production as a lead (clean/testable/scalable code); additional skills/certs/projects. Draft from NetSentinel + internship, or write them yourself?",
+    "reasonable_accommodation_request": "Lockheed Martin (2026-12-11): 'I request a reasonable accommodation' was set to No / N/A by inference. Confirm."
   },
   "job_specific": {
     "marcus_thomas": {
