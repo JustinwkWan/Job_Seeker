@@ -264,6 +264,8 @@ button left**. He reviews and presses Submit himself. **Never click Submit / Sen
    - A question the saved answers don't cover: leave it blank, add it to `questions_for_justin` in
      `data/application_answers.json`, list it in the daily file, and ask Justin in the notification. When he
      answers, move the answer into its section and delete it from `questions_for_justin`.
+   - Optional fields the answer bank has nothing for (Twitter, "other website", etc.) may stay blank and do not
+     block auto-submit (Justin, 2026-12-12). Required fields still must be filled from the bank or tailored files.
    - If the site needs an account, a password, an email code or a CAPTCHA, stop on that form and list it as
      "needs you: sign-in". Never create accounts or enter passwords.
    - **Before stopping, read every field back** (value shown and no "required" error) and fix any that didn't take.
