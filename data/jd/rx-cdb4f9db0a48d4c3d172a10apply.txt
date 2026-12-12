@@ -1,0 +1,33 @@
+Associate Data Engineer - Obsidian
+DATE 2026-12-11T19:36:06.172000Z 
+LOC New York Metropolitan Area 
+SAL {'min': 70000, 'max': 110000, 'currency': 'USD', 'interval': 'per-year-salary'}
+
+This role is part of the Technology team and supports ongoing data initiatives across the organization. The Associate Data Engineer will work closely with senior engineers to assist in building, and enhancing Obsidian’s modern data platform to ensure that data is high-quality, reliable, and accessible for business decision-making. This position is designed for individual contributors with a foundational understanding of computer science, programming, and data warehousing concepts, and offers the opportunity to gain hands-on experience with modern cloud data technologies and data engineering practices.
+Role and Responsibilities:
+•    As an Associate Data Engineer, you will contribute to core data initiatives, with responsibilities focused on learning and guided execution: 
+•    Assist in building and maintaining ETL/ELT data pipelines to ingest data from various internal and external sources into our data warehouse/lake. 
+•    Write and optimize SQL queries for data extraction, transformation, and loading. 
+•    Develop scripts using Python to automate data processing and workflow tasks. 
+•    Work with senior engineers to deploy, schedule, and monitor data workflows using orchestration tools like fabric pipelines, azure data factory etc. 
+•    Build and maintain modernized Power BI reports for all levels of business users and stakeholders 
+•    Assist in scaling our self-serving Power BI semantic model(s) 
+•    Create and maintain data documentation, rules, processes and dictionaries as needed 
+•    Perform data quality checks and validation to ensure data accuracy, completeness, and consistency. 
+•    Support the maintenance and optimization of database schemas and data storage solutions (e.g., data warehouses, relational, and NoSQL databases). 
+•    Troubleshoot and debug issues in existing data pipelines and resolve data-related incidents under supervision. 
+•    Stay current with emerging data technologies and tools. 
+Qualifications and Educational Requirements:
+•    1.5 to 2 years of hands-on experience for data projects focused on building real world data platforms and data warehouses.
+•    Solid proficiency in SQL and experience working with UDFs, stored procedures, CTEs, tables/views and other database objects.
+•    Proficiency in at least one modern programming language, preferably Python, with familiarity in scripting and data manipulation libraries (e.g., Pandas, numpy, matplotlib etc.). 
+•    Strong understanding of basic data concepts including data structures, data warehousing, and the ETL/ELT process. 
+•    Good understanding of modern data warehouses and analytical tools such as Microsoft fabric, snowflake, Power BI etc.
+•    BI modelling skills and DAX scripting experience is desired.
+•    Understanding and interest of current industry trends with respect to AI and it’s usage within data engineering practices will be a strong plus.
+•    Excellent problem-solving skills, attention to detail, and a high degree of intellectual curiosity. 
+•    Strong communication and collaboration skills to work effectively within a team environment. 
+ 
+#LI-SB1
+
+

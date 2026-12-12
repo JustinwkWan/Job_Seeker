@@ -1,0 +1,45 @@
+Analytics Engineer
+DATE 2026-12-11T15:20:20.171Z 
+LOC Dallas, TX, United States 
+SAL 
+
+Neighborhood Christian Centers, Inc. is seeking a dependable, organized, and detail-oriented Data Entry Clerk to assist with maintaining accurate records and supporting the organization's administrative and program operations.
+The successful candidate will help enter, review, update, and organize information related to internal records, program activities, administrative documentation, and reporting. This role is important in ensuring that information is properly maintained to support the organization's services, staff coordination, and community initiatives.
+The ideal candidate should be comfortable working with computers, handling digital records, and performing routine administrative tasks while maintaining accuracy, confidentiality, and professionalism.
+Key Responsibilities
+- Design, develop, and maintain data models for reporting and analytical purposes.
+- Build and maintain reliable data pipelines to collect and organize information from different sources.
+- Transform raw data into structured datasets suitable for analysis and reporting.
+- Develop and maintain dashboards, reports, and data visualization tools.
+- Use SQL to extract, manipulate, and analyze organizational data.
+- Monitor data quality, identify inconsistencies, and implement improvements.
+- Collaborate with data analysts and other departments to understand reporting needs.
+- Automate recurring data preparation and reporting processes.
+- Maintain documentation for data models, workflows, and transformation processes.
+- Support data governance, accuracy, security, and confidentiality requirements.
+Qualifications & Requirements
+- Strong analytical, critical-thinking, and problem-solving skills.
+- Proficiency in SQL and experience working with relational databases.
+- Familiarity with Python or other programming languages used for data processing.
+- Understanding of data modeling, ETL/ELT processes, and data transformation.
+- Experience with tools such as dbt, Snowflake, BigQuery, or similar platforms is an advantage.
+- Familiarity with Power BI, Tableau, or other data visualization tools.
+- Strong attention to detail and commitment to data accuracy.
+- Ability to communicate technical information clearly.
+- Good written and verbal communication skills in English.
+- Bachelor's degree in Computer Science, Data Analytics, Information Systems, or a related field preferred.
+- Previous analytics engineering, data engineering, or business intelligence experience is an advantage.
+Compensation & Benefits
+- Competitive compensation based on experience and qualifications.
+- $300 Sign up bonus
+- Flexible scheduling options, subject to organizational needs.
+- Paid onboarding and job-related training.
+- Paid time off for eligible employees.
+- Paid holidays, where applicable.
+- Health and wellness benefits, subject to eligibility.
+- Employee assistance and wellness resources.
+- Retirement savings benefits, where available.
+- Professional development and skills training.
+- Opportunities for career growth and advancement.
+- Supportive and mission-driven work environment.
+- Necessary work resources and software access, where applicable.

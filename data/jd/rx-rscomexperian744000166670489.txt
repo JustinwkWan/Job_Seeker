@@ -1,0 +1,37 @@
+Software Engineer
+DATE 2026-12-11T14:31:28.055Z 
+LOC United States, UNITED STATES, United States 
+SAL 
+
+Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the power of data. We have an amazing team of 25,200 people in 32 countries.
+As a Software Engineer II, you will apply your technical knowledge to engineering assignments. You will contribute to software design discussions and help improve technical processes and solutions. You will work with teammates to build and deliver software components.
+Location
+At Experian, we believe great work happens when people come together. We're focused on attracting talent in and around our designated hub locations who are open to collaborating with colleagues in person. Aligning employees to these talent markets helps foster collaboration, strengthen team connections, and support long-term career growth within Experian. You will report to the Senior Engineering Manager, and reside in or near one of our collaboration hubs. This is a hybrid position:
+Costa Mesa, CA; San Jose, CA; Allen, TX; Austin, TX; Franklin, TN; New York, NY; Schaumberg, IL; Washington, D.C.; Atlanta, GA; Boston, MA; Seattle, WA
+You will have opportunity to:
+- Build, test, and deliver software components that meet team requirements
+- Review code for newer team members, provide feedback, and check adherence to coding standards
+- Take part in system architecture and design discussions to help develop scalable, efficient software solutions
+- Analyze technical challenges, then propose and implement solutions that improve processes
+- Troubleshoot and resolve issues in existing software
+- Improve existing technical processes and methodologies
+- Contribute to team discussions about technical approaches and solutions
+- 1+ years of professional experience in software engineering or software development
+- Experience with software engineering practices, including software design and development
+- Experience delivering software components
+- Experience writing and testing code in at least one programming language
+- Knowledge of the software development life cycle, including its phases, activities, and deliverables
+- Bachelor's degree in computer science, engineering, or a related field, or equivalent experience
+- Reside in, or near the designated Collaboration Hub(s) for this role.
+Our uniqueness is that we celebrate yours. Experian's people first, inclusive and purpose driven culture is multi award-winning; World's Best Workplaces™ 2025 (Fortune Global Top 25), Great Place To Work™ in 26 countries to name a few. Check out Experian Life on social or explore our Careers Site to understand why.
+Our compensation reflects the cost of labor across several U.S. geographic markets. The base pay range for this position is listed above. Within this range, individual pay is determined by work location and additional factors such as job-related skills, experience, and education. You will be also eligible for a variable pay opportunity.
+Experian is proud to be an Equal Opportunity Employer for all groups protected under applicable federal, state and local law, including protected veterans and individuals with disabilities. If you have a disability or special need that requires accommodation, please let us know at the earliest opportunity.
+Benefits/Perks:
+- Great compensation package and bonus plan
+- Core benefits including medical, dental, vision, and matching 401K
+- Flexible work environment, ability to work remote, hybrid or in-office
+- Flexible time off including volunteer time off, vacation, sick and 12-paid holidays
+- Explore all our exciting benefits here: https://myexperianbenefits.com/
+Recruitment Fraud Awareness - Experian's recruitment process is conducted only through authorised channels. Recruitment communications will only be sent from an @experian.com email address.
+Experian will never ask candidates to make any payment as part of an application, interview, assessment, onboarding, or recruitment process. To apply for roles or verify opportunities, please visit experian.com/careers
+#LI-Hybrid

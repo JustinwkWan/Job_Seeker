@@ -1,0 +1,168 @@
+Software Engineer (Platform)
+DATE 2026-12-11T19:02:31.483+00:00  dw=2026-12-11T19:02:31.483Z
+LOC San Francisco, CA
+SAL $160K – $190K
+ORIG https://jobs.ashbyhq.com/ello/9d704982-08da-46e4-b1a7-c7a3c9c0b435
+
+Our mission at Ello is simple and urgent: maximize the potential of every child, everywhere. We're building the world's first AI teacher to close that gap: one that listens, speaks, adapts, and inspires, just like the best human educators.
+
+
+
+Our first product, Read with Ello, is already helping tens of thousands of kids each week learn to read. It listens as they read aloud, offers support when they stumble, and generates magical, personalized stories. It works, and kids love it.
+
+
+
+Now, we're scaling that success into something even bigger: a complete AI teacher that can help children learn far beyond reading. Our new app combines language, speech, and memory to deliver interactive learning for kids worldwide; check it out here https://www.ello.com/. We're moving fast: we ship weekly, test directly with kids, and push the boundaries of what's possible with AI in education.
+
+
+
+With the resources of the world's top investors and the heart of a public benefit corporation, we're here to revolutionize how children learn globally. Featured on TIME's Best Inventions and Fortune's Change the World, Ello is a small, mission-driven team taking on one of the most important challenges of our time: to democratize education.
+
+
+
+
+ABOUT THE ROLE
+
+At Ello, AI agents now write most of our code. That makes writing code fast and everything after it slow: review, testing, verification, and deployment. As a Platform Engineer, you'll fix that. You'll build the pipelines, sandboxes, and guardrails that let engineers and their agents ship quickly and safely.
+
+
+
+The work goes beyond developer velocity. You'll keep our systems secure and run infrastructure across several cloud and data store providers. You'll also maintain our observability framework with OpenTelemetry, so that we can see how our systems behave in production and catch problems before users do. As we grow across multiple geographies, you'll get our infrastructure ready for the load. Some of the most important systems you'll own protect children's personal data and enforce the consent their parents give us. Those same systems give our researchers and product teams the data they need to make our AI teacher better in near realtime.
+
+
+
+Everyone you build for works at Ello: engineers, researchers, learning designers, PMs, and our operations team. You'll find out where they're stuck, build something they actually want to use, and check whether it helped. Each project comes with a clear problem and context. Designing the solution and getting people to adopt it is up to you. We have a solid Terraform-based foundation, so you'll mostly be extending it to solve the problems we’re encountering as a team, rather than starting from scratch. The open question is how a whole company should build with AI, and we want you to help answer it.
+
+
+
+This role fits an engineer with 2 to 4 years of experience who picks up new systems quickly and has strong opinions about agent-driven development. You'll know when a problem needs rigor and when it needs speed, and you'll be able to explain the call. You'll think about edge cases early, because here the data belongs to kids.
+
+
+
+You'll report to Dane Bratz https://www.linkedin.com/in/dane-bratz/, Director of Platform Engineering. We work from our San Francisco office 3 days a week.
+
+
+
+
+SOME OF WHAT YOU'LL DO
+
+ - Refactor our CI/CD pipeline so it keeps up with how fast we write and commit code, without giving up rigor and best practices
+
+ - Rework how code moves from idea to merge, and build the guardrails that let coding agents more and more autonomously write, test, verify, and review changes safely
+
+ - Build systems and practices that keep our systems secure and regularly give us confidence that they are secure
+
+ - Build secure cloud sandboxes where engineers and their agents can run and test many sessions or worktrees in parallel
+
+ - Build and maintain systems that protect children's personal data and honor the consent parents give us, while giving our research and product teams near-real-time access to session data for consenting users
+
+ - Maintain, refactor, and expand our infrastructure across multiple cloud and data store providers in support of our product and research teams
+
+ - Build frameworks that let our operations teams build their own internal tools with AI
+
+ - Research, experiment with, and advocate for the integration of new AI technologies and techniques to our software development process
+
+ - Find the biggest sources of friction for our engineers, fix them, and measure what changed
+
+ - Help us and our infrastructure prepare for massive user scale across multiple geographies
+
+
+
+
+KEY REQUIREMENTS
+
+ - 2 to 4 years of full-time industry experience as a software engineer, with enough exposure to understand how a full-stack app on modern cloud infrastructure is actually built and run
+
+ - Strong engineering fundamentals in at least one language (Python, Go, TypeScript, or similar)
+
+ - Clear communication skills – your work will affect many internal engineering and operations teams directly, and you will need to work with different stakeholders to both understand their needs and communicate changes that affect them
+
+ - Hands-on experience with infrastructure as code. We use Terraform, but any IaC framework works if you can explain what it does, why it matters, and how it works
+
+ - Maintain and expand our observability and alerting systems
+
+ - Working knowledge of cloud architecture fundamentals and key abstractions
+
+ - A very high level of care and attention to detail. You think through edge cases before they become incidents, which matters when the data belongs to children
+
+ - An intuition for how to make tradeoffs between building with rigor and for the future and building for expedience and the present when faced with a problem
+
+ - You can explain why you are making the technical choices you want to make, how you weighed the tradeoffs, and why
+
+ - You get up to speed quickly on unfamiliar systems and quickly start thinking about how you might evolve them
+
+ - You use AI coding tools (Claude Code, Cursor, or similar) as a core part of how you build, and you have opinions about how agent-driven development should work, at your company and in general
+
+
+
+
+NICE TO HAVE
+
+ - Experience building and running cloud infrastructure at an early-stage startup that had real users and real problems
+
+ - Backend or platform work at a larger company on projects that touched security, scaling, or major technology choices, plus side projects that show your drive
+
+ - Experience building, maintaining, and/or refactoring CI/CD pipelines Experience with containers or isolated, short-lived environments
+
+ - Familiarity with observability systems and OpenTelemetry
+
+ - Experience with implementing systems with privacy or security compliance requirements, such as COPPA or GDPR
+
+ - A CS or other technical degree from a strong program
+
+We look for candidates who
+
+ - Have something to teach us
+
+ - Want to do work they are proud of to ship products they are proud of
+
+ - Have an urge to make a real impact on child development at scale
+
+ - Take initiative and full ownership of their work
+
+ - Prefer open and direct communication grounded in empathy to beating around the bush
+
+ - Exemplify integrity in their actions, decisions, and communication
+
+ - Want to build meaningful relationships at work
+
+Reasons to join us
+
+ - Shape how a whole company builds with AI agents, while the right way to do it is still being invented
+
+ - Protect the data of children and families, and build systems parents can trust
+
+ - See your work used by every engineer at Ello the week you ship it
+
+ - Join an A+ team with a culture of engineering excellence
+
+
+
+
+ABOUT ELLO
+
+Ello is a public benefit corporation on a mission to maximize the potential of all children. We're currently around ~50 people, headquartered in San Francisco with a second office in Nairobi, Kenya.
+
+
+
+Our team has deep expertise in artificial intelligence, K-12 education, and child development across institutions such as Stanford, Berkeley, Google, Apple, and more. We were part of Y Combinator's W20 batch and are funded by world-class investors including Goodwater Capital, Homebrew, Reed Hastings, Common Sense Growth, Ravensburger, Project A Ventures, Reach Capital, Khosla Ventures, WndrCo, Visible Ventures, and K9 Ventures.
+
+
+
+We're a small, collaborative team that takes each other's voices very seriously. Because our mission is to support all children, it is critical that our team is representative of the communities we work in; we place significant emphasis on ensuring diversity in our team and inclusion in our culture. If you have questions about immigration, reach out to us at recruiting@ello.com.
+
+
+
+We feel enormously privileged to be building at this moment. Advances in AI have made it possible, for the first time, to imagine giving every child a truly personalized teacher. We don't take that opportunity for granted.
+
+
+
+We work with urgency because millions of children can't wait. We care deeply about craftsmanship because learning experiences should feel magical. And we believe it's possible to build ambitious technology while building a company where people do the best work of their careers.
+
+
+
+If that excites you, we'd love to meet you.
+
+
+
+At Ello, diversity is a moral imperative and a competitive advantage. We do not discriminate based on race, religion, skin color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. We plan and structure our interviews to assess skills and experience directly. If you need accommodations throughout the interview process, please contact recruiting@ello.com.

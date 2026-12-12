@@ -1,0 +1,42 @@
+Entry Level Software Engineer (UIUC Spring 2027)
+DATE 2026-12-11T14:12:01-05:00 
+LOC Chicago (Headquarters); Seattle 
+SAL 
+
+(Hybrid)
+Description
+As a Software Engineer on DMC's Digital Workplace Solutions team, you will help clients streamline operations using platforms such as SharePoint, Microsoft Power Platform and more. Our Software Engineers also collaborate with internal stakeholders to develop and maintain DMC's in-house tools and workflows. This role combines a software development background with a customer-first approach to solving business challenges and delivering value through the right mix of custom, low-code, and no-code solutions. 
+About DMC
+DMC is a leading engineering consulting firm, delivering high-caliber engineering and custom software development services globally. Specializing in innovative solutions for manufacturing, testing, and product development, our expertise spans industries from aerospace to consumer-packaged goods to healthcare, and more. Our engineers excel in staying ahead of cutting-edge technologies and delivering top notch solutions. We prioritize technical excellence and cultivate a collaborative environment for independent and team-based work, reflecting our commitment to professional growth and providing forward-thinking solutions to clients. 
+This role is for any entry level candidates (0-3 years of experience) looking for a position in 2027. We have an exceptional onboarding and training program to help align your skillset with our technical offerings. 
+Responsibilities
+- Solve complex business challenges using platforms including SharePoint, Microsoft Power Platform, .NET, SQL, and React
+- Investigate and troubleshoot application issues, identify root causes, and implement effective solutions to maintain system reliability
+- Collaborate with project teams of varying sizes and experience levels
+- Assist senior engineers in scoping, estimating, and proposing new projects
+- Manage tasks with project teams, prioritizing needs and addressing risks and roadblocks
+- Consult with internal and external clients on status updates, maintaining positive rapport while addressing requests
+- Develop and grow leadership skills
+- Note: Occasional travel is required for supporting customer engagement
+Requirements
+Must be authorized to work in the U.S. without employer sponsorship now or in the future.
+- Bachelor’s degree in Computer Science or related field
+- Minimum GPA of 3.4
+- Proficiency in writing clean, readable code using object-oriented programming languages
+- Understanding of cloud computing concepts and modern software architectures
+- Interest in AI-assisted development tools and emerging AI technologies
+- Exposure to code standards, source control, automatic testing, and code review
+- Quick learner with a strong desire for continuous improvement 
+- Exposure to core business systems and data (e.g., ERP, CRM, data models, etc.)
+- Strong written and verbal communication skills for internal and external collaboration
+- Access to a reliable vehicle for work-related travel
+Additional Information
+- Benefits/Culture/Bonuses and More!
+- Office Locations
+- DMC Website
+- Engineering Blogs
+- Additional Career Opportunities 
+#LI-Hybrid
+Compensation is based on relevant experience, industry and location standards.
+Salary Range
+$87,500—$97,500 USD

@@ -1,0 +1,66 @@
+Security Engineer
+DATE 2026-12-11T16:49:03.000Z  dw=
+LOC {'@type': 'Place', 'address': {'@type': 'PostalAddress', 'addressLocality': 'Minneapolis', 'addressRegion': 'Minnesota', 'addressCountry': 'US'}}
+SAL $97k - $134k
+ORIG ['https://www.google.com/s2/favicons?domain=mspmac.org&amp;sz=128', 'https://governmentjobs.com/jobs/5563890']
+
+Position Summary
+As an IT Security Engineer, you'll help shape and strengthen the organization's cybersecurity program by designing and implementing security solutions that protect critical systems, data, and business operations. Working alongside Architects, Security Operations Analysts, and technology partners, you'll deliver secure, compliant, and innovative solutions that align with enterprise security strategies and industry best practices. This role offers the opportunity to tackle complex security challenges, influence key technology decisions, and make a measurable impact on the organization's security and resilience.
+To apply: click the "Apply" link located just above the position description, log-in and follow the instructions provided. Questions regarding this position can be directed to randa.hamid@mspmac.org or 612-713-8726. Applications will be accepted until 3:00 PM Monday , December 28, 2026.
+About the Metropolitan Airports Commission The Metropolitan Airports Commission (MAC) owns and operates one of the nation’s largest airport systems, including Minneapolis-St Paul International (MSP) and six general aviation airports. The MAC’s airports connect the region to the world and showcase Minnesota’s extraordinary culture to millions of passengers from around the globe who arrive or depart through MAC airports each year.
+MAC complies with the Americans with Disabilities Act. If an accommodation is required for you to participate in the application process because of a disability, please contact Tekia Jefferson at 612-726-8196 or Tekia.Jefferson@mspmac.org . MAC is an Equal Opportunity Employer and does not discriminate on the basis of race, religion, color, gender, age, nationality, or disability.
+Position Description
+Job Duties
+- Design, build, test and maintain SOAR workflows that automate alert enrichment, triage, containment, notification and ticketing
+- Design and implement AI capabilities for security monitoring and response (e.g., AI-assisted triage, investigation summaries and guided or automated response), with human approval steps, guardrails, logging and testing appropriate to the risk of each action
+- Develop scripts and integrations (e.g., PowerShell, Python, REST APIs) that connect security tools, IT service management, identity and cloud platforms
+- Define, track and report key performance indicators (KPIs) for security operations and automation, such as time to detect, time to respond, automation coverage and false-positive rates
+- Implement and test the effectiveness of security controls in assigned technologies
+- Provision, administer, maintain, and deprovision assigned systems
+- Assist others in troubleshooting challenges in implementing security controls or technologies
+- Assess feasibility and criticality of vulnerabilities in systems and system components
+- Determine if information security-enabled products reduce identified risk to acceptable levels
+- Determine if security controls and technologies reduce identified risk to acceptable levels
+- Establish risk mitigation plan for systems and system components through identified security measures
+- Advise stakeholders on disaster recovery, contingency, and continuity of operations plans
+- Design testing to determine the adequacy of access controls
+- Document disaster recovery and continuity of operations processes
+- Participate as needed in incident response activities
+- Other duties as assigned
+Individual Contributor (IC) Competencies
+- Customer Focus - Building strong customer relationships and delivering customer-centric solutions
+- Decision Quality - Making good and timely decisions that keep the organization moving forward
+- Action Oriented - Taking on new opportunities and tough challenges with a sense of urgency, high energy and enthusiasm
+- Optimizes Work Processes - Knowing the most effective and efficient processes to get things done, with a focus on continuous improvement
+- Ensures Accountability - Holding self and others accountable to meet commitments
+- Collaborates - Building partnerships and working collaboratively with others to meet shared objectives
+- Values Differences - Recognizing the value that different perspectives and cultures bring to an organization
+- Communicates Effectively - Developing and delivering multi-mode communications that convey a clear understanding of unique needs of different audiences
+- Courage - Stepping up to address difficult issues, saying what needs to be said
+- Instills Trust - Gaining the confidence and trust of others through honesty, integrity and authenticity
+- Self-Development - Actively seeking new ways to grow and be challenged using both formal and informal development channels
+- Situational Adaptability - Adapting approach and demeanor in real time to match the shifting demands of different situation
+Position Requirements
+Education Requirements
+- Bachelor’s degree in computer science, information technology, information security or a related field with 1-3 years of applicable experience.
+Minimum Requirements
+- Experience with networking systems such as firewalls and routers.
+- Experience analyzing and evaluating computer systems, identifying issues and providing solutions to ensure networks are operating securely.
+- Experience automating tasks across multiple systems using orchestration tools, custom scripting, or AI integration.
+- Time management
+- Ability to manage several projects simultaneously from design to implementation
+- Ability to communicate technical information to other technical team members but also to coworkers in other departments who may not have knowledge of networking technical terminology
+Desirable Requirements
+- DoD 8140 - IAT Level II. This is a mid-level technical qualification that typically holds an active, approved credentials such as: - CompTIA Security+ (CE)
+- CompTIA CySA+
+- ISC2 SSCP (Systems Security Certified Practitioner)
+- GIAC GSEC (Security Essentials)
+- EC-Council CND (Certified Network Defense)
+- GIAC GICSP (Global Industrial Cyber Security Professional)
+- Red Hat RHCSA (Red Hat Certified System Administrator)
+- OR IASAE Level I include for example:
+- CISSP (Certified Information Systems Security Professional)
+- CSSLP (Certified secure Software Lifecycle Professional)
+- CASP+ (Comp TIA Advanced Security Practitioner)
+Other Information
+This position provides an opportunity for on-site and remote work. MAC's remote work policy requires employees to be on-site three days of the week. Among the three on-site days, one of them must be either a Monday or a Friday and on Tuesdays, all employees are required to be onsite.

@@ -1,0 +1,67 @@
+Software Engineer I (Entry Level)
+DATE 2026-12-11T21:48Z
+LOC Tucson onsite
+SAL 75-90k
+
+Software Engineer I (Entry Level)
+Tucson, AZ
+ 
+Company Overview
+About Our Transition to Ondas Sentinel
+World View was recently acquired by Ondas Inc. (NASDAQ: ONDS) and, together with DZYNE Technologies, has joined forces to create Ondas Sentinel. Ondas Sentinel is a next-generation U.S. defense platform integrating long-endurance ISR, autonomous systems, counter-UAS technologies, and mission intelligence.
+While World View is now part of Ondas Sentinel, we are still legally operating as World View as we complete the formal integration of our systems and processes. As a result, you may see roles cross-posted across DZYNE and World View, during this transition. All positions represent opportunities within the same combined organization.
+ 
+What does this mean for candidates?
+You’re joining a team that is accelerating the future of autonomous defense.
+You’ll be part of a company backed by significant investment, strong growth, and mission-proven technology.
+You’ll work alongside world-class engineers and innovators who have already delivered thousands of operational flight hours, high-impact ISR capabilities, leading counter-UAS systems, and breakthrough autonomous effects.
+You’ll help shape a unified platform that enables operators to see more, decide faster, and act with confidence across the modern battlespace.
+Together, Ondas Sentinel is building something bigger than any one company, a scalable, integrated defense organization designed to meet emerging mission needs with speed, precision, and purpose.
+If you’re energized by ambitious missions, rapid innovation, and a chance to help define the future of autonomous defense, we’d love to have you on the team.
+ 
+Job Description
+We are seeking an early-career Software Engineer to help build Mission Control and Ground Software, the tools that connect manned and unmanned stratospheric flight platforms to our ground systems. You will work alongside experienced engineers who will mentor you, review your code, and help you grow into broader technical ownership. This is a strong fit for new graduates and engineers with up to 2 years of experience who want hands-on exposure to real flight operations.
+You should be eager to learn, comfortable working in a team (onsite and remote), and receptive to both giving and receiving constructive feedback.
+ 
+Role Responsibilities
+Help gather and document requirements, and contribute to natural-language software requirements specifications with guidance from senior engineers.
+Design, develop, test, and maintain software following the team's development process, and suggest improvements to it.
+Contribute to automated test and flight infrastructure (hardware and software).
+Communicate clearly and frequently through chat, email, voice calls, and in-person meetings.
+Work with the self-driving software teams to deliver new features and capabilities.
+Write clean, standards-compliant, and extensible code.
+Investigate and resolve system issues raised by users, escalating when needed.
+Complete assigned tasks on time, provide effort estimates with support, and report status accurately.
+Support mission operations in Mission Control and complete recurring Mission Control training.
+Help write documentation and training materials for mission operation tools.
+Help improve products and documentation during and after missions to reduce flight risk and improve reliability.
+ 
+Qualifications
+Required
+ 
+BS in Computer Engineering, Computer Science, or a related field (or equivalent practical experience).
+0 to 2 years of professional experience; internships, co-ops, research, and substantial project work count.
+Working knowledge of JavaScript or TypeScript and Python.
+Familiarity with HTML5, CSS, JSON, and REST APIs.
+Exposure to a web framework such as React and to Node.js.
+Basic understanding of SQL databases.
+Familiarity with Git and basic testing practices.
+Strong problem-solving skills and a willingness to learn.
+ 
+Preferred
+Experience with Electron, NoSQL databases (PostgreSQL or MongoDB), Docker, or CI/CD.
+Exposure to Agile methods such as Scrum or Kanban.
+Interest in aerospace, defense, robotics, or autonomous systems.
+ 
+ 
+ 
+What We Offer
+You will work side by side with experts in emerging technology, gaining exposure to cutting edge ideas and projects that are shaping the future. We offer a comprehensive benefits package including Medical, Dental, Vision, and Life Insurance because we believe in taking care of the you as a person, not just a team member. 
+Our Tucson workplace is designed to support collaboration, focus, and well-being, with an on-site environment that keeps supply chain, manufacturing, engineering, quality, and program teams closely connected to the mission.
+We believe in creating a dynamic and inclusive workplace where creativity thrives, and every voice is heard. Our commitment to all team members is built upon five core cultural pillars: Pioneer, Grit, Care, Deliver, Evolve and Own. Together, these pillars form the foundation of our employee experience while adhering to the highest standards of ethical and sustainable practices.
+ 
+Some Final Notes
+The description gives you a sense of what the position involves but is not an exhaustive list. We are a growing and evolving team, which means your responsibilities may shift or expand over time as new opportunities arise. Flexibility and curiosity are part of what makes our work exciting! 
+At Ondas Sentinel, we are proud to be an equal opportunity employer. We celebrate belonging and diversity and are committed to creating an inclusive environment for all team members. We welcome applications from every background and life experience because we know our differences make us stronger.
+ 
+ 
