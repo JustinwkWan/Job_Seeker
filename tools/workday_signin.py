@@ -9,7 +9,6 @@ It never creates accounts, never ticks agreement boxes and never submits.
 
 One-time setup (on your Mac):
     python3 -m pip install playwright keyring
-    python3 -m playwright install chrome      # or skip if Google Chrome is installed
     python3 tools/workday_signin.py --save-password
         (asks for the password once and stores it in the Keychain;
          use --tenant rtx-globalhr to store a different one for one company)
@@ -20,8 +19,13 @@ Use:
     python3 tools/workday_signin.py --from-queue            # every Workday sign-in row in QUEUE.md
     python3 tools/workday_signin.py --from-queue --pick     # choose which rows
 
-The browser uses its own profile folder (~/.workday-helper-profile), so Workday
-sign-ins are remembered between runs and your normal Chrome is not touched.
+The script starts a separate Chrome window with its own profile folder
+(~/.workday-helper-profile), so Workday sign-ins are remembered between runs and
+your normal Chrome is not touched. That window stays open after the script ends.
+
+So Claude can fill the applications afterwards (one-time): in that helper window,
+install the Claude extension from https://claude.ai/chrome and sign in to the same
+claude.ai account. Then run the script and tell Claude "Workday is ready".
 """
 
 from __future__ import annotations
@@ -36,6 +40,8 @@ from urllib.parse import urlparse
 DEFAULT_EMAIL = "justinwan777@gmail.com"
 KEYCHAIN_SERVICE = "workday-helper"
 PROFILE_DIR = Path.home() / ".workday-helper-profile"
+CHROME_PATH = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+DEBUG_PORT = 9333
 QUEUE_FILE = Path(__file__).resolve().parent.parent / "applications" / "QUEUE.md"
 
 # Workday marks its controls with data-automation-id; these are stable across tenants.
@@ -222,22 +228,51 @@ def main() -> None:
 
     mode = "last" if args.use_last else ("autofill" if args.autofill else "manual")
 
+    start_helper_chrome()
+
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
-        ctx = p.chromium.launch_persistent_context(
-            str(PROFILE_DIR), channel="chrome", headless=False, no_viewport=True,
-            args=["--start-maximized"])
-        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        # Attach to the helper Chrome instead of launching an automated one, so the
+        # window stays a normal Chrome (Claude extension works in it) and stays open
+        # after this script exits.
+        browser = p.chromium.connect_over_cdp(f"http://127.0.0.1:{DEBUG_PORT}")
+        ctx = browser.contexts[0]
         for n, (label, url) in enumerate(jobs, 1):
-            if n > 1:
-                page = ctx.new_page()          # one tab per job; earlier tabs stay open
+            page = ctx.new_page()              # one tab per job
             try:
                 result = open_job(page, url, mode, args.email)
             except Exception as e:             # keep going with the next job
                 result = f"error: {e.__class__.__name__}: {str(e)[:120]}"
             print(f"[{n}/{len(jobs)}] {label[:70]}\n        -> {result}")
-        input("\nAll tabs are open. Fill in and submit yourself, then press Enter here to close the browser... ")
-        ctx.close()
+    print("\nDone. The Workday tabs stay open in the helper Chrome window.")
+    print('Tell Claude "Workday is ready" to have it fill these applications.')
+
+
+def start_helper_chrome() -> None:
+    """Start the helper Chrome (own profile, local debug port) unless it's already running."""
+    import socket
+    import subprocess
+    import time
+
+    def port_open() -> bool:
+        with socket.socket() as s:
+            s.settimeout(0.5)
+            return s.connect_ex(("127.0.0.1", DEBUG_PORT)) == 0
+
+    if port_open():
+        return
+    if not Path(CHROME_PATH).exists():
+        sys.exit(f"Google Chrome not found at {CHROME_PATH}; set CHROME_PATH at the top of this file.")
+    PROFILE_DIR.mkdir(exist_ok=True)
+    subprocess.Popen(
+        [CHROME_PATH, f"--user-data-dir={PROFILE_DIR}", f"--remote-debugging-port={DEBUG_PORT}",
+         "--remote-debugging-address=127.0.0.1", "--no-first-run", "--no-default-browser-check"],
+        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
+    for _ in range(40):
+        if port_open():
+            return
+        time.sleep(0.5)
+    sys.exit("Helper Chrome did not start; try again.")
 
 
 if __name__ == "__main__":

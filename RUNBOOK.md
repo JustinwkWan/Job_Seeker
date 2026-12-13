@@ -305,6 +305,7 @@ kept for when he asks for help on one. Every company is a separate tenant with i
   segmented fields: type the digits into each segment.
 - Self Identify (disability form CC-305) needs a name and today's date plus the disability answer from the bank.
 - Each page validates on "Save and Continue"; read the error banner at the top and fix before moving on.
+- **Helper window (2026-12-13):** Justin runs `python3 tools/workday_signin.py --from-queue` on his Mac himself. It signs in from his Keychain in a separate helper Chrome (profile ~/.workday-helper-profile, has its own Claude extension) and opens each job's application page. When he says "Workday is ready", pick that browser (list_connected_browsers / select_browser) and fill each open Workday tab from the answer bank up to Review. Claude never starts the script itself (it enters a password).
 
 ### Fallback: AppleScript Chrome control (`mcp__remote-devices__Control_Chrome__*`)
 Only when the extension can't connect. Needs Chrome → View → Developer → **Allow JavaScript from Apple Events**
