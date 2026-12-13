@@ -28,7 +28,7 @@ if [ ! -x "$VENV/bin/python" ]; then
   echo "Setting up the helper environment in $VENV (one time)..."
   "$PY" -m venv "$VENV"
   "$VENV/bin/pip" install --quiet --upgrade pip
-  "$VENV/bin/pip" install --quiet playwright keyring
+  "$VENV/bin/pip" install --quiet keyring
 fi
 
 exec "$VENV/bin/python" "$HERE/workday_signin.py" "$@"
