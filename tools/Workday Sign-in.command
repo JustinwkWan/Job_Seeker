@@ -6,7 +6,7 @@
 # Find the job_seeker repo: next to this file, a few usual places, else Spotlight.
 find_repo() {
   local here; here="$(cd "$(dirname "$0")" && pwd)"
-  for d in "$here/.." "$here" "$HOME/job_seeker" "$HOME/Documents/job_seeker" \
+  for d in "$here/.." "$here" "$HOME/Documents/Vscode_Projects/job_seeker" "$HOME/job_seeker" "$HOME/Documents/job_seeker" \
            "$HOME/Desktop/job_seeker" "$HOME/Projects/job_seeker" "$HOME/code/job_seeker" \
            "$HOME/Developer/job_seeker" "$HOME/GitHub/job_seeker"; do
     [ -x "$d/tools/workday-signin.sh" ] && { (cd "$d" && pwd); return; }

@@ -10,7 +10,7 @@ mkdir -p "$(dirname "$LOG")"
 notify() { osascript -e "display notification \"$1\" with title \"Workday Sign-in\"" >/dev/null 2>&1; }
 
 find_repo() {
-  for d in "$HOME/job_seeker" "$HOME/Documents/job_seeker" "$HOME/Desktop/job_seeker" \
+  for d in "$HOME/Documents/Vscode_Projects/job_seeker" "$HOME/job_seeker" "$HOME/Documents/job_seeker" "$HOME/Desktop/job_seeker" \
            "$HOME/Projects/job_seeker" "$HOME/code/job_seeker" "$HOME/Developer/job_seeker" \
            "$HOME/GitHub/job_seeker" "$HOME/Job_Seeker" "$HOME/Documents/Job_Seeker"; do
     [ -x "$d/tools/workday-signin.sh" ] && { echo "$d"; return; }
