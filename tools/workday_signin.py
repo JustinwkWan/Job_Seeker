@@ -7,17 +7,17 @@ browser open on the application page so you can attach your resume and go on.
 
 It never creates accounts, never ticks agreement boxes and never submits.
 
-One-time setup (on your Mac):
-    python3 -m pip install playwright keyring
-    python3 tools/workday_signin.py --save-password
-        (asks for the password once and stores it in the Keychain;
-         use --tenant rtx-globalhr to store a different one for one company)
+One-time setup (on your Mac, Homebrew):
+    ./tools/workday-signin.sh --save-password
+        (installs Python/Chrome with brew if missing, makes its own environment,
+         asks for the password once and stores it in the Keychain; use
+         --tenant globalhr to store a different one for one company)
 
 Use:
-    python3 tools/workday_signin.py "https://visa.wd5.myworkdayjobs.com/Visa/job/..."
-    python3 tools/workday_signin.py --autofill URL          # "Autofill with Resume" page
-    python3 tools/workday_signin.py --from-queue            # every Workday sign-in row in QUEUE.md
-    python3 tools/workday_signin.py --from-queue --pick     # choose which rows
+    ./tools/workday-signin.sh "https://visa.wd5.myworkdayjobs.com/Visa/job/..."
+    ./tools/workday-signin.sh --autofill URL          # "Autofill with Resume" page
+    ./tools/workday-signin.sh --from-queue            # every Workday sign-in row in QUEUE.md
+    ./tools/workday-signin.sh --from-queue --pick     # choose which rows
 
 The script starts a separate Chrome window with its own profile folder
 (~/.workday-helper-profile), so Workday sign-ins are remembered between runs and
