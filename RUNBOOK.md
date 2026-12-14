@@ -288,6 +288,7 @@ and press Return to pick the highlighted option; wait 2 s before Return on Schoo
 press Escape after the multi-select Active Security Clearance. Batch a whole form in one `browser_batch`. School, Degree and Discipline
 search as you type; Location (City) needs the typed city, then pick "Bellevue, Washington, United States".
 GPA is a 0.1-step list: 3.59 → "3.6 out of 4.0". Race appears only after Hispanic/Latino = No.
+Cloud-browser test (2026-12-14): from the cloud workspace's headless Chromium, Greenhouse accepted the filled form but then asked for an 8-character code emailed to Justin, so cloud submits don't work there; Ashby's invisible reCAPTCHA would likely flag it too. Use Claude in Chrome.
 
 **Workday** (`*.myworkdayjobs.com`): **skipped by the apply run since 2026-11-30** (Justin applies himself). Notes
 kept for when he asks for help on one. Every company is a separate tenant with its own account.
