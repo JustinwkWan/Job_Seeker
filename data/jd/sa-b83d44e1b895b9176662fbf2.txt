@@ -1,0 +1,232 @@
+Junior AI Engineer
+
+About Provectus
+  Full-time ·   Base $80,000–$120,000,  
+
+  at least 3 days/week onsite in NYC (SoHo); ideally, you live within commuting distance of NYC; occasional paid visits to customer sites. 
+
+  US work authorization required; no Visa sponsorship. 
+
+  
+
+  You build parts of the AI system inside a customer engagement, with a senior engineer next to you, and learn fast how real AI work gets to production. 
+
+ Provectus is a boutique AI-first systems integrator and an Anthropic Preferred Partner. We work in small, senior teams, close to each customer, and have deep experience in financial services, insurance, healthcare, and life sciences. We are about 400+ people in more than eight countries, and we are building New York into our East Coast hub. High agency, low ego. Growth-oriented: people own the problem, care more about getting it right than who gets the credit, and keep pushing to get better.
+
+The role:
+ 
+  What you own 
+
+ The parts of an application you build inside an engagement: features, prompts, tool calls, tests, and documentation. You own them until they are done and working, and you ask for help early when you are stuck.
+
+  You work with 
+
+ AI Engineers and the FDE on your engagement, your mentor, and sometimes the customer's end users.
+
+
+
+Why join:
+ 
+ Real AI work from your first months, with people who teach you how to do it well.
+
+
+ 
+  Production AI, not a sandbox.  You work on real customer projects at banks, insurers and healthcare companies, built with Claude and AWS, next to a senior engineer.
+
+
+
+ 
+  Anthropic Preferred Partner . Claude is at the core of our work. You get Anthropic's partner training and certification path from the start.
+
+
+
+ 
+  A mentor and a clear path to grow.  A mentor and a buddy from day one, regular feedback, and a clear path from Junior to AI Engineer as your scope grows.
+
+
+
+ 
+  Part of a team built from zero.  You join the first New York team and help shape how it works and learns together.
+
+
+
+
+
+
+What you will do:
+ 
+  Learn the workflow 
+
+
+ Join discovery sessions with the customer and the senior engineers. Learn how people do the work today and what a good result looks like. Help turn what you hear into clear tasks.
+
+
+  Build with guidance 
+
+
+ Build features of applications and agents with Claude and other models: prompts, tool use, retrieval, MCP servers and simple integrations with the customer's data.
+
+ Start by extending the MCP servers and tools the team already has, then build new ones.
+
+ Write tests and evals for what you build, and have a senior engineer review your code. Over time, take a small part of the application from prototype to production on your own.
+
+
+  After launch 
+
+
+ Watch how the application works with real users, fix bugs, and collect feedback. Help keep the documentation and run-books up to date.
+
+
+  Team and practice 
+
+
+ Share what you learn: short demos, notes, internal sessions. Help improve our starter repos and reusable components. Take part in the life of the New York office.
+
+
+
+
+Who we look for:
+ 
+  Up to 2 years of experience building software.  Internships, open source, hackathons and serious side projects count if you build something that works and can explain how.
+
+  Typical backgrounds:  a computer science or engineering degree, a first job or internship as a developer, a career switch into engineering.
+
+  AI and engineering 
+
+
+ 
+ Solid programming basics in Python; JavaScript or TypeScript.
+
+
+
+ 
+ You have built something with an LLM API, such as a chatbot, an agent or a retrieval app. Side projects count.
+
+
+
+ 
+ You know what MCP is and have connected a model to a tool or a data source with it, or built a simple MCP server.
+
+
+
+ 
+ Basics of Git, APIs, SQL and the command line. Some experience with a cloud such as AWS is a plus.
+
+
+
+ 
+ Daily use of AI coding tools, and the habit of checking and understanding what they produce.
+
+
+
+
+  How you work 
+
+
+ 
+ Curious: you ask good questions and want to understand the problem behind a task.
+
+
+
+ 
+ You explain your work clearly, in writing and out loud.
+
+
+
+ 
+ You take feedback well and use it quickly.
+
+
+
+ 
+ You finish what you start, and you say early when you are stuck.
+
+
+
+
+
+
+What we offer:
+ 
+  Build products , not only client projects.
+
+  Full-time. 
+
+  Logistics.  At least 3 days/week onsite in NYC (SoHo); ideally, you live within commuting distance of NYC; occasional paid visits to customer sites.
+
+  US work authorization required; we do not sponsor visas. 
+
+  Base salary:  $80k–$120k. The salary range is determined through interviews and a review of the applicant's education, experience, knowledge, skills, and abilities, as well as alignment with market data.
+
+ 
+  Health Insurance:  
+
+
+  Medical: $0 in-network deductible, no referral needed for specialists, preventive care and virtual visits at no charge.
+
+  Dental: up to $3,500 per person each year, orthodontics for adults and children.
+
+  Vision: yearly eye exam plus a frame or contact lens allowance.
+
+
+  Life and AD&D, short- and long-term disability , paid 100% by Provectus.
+
+
+  Life and AD&D: $150,000.
+
+  Disability: 60% of your pay, up to $2,500 a week short-term and $15,000 a month long-term.
+
+
+  401(k) plan  — the company contributes 3% of your salary regardless of whether you contribute yourself. 
+
+  Unlimited Paid Time Off and a sick leave policy.  
+
+  Paid Company Holidays. 
+
+  Professional Development:  Coverage for AWS and Anthropic certifications.
+
+  Growth . Provectus pays for certifications such as AWS and Claude. Customer workshops, events and meetups.
+
+
+
+
+
+We’re real:
+
+ A person reads your application. We filter out AI-generated and fraudulent submissions automatically. Every application that clears that filter is read by someone on our team.
+
+ We may ask for a quick ID verification. Fraudulent applications are common, and this protects real candidates.
+
+ You’ll meet the people you’d work with. We host AI engineering events in New York and San Francisco. We'd be happy to talk in person. You'll interview with our FDEs and Stepan Pushkarev, Co-Founder & CEO.
+
+
+How we hire:
+ 
+ Four steps. You talk to an engineer from the first call.
+
+ 
+ 
+  Intro conversation  with one of our technical leaders: we get to know each other, tell you about Provectus, and hear about what you have built.
+
+
+
+ 
+  Live engineering session : you build a small feature with an LLM under given constraints, with an engineer next to you. We expect you to use AI; we'll look at how you think, how you check your work, and how you learn.
+
+
+
+ 
+  Culture conversation  with our team: how you learn, work with a team, and take feedback.
+
+
+
+ 
+  Offer  with the hiring manager: next steps and offer details.
+
+
+
+ 
+ Help build our New York team from day one.
+
+
+

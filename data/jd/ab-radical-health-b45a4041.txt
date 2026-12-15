@@ -1,0 +1,116 @@
+Member of Technical Staff - SWE
+ABOUT RADICAL
+
+Radical Health http://joinradical.com/ is building AI-native Cancer Clinics that deliver better outcomes than leading US oncologists at lower cost.
+
+We've raised over $20M and are backed by Khosla Ventures and the Mayo Clinic. Our oncology foundation model is trained on over 1B multimodal events from the top US cancer centers, the first time this data has ever been accessed.
+
+Of 2M Americans diagnosed every year, 83% never see a specialist who deeply understands their case and live 40% shorter as a consequence.
+
+We deliver AI-enabled care ourselves through our own nationwide medical practices. Our nurse practitioners and oncologists informed by our foundation model, see patients across the US covered by insurance.
+
+We've already served thousands of cancer patients, with an average patient rating of 9.4/10. Our aim is a world where cancer patients can get expert-level treatment recommendations and nursing support in minutes, 24/7.
+
+
+
+The Role
+
+We deliver care directly to patients. A patient finds us, gets answers from our AI in minutes and books a video visit with one of our clinicians, all in one product.
+
+You'll build across that whole journey, from the patient app to the EHR, billing and records integrations behind it. Everything you ship is measured by what it does for patients.
+
+This is an IC hire. You'll write code every day and work directly with Bryan (CTO) and our customers.
+
+
+
+What you'll own
+
+ - The patient product, from onboarding and booking their first visit to gathering their records and their longitudinal care.
+
+ - Clinician tools our NPs and oncologists use every day, with our AI in their workflow.
+
+ - The integrations behind care, like health record processing, claims, and billing.
+
+ - What healthcare looks like in the age of AI, starting with our own cancer clinics and the thousands of patients we already serve.
+
+
+
+Who you are
+
+ - Early-career to senior engineer with strong fundamentals, who writes reliable code and wants to own systems end to end.
+
+ - Full-stack. React/TypeScript and Python, comfortable owning a system from design to production.
+
+ - AI-native. AI tooling is your default workflow and your output shows it. We have strong AI-native internal tooling for you we'd expect you to take advantage of.
+
+ - A plus if you joined a strong healthcare startup early and stayed 2 to 3+ years as it scaled.
+
+ - Healthcare integration experience (EHRs, FHIR, claims) is a plus.
+
+
+
+This role may not be right for you if
+
+ - You want every task fully scoped and handed to you before you start.
+
+ - You need a mature platform and settled processes to do your best work.
+
+ - You prefer remote work.
+
+ - You don't want to work closely and directly with customers, clinicians and patients.
+
+
+
+What we offer
+
+ - 💲 $150k to $230k total compensation, split between base salary and meaningful equity
+
+ - 💊 Top-tier health, dental and vision insurance
+
+ - ✈️ Visa and relocation support (O-1/H-1B)
+
+ - 🏋️ Equinox membership and free meals in the office
+
+ - 🌴 Quarterly company offsites, past trips include Costa Rica and Vegas
+
+
+
+Our hiring process
+
+We move fast and can run the whole process in under two weeks.
+
+ 1. 15 mins with Ollie (Chief of Staff). A first conversation about your background and what you're looking for.
+
+ 2. 30 mins with Bryan (CTO). We get to know you and what drives you, and you get to know what we're building.
+
+ 3. 30 mins with Simone (CEO). Mission, values, culture, and your career trajectory.
+
+ 4. Technical task. A short real-world task that mirrors the actual job, max 3 hours.
+
+ 5. Paid in-person day at our SF office. You work on real project work alongside the team. You'll be part of the team for the day.
+
+ 6. References and offer.
+
+
+
+Referrals
+
+Send us the best engineer in your network and we'll send you the latest iPhone or AirPods Max if we hire them.
+
+
+
+The team
+
+Some people you'll work with include:
+
+ - Simone. 2x founder, #1 graduate at the University of St Andrews (Principal's Medal) and 2x national tennis champion.
+
+ - Bryan. Ex-founder, ranked #1 in Biology at Cambridge and ex-military intelligence.
+
+ - Dr Marty Makary. Former Commissioner of the FDA and Johns Hopkins surgical oncologist.
+
+ - Kalind Thakkar. Core founding team of Gemini at Google DeepMind and a contributor on the Gemini 1 paper.
+
+ - Tom Joy, PhD. 2x founder with a PhD in AI from Oxford, 3 patents, and papers at NeurIPS, ICLR and CVPR.
+
+ - Dr Amin Nassar. Medical oncologist trained at Harvard Medical School and Yale. 70+ papers, including in NEJM, Cancer Cell, Nature Comms., and JCO.
