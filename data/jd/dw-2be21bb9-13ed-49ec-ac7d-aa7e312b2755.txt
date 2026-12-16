@@ -1,0 +1,59 @@
+Data Platform Engineer (Account Executive) - Burson
+class="job-title">Data Platform Engineer (Account Executive) - Burson
+ Posted yesterday
+ $35k - $75k
+ Source-provided salary
+ Interested in this role?
+ Start for free 
+ Dreamwork can write a resume and cover letter tailored to this Data Platform Engineer (Account Executive) - Burson role at Burson, and on Pro or Dreamer it can submit the application for you when you tap Apply.
+ View original posting 
+ Details
+ Type Full-time 
+ Department Intelligence & Insights - Burson 
+ Level JUNIOR 
+ Function Engineering 
+ Who we are: 
+ Burson, part of WPP, is the global communications leader built to create value for clients through reputation. With highly specialized teams, industry-leading technologies and breakthrough creative, we help brands and businesses redefine reputation as a competitive advantage so they can lead today and into the future. When you work at Burson, you are part of a global community of lifelong learners who thrive at the edge of innovation.
+ WPP (LSE/NYSE: WPP) is the trusted growth partner for the world’s leading brands. We unite cutting-edge media intelligence and data solutions, world-class creativity, next-generation production, transformative enterprise solutions and expert strategic counsel in a single company – powered by exceptional talent and our agentic marketing platform, WPP Open, to help our clients navigate change, capture opportunity and deliver transformational growth. For more information, visit WPP.com 
+ For more information visit bursonglobal.com and follow us on LinkedIn and Instagram .
+ More about the role: 
+ We are seeking a Data Platform Engineer to join Burson's Insights & Intelligence (I&I) team.
+ The I&I team sits at the heart of Burson's work, turning data into strategic insights that drive storytelling, campaign performance, and business outcomes. With an expanding client roster and growing scopes of work, our best-in-class team supports some of the world's most recognizable global brands across industries including technology, consumer goods, and telecommunications.
+ This role sits at the intersection of cloud infrastructure and data engineering, with a core focus on supporting and maintaining our applications and data systems on Google Cloud Platform. You will play a key role in keeping the codebase healthy, the infrastructure reliable, the deployment pipeline running smoothly, and the data pipelines that underpin our analytics and AI-driven initiatives operating at scale. As the team's product suite grows, this role will naturally evolve, expanding from our existing GCP environment into supporting the cloud deployment of new applications and data platforms, potentially across multiple cloud providers.
+ This is a great opportunity for someone early in their career who is excited to apply technical skills to real-world business, marketing, and communications challenges. Working closely with data engineers, data scientists, and analysts, you'll contribute to ensuring our applications and data systems run securely and efficiently while helping to build the cloud foundation that underpins the team's next generation of tools and products.
+ The ideal candidate has 1-2 years of relevant experience in Google Cloud Platform, containerization (Docker), Python, and GitHub-based development workflows, with some exposure to data engineering concepts such as pipelines, ETL/ELT processes, and cloud data warehousing. We're looking for someone who is proactive, eager to learn, and comfortable taking responsibility for day-to-day operations, with the ambition to grow with the role as our product suite expands.
+ What you'll do: 
+ Support and maintain our core application codebase on Google Cloud Platform, contributing to stable, reliable, and secure day-to-day operations
+ Help manage and maintain the GitHub repository, including version control workflows, code quality standards, and ongoing upkeep
+ Collaborate with data engineers and data scientists to ensure platform infrastructure meets evolving application and data pipeline requirements
+ Build, maintain, and iterate on Dockerfiles and container configurations to package and deploy applications reliably on GCP
+ Work with GCP infrastructure (including Cloud Run, GKE, Artifact Registry, Cloud Storage, Cloud Build, and BigQuery) to ensure applications and data systems run reliably, securely, and at scale
+ Monitor application, pipeline, and infrastructure health, flag issues, and contribute to improvements in uptime, performance, and reliability
+ Support the automation of deployment, build, and release workflows using CI/CD pipelines (e.g., GitHub Actions, Cloud Build, or similar tooling)
+ Write and maintain Python and SQL code to support application operations, data transfers, pipeline automation, and infrastructure scripting
+ Support the deployment and operation of data pipelines and ETL/ELT workflows on GCP, working alongside data engineers to ensure reliable data movement and transformation
+ Assist with environment configuration, secrets management, and access controls in alignment with security best practices
+ Contribute to documentation of infrastructure architecture, deployment processes, and operational runbooks; as the role evolves, extend cloud engineering support to new applications and data platforms across additional cloud environments (e.g., AWS, Azure)
+ Experience that contributes to success: 
+ 1-2 years of experience in cloud engineering, DevOps, platform engineering, or a closely related field, including relevant internship or professional experience
+ Bachelor's degree in Computer Science, Engineering, Information Technology, or another relevant discipline
+ Hands-on experience with Google Cloud Platform, with familiarity with services such as Cloud Run, GKE, Cloud Build, Artifact Registry, Cloud Storage, IAM, and BigQuery strongly preferred
+ Proficiency with Docker and containerization, including experience writing and optimizing Dockerfiles and managing container-based deployments
+ Strong working knowledge of Git and GitHub, including branch management, pull request workflows, and CI/CD integration
+ Practical Python development skills, with experience writing scripts for automation, data handling, or application support; basic SQL skills and familiarity with cloud data workflows is a plus
+ Foundational understanding of data pipeline concepts and ETL/ELT processes; familiarity with tools such as Cloud Dataflow, Pub/Sub, or dbt is a plus
+ Familiarity with infrastructure-as-code tools (e.g., Terraform) is a plus; exposure to additional cloud platforms such as AWS or Azure is also a plus, as the role is expected to expand to support multi-cloud deployments over time
+ #LI-FB1 
+ Burson is an equal opportunity employer and considers applicants for all positions without discrimination or regard to particular characteristics. We are committed to fostering a culture of respect in which everyone feels they belong and has the same opportunities to progress in their careers. 
+ Individual compensation varies based on job-related factors, including location, business needs, level of responsibility, experience, and qualifications. We offer a competitive benefits package; click here for more details: https://mybenefits.wpp.com/public/welcome .
+ The base salary for this position at the time of this posting may range between:
+ $35,000 — $75,000 USD 
+ You belong at Burson: 
+ Our vision is for Burson to be the leading ‘academy company’ for creative communications professionals and emerging leaders. We provide a dynamic environment where ambitious colleagues come to elevate their skills, expand their networks, and ultimately, produce the best solutions for today’s leading brands. Our commitment to your growth is reflected in our robust benefits and people programs, which include professional development opportunities, mentorship programs with industry leaders, a vibrant and inclusive company culture fostering collaboration and innovation and packages designed to reward and retain top talent. We invest in our people because we believe their success is our success.
+ At Burson, we’re an agency of learn-it-alls. We recognize that the things we do best, creativity and communications, require a level of nuanced understanding. That’s why it’s imperative for us to hire extraordinarily talented people of all backgrounds and identities. Without that we can’t do the essential work of inspiring bold ideas, fostering constructive dialogue, cultivating meaningful experiences, and driving innovation and creativity for our partners. Your unique point of view—your talent—is what makes you a #BursonPerson, and it’s how we deliver exceptional results for our clients, together.
+ We believe the best work happens when we're together, fostering creativity, collaboration, and connection. That's why we’ve adopted a hybrid approach, with teams in the office around four days a week. If you require accommodations or flexibility, please discuss this with the hiring team during the interview process.
+ When you click the "Submit Application" button below, this will send any information you add below to Burson. Before you do this, we think it's a good idea to read through our  Recruitment Privacy Policy. California residents should read our   California Recruitment Privacy Notice. This explains what we do with your personal data when you apply for a role with us, and, how you can update the information you have provided us with or how to remove it. 
+ Similar jobs
+ Account Executive jobs in the United States 4882 DevOps Engineer jobs in the United States 3834 Account Executive jobs in New York 463 DevOps Engineer jobs in New York 234 Account Executive jobs at Burson 27 
+ This listing is tracked by dreamwork from public job postings. Want it prepared into a personalized application pack? Start for free → 
+ Posted yesterday

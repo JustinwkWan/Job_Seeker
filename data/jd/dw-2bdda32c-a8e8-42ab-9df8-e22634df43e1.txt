@@ -1,0 +1,77 @@
+Entry Level Software Engineer
+class="job-title">Entry Level Software Engineer
+ Posted yesterday
+ Salary not listed
+ Interested in this role?
+ Start for free 
+ Dreamwork can write a resume and cover letter tailored to this Entry Level Software Engineer role at GALT, and on Pro or Dreamer it can submit the application for you when you tap Apply.
+ View original posting 
+ Details
+ Type Full-time 
+ Level JUNIOR 
+ Function Engineering 
+ About Company 
+ Founded in 2015, Global Air Logistics and Training, Inc. (GALT Aerospace) a rapid innovator, solving the world's critical security challenges to enable warriors to win...decisively. GALT Aerospace subscribes to Col John Boyd's tenet "Wars are won by people, ideas and equipment, IN THAT ORDER." Warfighters need tools (equipment) that are flexible. GALT Aerospace will always satisfy the warfighter with such tools. GALT Aerospace provides simple, effective information capabilities to support all levels of war and drive information to the lowest levels possible, enabling faster decision cycles and decisive results. GALT Aerospace uniquely focuses on architecture solutions, effective open systems integration, and rapid prototyping, fielding, and operations. 
+ At GALT Aerospace, employees have incredible opportunities to work on revolutionary and nationally relevant systems. GALT Aerospace looks for people who align with its Core Values: 
+ The Right Thing: 
+ We work on important things that we are passionate about and will make a difference for the US National Security. 
+ We are ethical and forthright and expect the same from our employees. 
+ We operate with integrity in all things; we do the RIGHT THING. 
+ Trust and Respect: 
+ We always strive to earn and foster trust. 
+ We Act and communicate with respect. 
+ We foster mutually beneficial relationships. 
+ Add Value: 
+ We take ownership of our tasks and deliver results to our customers, partners and each other. 
+ We champion individual expertise, creativity, and accomplishments. 
+ We recognize that collaborative teams achieve even greater results. 
+ Job Location 
+ San Diego, CA, Onsite. Minimal domestic travel is required, possibly 10% of the time. 
+ Job Description 
+ GALT Aerospace is seeking a full-time hourly Entry Level Software Engineer to handle the following responsibilities: 
+ Design, develop, integrate, test, and maintain software supporting military communications and mission systems. 
+ Contribute to the development of scalable, maintainable, and reusable software components. 
+ Collaborate with cross-functional engineering teams to integrate software into complex systems. 
+ Troubleshoot and resolve software defects and system integration issues. 
+ Participate in software design discussions, code reviews, and technical documentation efforts. 
+ Develop and execute software tests to verify functionality, reliability, and performance. 
+ Support software integration, deployment, and test and evaluation activities, including at customer sites as needed. 
+ Contribute to the continuous improvement of internal software development processes, tools, and standards. 
+ Required Skills, Experience, and Education 
+ Bachelor's degree in Computer Science, Software Engineering, Computer Engineering, or a related STEM field. 
+ Programming experience in one or more languages, such as Python, JavaScript, TypeScript, C++, or Java. 
+ Understanding of fundamental software engineering principles, including data structures, algorithms, and object-oriented or modular software design. 
+ Familiarity with software version control systems, such as Git. 
+ Familiarity with software interfaces and APIs. 
+ Strong analytical, problem-solving, and troubleshooting skills. 
+ Effective written and verbal communication skills. 
+ Ability to work collaboratively within a multidisciplinary engineering team. 
+ Ability and willingness to learn new technologies and adapt to evolving technical requirements. 
+ US Citizenship 
+ Ability to obtain and maintain a Department of Defense (DoD) personnel security clearance 
+ Strong critical and analytical thinking 
+ Ability to take initiative, multi-task and work well under pressure 
+ Preferred Skills 
+ Software development experience gained through internships, academic projects, personal projects, or professional employment. 
+ Experience with Linux-based development and operating environments. 
+ Experience with front-end frameworks, such as Vue.js or React. 
+ Experience with back-end services, API development, or full-stack software development. 
+ Familiarity with networking fundamentals and communication protocols. 
+ Familiarity with relational or non-relational databases. 
+ Familiarity with distributed systems, messaging technologies, or service-oriented architectures. 
+ Familiarity with containerization technologies, such as Docker or Podman. 
+ Familiarity with automated testing, build systems, and CI/CD pipelines. 
+ Familiarity with software deployment and configuration automation tools, such as Ansible. 
+ Familiarity with cybersecurity and secure software development practices. 
+ Experience with geospatial applications or mapping frameworks. 
+ Advanced degree in a related STEM field. 
+ Active DoD security clearance. 
+ Physical Requirements 
+ Must be able to sit or stand for 1 hour at a time 
+ Must be able to Operate a computer 
+ Pay Scale 
+ At GALT Aerospace, base pay is one part of the total compensation package and is determined within a range. This provides the opportunity to progress as one grows and develops within a role. The base pay range for this role is between $43.00-$52.00/hour, and a specific candidate's base pay will depend on their skills, qualifications, experience, and location. 
+ Similar jobs
+ Software Engineer jobs in the United States 19730 
+ This listing is tracked by dreamwork from public job postings. Want it prepared into a personalized application pack? Start for free → 
+ Posted yesterday

@@ -1,0 +1,246 @@
+Cloud Engineer
+from it (CompanyLogo → #lib/logo), so a listing opens a connection to it
+ within the first paint, on every page that matters. Its handshake is otherwise
+ paid at the moment the first logo is needed.
+ Only this one origin gets a preconnect. googletagmanager.com is the other
+ candidate Lighthouse names, but it is loaded from #lib/analytics behind cookie
+ consent: outside a consent-required region it starts unprompted, inside one it
+ may never start at all, and a preconnect the visitor then never uses spends a
+ connection slot against the resources that do. dns-prefetch is the honest
+ weight for it — name resolution only, discarded cheaply if consent says no. -->
+ Cloud Engineer — Tripoint Solutions · freehire 
+ /__data.json as a page open — which is right, because a real in-app
+ click produces that request and no other. But `hover` issues the same request
+ for every card the cursor passes, so scrolling a listing on a desktop "viewed"
+ every job scrolled past, and jobs.view_count is shown to visitors.
+ Sec-Purpose does not help here: SvelteKit preloads with a plain fetch() and the
+ browser only sets that header for its own prefetch/prerender, so these arrive
+ indistinguishable from a navigation (verified in production — the log line ends
+ in "-").
+ `tap` starts the same preload on pointerdown instead, which is a real intent to
+ open: the request now means what viewlog reads it as. The head start shrinks
+ from a hover's few hundred milliseconds to the ~100ms between pressing and
+ releasing, which is most of the perceived benefit — the load overlaps the click
+ either way. -->
+ Skip to content 
+ freehire 
+ Location 
+ / 
+ Sign in 
+ Search jobs inside your AI agent. Connect over MCP — free with a freehire account. 
+ Connect 
+ Tripoint Solutions 
+ New Be an early applicant 
+ Posted 2 hr. ago 
+ Cloud Engineer
+ Apply Tailor my CV 
+ Report Save to board 
+ Posted 2 hr. ago 
+ Report 
+ Who recruits here Pro 
+ Up to three recruiters at Tripoint Solutions with their work email, so you can write to a person.
+ View plans 
+ Part of Pro. How it works 
+ Profile match
+ Sign in to see your match Sign in 
+ Location US 
+ Region North America 
+ Work type Fellowship 
+ Grade Intern 
+ Experience 0+ yrs 
+ Category DevOps 
+ Country United States 
+ Adp ATS 
+ Tripoint Solutions · Cloud Engineer 
+ Apply Tailor my CV 
+ Description Discussion 
+ Draft referral Find people 
+ Description
+ About Tripoint Solutions 
+ We are technology innovators, partnered with state-of-the-art providers, such as AWS, ServiceNow, and UiPath, to drive digital transformation in the federal space. TPS teams are bringing automation and data science into areas of the government that are crying out for fresh tech—making positive impacts felt by tens of thousands of users, countless citizens, and all six branches of the military each day. Our Agile teams are responsible for envisioning, launching, and operating the massive data systems and analytics platforms used to manage $14.5B in government procurements and $200B in military real estate assets globally. At TPS, we apply the power of cloud technologies to help the government think smarter and function better—for everyone. 
+ TPS Company Values 
+ We value and respect each employee's dedicated work and unique contributions as they directly impact who we are and what we do. 
+ Your talent and innovative thinking bring leading-edge solutions to our customers.
+ Our success is driven by the dedication of our employees.
+ Employee-generated solutions have sustained our continued success and customer satisfaction
+ Benefit Offerings 
+ Tripoint Solutions builds flexibility into health benefit plan choices, covers most of the monthly premiums, and helps employees build a career with impact through our generous professional development program. 
+ We offer all full-time employees: 
+ Medical, Dental, Vision benefits with a national provider network
+ Flexible Spending and Health Savings Accounts (FSA & HSA)
+ Company-paid Life and Disability insurance including Short-Term, Long-Term, and Accidental
+ Supplemental Insurance
+ Paid time off (PTO)
+ 11 paid holidays
+ 401(k) Retirement Plan
+ Professional Development Reimbursement Program to pursue undergraduate, graduate, training, and certifications
+ Monthly transportation, parking, and cell phone service reimbursement
+ Tripoint Solutions is an Equal Opportunity Employer/Veterans/Disabled 
+ About the Role: 
+ As a Junior Cloud Engineer, you will help build, operate, and automate AWS GovCloud infrastructure for a federal education program. Working under the guidance of senior engineers and within the cloud team’s established architecture, you will collaborate with the Salesforce, integration, and data teams to help keep environments secure, available, and compliant. You will also assist in replacing manual operational tasks with automated scripts and workflows.
+ Location : Remote . The selected candidate must be currently located in, or willing to relocate to, one of the states supported by Tripoint Solutions corporate offices: AL, AZ, CO, DC, DE, FL, GA, IL, IN, KS, LA, MD, MN, MS, NC, NJ, OH, PA, SC, TN, TX, or VA. (No relocation assistance provided.) 
+ Clearance Requirements: 
+ Applicants selected may be subject to a government security investigation.
+ USA Citizenship is required.
+ Must currently hold a favorably adjudicated background investigation (Tier 1/NACI or higher).
+ Responsibilities 
+ Assist in provisioning, configuring, and operating core AWS infrastructure, including EC2, S3, EBS, RDS, VPCs, subnets, security groups, and Route 53. 
+ Maintain and update existing Infrastructure as Code (CloudFormation or Terraform) in version control following team standards. 
+ Support data pipelines and integrations connecting AWS with Salesforce and MuleSoft interfaces. 
+ Configure basic S3 lifecycle, tiering, and retention policies under senior engineer guidance. 
+ Help secure RDS and other data services using least-privilege access, encryption, and network isolation. 
+ Assist in updating IAM policies, KMS keys, and secrets management configurations. 
+ Support CI/CD pipelines by running automated security scans, dependency checks, and continuous monitoring tools. 
+ Assist with vulnerability remediation, system patching, and compliance documentation for STIGs, Risk Management Framework (RMF), and Authority to Operate (ATO) activities. 
+ Update deployment runbooks, rollback procedures, and change control documentation. 
+ Monitor cloud resource usage and assist with tagging, rightsizing, and cleaning up unused resources to support cost optimization. 
+ Write and maintain Python scripts to automate routine operational tasks. 
+ Minimum Qualifications 
+ Bachelor’s degree in Computer Science, Engineering, IT, or a related field (or equivalent hands-on technical experience/certifications) . 
+ 0–2 years of experience in cloud engineering, systems administration, IT operations, or a related internship/fellowship. 
+ Foundational hands-on experience with core AWS services across compute, storage, networking, and identity (e.g., EC2, S3, VPC, IAM, Route 53). 
+ Basic familiarity with Infrastructure as Code concepts and tools (CloudFormation or Terraform). 
+ Basic Linux system administration skills. 
+ Working knowledge of Python (or a similar scripting language) for basic automation. 
+ Familiarity with Git and version-controlled workflows. 
+ Understanding of fundamental cloud security concepts, such as least-privilege access and encryption. 
+ Strong willingness to learn federal cloud compliance standards and enterprise integration tools. 
+ Preferred Qualifications 
+ AWS Certified Cloud Practitioner or AWS Certified Solutions Architect – Associate. 
+ Exposure to AWS GovCloud or federal IT environments. 
+ Familiarity with CI/CD tools such as GitHub Actions, GitLab CI, or Jenkins. 
+ Exposure to data and integration platforms such as AWS Glue, Salesforce, or MuleSoft. 
+ Awareness of federal security frameworks (RMF, ATO, STIGs) or vulnerability scanning tools (ACAS, Nessus). 
+ Experience with monitoring and logging tools like CloudWatch or Splunk. 
+ Work Environment 
+ Video is required throughout the interview process and for standups, sprint ceremonies, working sessions, and stakeholder meetings.
+ Skills
+ Agile ? 
+ Analytics ? 
+ Automation ? 
+ AWS ? 
+ Aws Glue ? 
+ CI/CD ? 
+ Cloud ? 
+ Cloud Security ? 
+ CloudFormation ? 
+ CloudWatch ? 
+ Data Pipelines ? 
+ Data Science ? 
+ EC2 ? 
+ Git ? 
+ GitHub ? 
+ GitHub Actions ? 
+ GitLab ? 
+ GitLab CI/CD ? 
+ IAM ? 
+ Infrastructure as Code ? 
+ Jenkins ? 
+ Linux ? 
+ Mulesoft ? 
+ Nessus ? 
+ Networking ? 
+ Python ? 
+ RDS ? 
+ S3 ? 
+ Salesforce ? 
+ Secrets Management ? 
+ ServiceNow ? 
+ Splunk ? 
+ Terraform ? 
+ UiPath ? 
+ Version Control ? 
+ VPC ? 
+ Vulnerability Scanning ? 
+ What Intern
+ DevOps jobs ask for — and how much of it you have → 
+ Sign in to read and join the discussion.
+ Sign in 
+ Tailor my CV Apply 
+ Jobs 
+ DevOps 
+ See also
+ 387,288 jobs 
+ Python jobs 81,468 jobs 
+ DevOps jobs 300,680 jobs 
+ Internship jobs 243,553 jobs 
+ AWS jobs 80,916 jobs 
+ Terraform jobs 51,239 jobs 
+ Jenkins jobs 6,395 jobs 
+ Remote Worldwide jobs 62,258 jobs 
+ Data Engineering jobs 28,047 jobs 
+ Data Analytics jobs 25,816 jobs 
+ AI Engineering jobs 
+ DevOps jobs by country — openings, pay and top skills → 
+ Product
+ Jobs 
+ Job map 
+ iPhone app 
+ Matches 
+ Companies 
+ Collections 
+ Events 
+ Talent Network 
+ Jobs by role 
+ Pricing 
+ Compare tools 
+ Skills glossary 
+ Dictionary 
+ Recruiters 
+ Features
+ Advanced search 
+ Job matches 
+ Browser extension 
+ Inbox 
+ CV tailoring 
+ Recruiter contacts 
+ Application tracking 
+ Notifications 
+ Referrals 
+ Interview buddies 
+ Ghost jobs 
+ Resources
+ How it works 
+ Discussions 
+ Blog 
+ Insights 
+ Compare hiring demand 
+ Salaries 
+ Salary analytics 
+ Hiring signal 
+ Trends 
+ For AI agents 
+ MCP 
+ CLI 
+ ChatGPT 
+ API docs 
+ Jobs API 
+ Company
+ About 
+ Open 
+ For companies 
+ Contribute 
+ Contributors 
+ Submit a job 
+ Sources 
+ Status 
+ Support 
+ Privacy 
+ Terms 
+ Job removal 
+ Popular
+ Remote Worldwide 
+ Data Engineering 
+ Data Analytics 
+ AI Engineering 
+ Software Engineer 
+ Backend 
+ Python 
+ Data Science 
+ Machine Learning 
+ Full-Stack 
+ Sponsored by Byteful Ranked by Datacircle #1 Job Postings API Download on the App Store Available in the Chrome Web Store Get the add-on for Firefox 
+ © 2026
+ Cookie settings 
+ Free & open-source. View source on GitHub . Crawling runs on Byteful 's infrastructure.
+ Cancel Update
