@@ -1,0 +1,29 @@
+Digital Systems Engineer
+Details Type Full-time Department Information Technology, Full-Time Level JUNIOR Function Engineering 
+ We are committed to our employees' comprehensive health and happiness. Our award-winning wellness initiatives and benefits help Stuller to stand out as one of the top employers in Louisiana. Learn more about our benefits by  clicking here .   
+ With constant innovation, cutting-edge technology, and fast-paced development, we’re looking for talented professionals to join our Information Technology team to help us continue delivering an unparalleled customer experience. 
+ Join Stuller’s Digital Development team and help build and support the technology that powers critical experiences for our customers and employees. The Digital Systems Engineer  designs, develops, integrates, and maintains web and backend applications, with a focus on Stuller’s Digital Asset System and other business-critical platforms. This role works across front-end, business logic, databases, APIs, and cloud technologies to deliver reliable, scalable solutions while identifying opportunities to improve and automate business processes. 
+ Key Responsibilities 
+ Design, develop, and maintain web and backend applications with a focus on usability, performance, reliability, and availability 
+ Build and integrate application components across front-end interfaces, business logic, databases, and supporting systems 
+ Develop, implement, and maintain web services and APIs 
+ Analyze business processes and identify opportunities to improve efficiency through technology and automation 
+ Collaborate with developers and technical partners on solution design, architecture, integrations, and application improvements 
+ Participate in code and architecture reviews to support code quality, maintainability, and development standards 
+ Troubleshoot application issues and contribute to solutions that improve system performance and reliability 
+ Take ownership of assigned projects and initiatives, managing work through completion 
+ Continuously evaluate processes, systems, and workflows for opportunities to streamline or automate 
+ Basic Qualifications 
+ Bachelor’s degree in Computer Science or a related field, or 1+ years of software development experience 
+ Working knowledge of C#, .NET, SQL, and cloud technologies 
+ Understanding of web application development, databases, APIs, and application integrations 
+ Ability to manage multiple priorities and work independently in a fast-paced environment 
+ Strong problem-solving skills with a willingness to learn new technologies and processes 
+ Ability to collaborate effectively within a project team and across business functions 
+ Preferred Qualifications 
+ Familiarity with React, GraphQL, and REST APIs 
+ Knowledge of Agile development methodologies 
+ Exposure to CAD modeling, 3D printing, or related technologies 
+ Background working with cloud-based applications or services 
+ This position requires candidates to have unrestricted work authorization in the United States without the need for visa sponsorship, either currently or in the future. 
+ This listing is tracked by dreamwork from public job postings. Want it prepared into a personalized application pack? Start for free → Posted yesterday 

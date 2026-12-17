@@ -1,0 +1,64 @@
+Software Engineer - Planning
+Join the Future of Robotic Biomanufacturing!
+Multiply Labs is a robotics company on a mission to solve a significant bottleneck in modern medicine: the manufacturing of life-saving advanced biologics, from gene and cell therapies to antibodies and more.
+Today, these therapies are produced through manual, labor-intensive processes. Costs are extremely high—often $500K–$2M per patient—limiting access to only a small fraction of those who need them.
+As product complexity increases and the cost of failure and scientific labor rises, the industry is shifting toward automation. Robotics and AI are making automated biologics manufacturing feasible, reliable, and economically scalable.
+We believe the future of biomanufacturing is robotic—closed, automated, and scalable—ensuring critical therapeutics are accessible to every patient who needs them.
+Why This Matters
+We don’t just build robots—we’re building the essential infrastructure for next generation biologics. Our technology enables biopharma companies to scale production without redesigning their science, reducing regulatory hurdles and lowering costs so these treatments can reach more patients.
+The Stack & The Scale
+The Mission: Build the world’s best robots to make life-saving therapies accessible to all.
+The Technology: Advanced robotic orchestration, high-precision automation, cloud-integrated hardware-software systems, dextrous manipulation, and imitation learning.
+The Location: Headquartered in San Francisco, CA.
+The Backing: Supported by premier investors, including Casdin Capital, Lux Capital, and Y Combinator.
+ 
+To learn more and to view a video of our robots in action, visit us at www.multiplylabs.com and follow us on LinkedIn. 
+
+About the Role:
+We are looking for a Software Engineer to build the planner that tells our robots what to do. Our robots manufacture cell and gene therapies inside customer cleanrooms. Every run follows a plan that says which robot arm moves which item, where, and when. The plan must also keep living cells inside strict timing windows. You will work across four areas:
+ Translating customers' manufacturing processes and our robot cluster layouts into a planning model that solvers can read
+ Solvers that schedule every robot move and process step, from simple sequential and greedy solvers to constraint programming
+ Validators that check every plan for timing errors and robot collisions before a robot moves
+ Replanning, so a run can recover from an error with a new plan without starting over
+ You will start on the first end-to-end version of our new planner, working alongside the team's planning engineers.
+ This is a hands-on role. You will take well-scoped pieces of the planner and own them through to production code that runs on our robots at customer sites. We value the simplest design that does the job. You do not need a background in automated planning to start, but you should be excited by hard scheduling problems.
+ We build with AI coding tools every day. Because prototypes are now cheap, we use them to learn what to build before we design it. We hold production code to a higher bar: our software helps manufacture therapies for patients, so we review and test every change, and the engineer who ships it can explain every line.
+Responsibilities:
+Take a well-scoped task from an open question to merged, tested code
+ Run your plans on our robot clusters and in simulation (NVIDIA Isaac Sim), and track down the cause when real timings differ from the plan
+ Write clear design notes, review your teammates' code, and ask for review early
+ Agree on interfaces with the robotics software, bioprocess, and quality teams
+ Support customer runs when the planner is on the critical path
+Qualifications:
+BS, MS, or PhD in computer science, robotics, or a related field
+ 0–3 years of industry experience (2+ years of shipping production software for P2)
+ Strong Python: idiomatic, well-tested code
+ Solid data structures and algorithms, especially graphs and search
+ Uses AI coding tools well and can explain and change every line they ship
+ Clear written communication, and you ask questions early
+ Additional preferred qualifications: 
+ Coursework, research, or projects in automated planning, scheduling, or optimization (for example PDDL, constraint programming with OR-Tools CP-SAT, or heuristic search)
+ Software that ran on physical robots
+Nice to Haves:
+Publications at ICAPS, IJCAI, AAAI, CoRL, ICRA, or similar venues
+ Experience with Isaac Sim or another robot simulator
+ Interest in robotics, lab automation, or biotech (no background needed)
+Physical & Working Conditions:
+Standard work schedule with occasional evenings or weekends to support customer runs
+Total Rewards & Life at Multiply Labs:
+Competitive Compensation: Salary range of $120,000 - $170,000 plus meaningful early-stage equity. We want our team to have a real stake in the future we’re building.
+ Premium Health: Premium Medical, Dental, and Vision plans with subsidies for child dependents.
+ Wealth Building: 401(k) with a 4% company match to help you plan for the long term.
+ Pre-Tax Commuter Benefit. Pay for eligible transit and parking with pre-tax dollars to save on commuting costs.
+ Parental Support: Robust Paid Parental Leave to support your family’s newest additions.
+ True Flexibility: We offer Flexible PTO and 12 Paid Holidays, trusting you to manage your time and recharge when you need it.
+ No Set Hours: Set your own schedule in alignment with your manager and team. We hold a high bar, measuring success by impact and outcomes – not hours logged.
+ Office Perks: A vibrant SF office culture featuring catered team lunches, stocked kitchen, and frequent team events.
+ H-1B and Green Card sponsorship available for exceptional talent.
+ Referral bonuses for helping us build a world-class team.
+ Great people, meaningful work, and a team that genuinely believes in what we're building.
+ Come build the world’s best robots—and help make life-saving therapies accessible to all.
+We actively seek candidates with diverse perspectives and lived experiences. We’re committed to building a team where everyone feels valued, respected, and empowered to do their best work.
+Multiply Labs encourages candidates from all backgrounds to apply — even if you don’t meet every qualification. If you’re excited about our mission and think you can contribute, we’d love to hear from you.
+Our headquarters is in San Francisco's Dogpatch neighborhood. You will travel occasionally, like the rest of the Software Engineering team (for example, for team offsites or on-site support at customer sites).
+ 

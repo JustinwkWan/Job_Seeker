@@ -1,0 +1,154 @@
+Data Engineer 1
+from it (CompanyLogo → #lib/logo), so a listing opens a connection to it
+ within the first paint, on every page that matters. Its handshake is otherwise
+ paid at the moment the first logo is needed.
+ Only this one origin gets a preconnect. googletagmanager.com is the other
+ candidate Lighthouse names, but it is loaded from #lib/analytics behind cookie
+ consent: outside a consent-required region it starts unprompted, inside one it
+ may never start at all, and a preconnect the visitor then never uses spends a
+ connection slot against the resources that do. dns-prefetch is the honest
+ weight for it — name resolution only, discarded cheaply if consent says no. -->
+ Data Engineer I — CoorsTek Japan · freehire 
+ /__data.json as a page open — which is right, because a real in-app
+ click produces that request and no other. But `hover` issues the same request
+ for every card the cursor passes, so scrolling a listing on a desktop "viewed"
+ every job scrolled past, and jobs.view_count is shown to visitors.
+ Sec-Purpose does not help here: SvelteKit preloads with a plain fetch() and the
+ browser only sets that header for its own prefetch/prerender, so these arrive
+ indistinguishable from a navigation (verified in production — the log line ends
+ in "-").
+ `tap` starts the same preload on pointerdown instead, which is a real intent to
+ open: the request now means what viewlog reads it as. The head start shrinks
+ from a hover's few hundred milliseconds to the ~100ms between pressing and
+ releasing, which is most of the perceived benefit — the load overlaps the click
+ either way. -->
+ Skip to content freehire Location / Sign in Search jobs inside your AI agent. Connect over MCP — free with a freehire account. Connect CoorsTek Japan 
+ New Be an early applicant Posted Dec 16, 2026 Updated 18 hr. ago Data Engineer I
+ Apply Tailor my CV Report Save to board Posted Dec 16, 2026 Updated 18 hr. ago Report Profile match
+ Sign in to see your match Sign in Location Golden, CO 80401 Region North America Work type Full-time Grade Junior Category Data Engineering Country United States Indeed Aggregator CoorsTek Japan · Data Engineer I 
+ Apply Tailor my CV Description Discussion Draft referral Find people Description
+ It's exciting to work for a company that makes the world measurably better.
+ We're committed to bringing safety, quality, and customer focus to the business of advanced ceramics manufacturing.
+ Job Title 
+ Data Engineer I 
+ CoorsTek is seeking a Manufacturing Data Engineer to build the data foundation that supports manufacturing analytics, traceability, digitalization, and AI initiatives across our operations. 
+ This role partners with Process Engineering, Manufacturing, and IT to transform data from systems such as Apriso, Ignition, SAP/QAD, and quality systems into trusted, reusable Databricks data products. The position focuses on building reliable pipelines, data models, and data quality processes that enable engineers and business teams to make better decisions. 
+ This role is well suited for a recent graduate or early-career engineer looking to apply software and data engineering skills to real-world manufacturing challenges. 
+ Responsibilities 
+ Develop and maintain data pipelines using Databricks, SQL, Python, and PySpark.
+ Build and support Bronze, Silver, and Gold manufacturing data assets.
+ Implement source-to-target mappings, business rules, and data quality checks.
+ Create testing, monitoring, and deployment processes for production data pipelines.
+ Document data transformations, source-to-target mappings, pipeline dependencies, and support procedures.
+ Support the transition of analytical prototypes into production-ready solutions.
+ Collaborate with Engineering, Manufacturing, Quality, and IT teams to improve data accessibility and trust.
+ Qualifications 
+ Required 
+ Bachelor's degree in Computer Science, Data Engineering, Software Engineering, Information Systems, Industrial Engineering, or related field.
+ Experience with MLFlow, SQL and Python through coursework, internships, projects, or professional work.
+ Strong analytical, problem-solving, and communication skills.
+ Ability to learn manufacturing processes and work in a collaborative environment.
+ Preferred 
+ Experience with Databricks, PySpark, Azure, Git, or cloud-based data platforms.
+ Internship, co-op, research, or project work involving data engineering, analytics, or software development.
+ Exposure to manufacturing or industrial data environments.
+ Why Join CoorsTek? 
+ You will work directly with manufacturing engineers and data professionals to solve real business problems involving traceability, process optimization, AI enablement, and digital transformation. This role provides an opportunity to develop modern data engineering skills while supporting advanced manufacturing operations around the world.
+ Target Hiring Range 
+ : USD 0.00 - USD 0.00 
+ Actual compensation is commensurate with experience, skills and education. CoorsTek strives to give all qualified applicants equal opportunity and to make selection decisions on job related factors. Do not provide any information on the application which will indicate your race, color, religion, national origin, sex, age, disability, sexual orientation, gender identity, pregnancy, genetic information, veteran status, or any other status protected by law or regulation.
+ If you like working for a company that makes a real difference in the world, you'll enjoy your career with us!
+ Skills
+ Accessibility ? 
+ AI ? 
+ Ai Enablement ? 
+ Analytics ? 
+ Azure ? 
+ Cloud ? 
+ Data Engineering ? 
+ Data Pipelines ? 
+ Data Quality ? 
+ Databricks ? 
+ Git ? 
+ MLflow ? 
+ Process Optimization ? 
+ PySpark ? 
+ Python ? 
+ SAP ? 
+ SQL ? 
+ What Junior
+ Data Engineering jobs ask for — and how much of it you have → Sign in to read and join the discussion.
+ Sign in Tailor my CV Apply Jobs 
+ Data Engineering 
+ See also
+ 395,344 jobs Python jobs 63,031 jobs Data Engineering jobs 197,375 jobs Junior-Level jobs 238,391 jobs Azure jobs 6,425 jobs Remote Worldwide jobs 28,630 jobs Data Analytics jobs 26,243 jobs AI Engineering jobs 198,769 jobs Software Engineer jobs 39,944 jobs Backend jobs 19,181 jobs Data Science jobs Data Engineering jobs by country — openings, pay and top skills → 
+ Product
+ Jobs 
+ Job map 
+ iPhone app 
+ Matches 
+ Companies 
+ Collections 
+ Events 
+ Talent Network 
+ Jobs by role 
+ Pricing 
+ Compare tools 
+ Skills glossary 
+ Dictionary 
+ Recruiters 
+ Features
+ Advanced search 
+ Job matches 
+ Browser extension 
+ Inbox 
+ CV tailoring 
+ Recruiter contacts 
+ Application tracking 
+ Notifications 
+ Referrals 
+ Interview buddies 
+ Ghost jobs 
+ Resources
+ How it works 
+ Discussions 
+ Blog 
+ Insights 
+ Compare hiring demand 
+ Salaries 
+ Salary analytics 
+ Hiring signal 
+ Trends 
+ For AI agents 
+ MCP 
+ CLI 
+ ChatGPT 
+ API docs 
+ Jobs API 
+ Company
+ About 
+ Open 
+ For companies 
+ Contribute 
+ Contributors 
+ Submit a job 
+ Sources 
+ Status 
+ Support 
+ Privacy 
+ Terms 
+ Job removal 
+ Popular
+ Remote Worldwide 
+ Data Engineering 
+ Data Analytics 
+ AI Engineering 
+ Software Engineer 
+ Backend 
+ Python 
+ Data Science 
+ Machine Learning 
+ Full-Stack 
+ Sponsored by Byteful Ranked by Datacircle #1 Job Postings API Download on the App Store Available in the Chrome Web Store Get the add-on for Firefox © 2026
+ Cookie settings Free & open-source. View source on GitHub . Crawling runs on Byteful 's infrastructure.
+ Cancel Update

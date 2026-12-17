@@ -1,0 +1,29 @@
+Platform Software Engineer
+Details Type Contract Level JUNIOR Function Engineering MatchPoint Solutions is a fast-growing, young, energetic global IT-Engineering services company with clients across the US . We provide technology solutions to various clients like Uber, Robinhood, Netflix, Airbnb, Google, Sephora, and more! More recently, we have expanded to working internationally in Canada, China, Ireland, UK, Brazil, and India . Through our culture of innovation, we inspire, build, and deliver business results, from idea to outcome. We keep our clients on the cutting edge of the latest technologies and provide solutions by using industry-specific best practices and expertise. 
+ We are excited to be continuously expanding our team. If you are interested in this position, please send over your updated resume. We look forward to hearing from you! 
+ Job Title: Platform Software Engineer 
+ Location: Sunnyvale, CA 
+ Employment Type: Contract 
+ Pay Range: 50-55/hr w2 
+ About the Role 
+ We are looking for a motivated Platform Software Engineer to join our infrastructure and developer experience team. In this role, you will help build, automate, and maintain the internal developer platform (IDP) and cloud infrastructure that power our core engineering teams. This is an ideal opportunity for a recent graduate who enjoys systems programming, cloud automation, and building tools that make other engineers more productive. 
+ Key Responsibilities 
+ Internal Tooling & Automation: Assist in building self-service tools, CLI utilities, and reusable templates ("Golden Paths") that simplify application deployment for product engineers. 
+ CI/CD Pipelines: Help maintain, troubleshoot, and optimize continuous integration and continuous deployment (CI/CD) workflows to ensure fast, reliable software releases. 
+ Infrastructure as Code (IaC): Write and update declarative configuration scripts to provision and manage cloud resources safely and consistently. 
+ Observability & Reliability: Support monitoring, logging, and alerting systems to help track platform health, diagnose bottlenecks, and resolve system incidents. 
+ Security & Best Practices: Work alongside senior engineers to embed automated security checks, access controls, and compliance guardrails into deployment pipelines. 
+ Documentation & Support: Write clear onboarding guides and collaborate with product developers to troubleshoot platform issues and gather feedback. 
+ Basic Qualifications 
+ Education: Bachelor's degree in Computer Science, Software Engineering, Information Systems, or a related technical field (or equivalent practical project experience). 
+ Programming Fundamentals: Solid coding skills in at least one general-purpose or systems language (such as Python, Go, Java, or C++) plus basic shell scripting (Bash). 
+ Operating Systems & Networking: Foundational understanding of Linux/Unix environments, command-line operations, and core networking concepts (HTTP, DNS, TCP/IP). 
+ Version Control: Familiarity with Git workflows, pull requests, and collaborative software development. 
+ Mindset: Strong analytical problem-solving skills, curiosity about how large-scale systems work under the hood, and clear written and verbal communication. 
+ Preferred Qualifications (Nice to Have) 
+ Exposure to public cloud platforms (AWS, GCP, or Azure) through coursework, certifications, or personal projects. 
+ Basic familiarity with containerization tools (Docker) or container orchestration (Kubernetes). 
+ Experience with Infrastructure as Code tools (Terraform, Pulumi) or CI/CD platforms (GitHub Actions, GitLab CI, Jenkins). 
+ MatchPoint Solutions provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. 
+ This policy applies to all terms and conditions of employment, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation, and training. 
+ Similar jobs Software Engineer jobs in the United States 19829 Software Engineer jobs in San Jose 2893 This listing is tracked by dreamwork from public job postings. Want it prepared into a personalized application pack? Start for free → Posted yesterday 

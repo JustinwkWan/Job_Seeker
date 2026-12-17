@@ -1,0 +1,48 @@
+Software Developer – AI Forward Team - Entry Level
+Details Type Full-time Level JUNIOR Function Engineering 
+ Position Description: 
+ Are you driven by technology’s ability to transform how businesses deliver real impact? Do you enjoy solving problems, building technology solutions, and exploring how AI can improve software and engineering work?
+If so, CGI offers a place where you can grow your career, build your skills, and make a real impact from day one.
+As an Entry-Level Software Developer on CGI’s AI Forward team, you’ll work with CGI engineers and cross-functional teams to design, build, test, and enhance software solutions. Depending on project needs, your work may involve GPU-accelerated software development, CUDA programming, AI model optimization, workflow automation, or AI-assisted software engineering. You’ll apply your software development foundations to practical challenges while continuing to learn about AI and emerging technologies.
+Winter Application Period: December 16, 2026 - January 31, 2027
+ Your future duties and responsibilities: 
+ How You’ll Make an Impact
+• Develop an understanding of your client’s industry, organization, business objectives, and technology needs.
+• Build trusted relationships with clients and teammates by asking thoughtful questions, listening actively, and clarifying business and technical needs.
+• Collaborate with business and technical stakeholders to understand requirements and translate them into practical software solutions.
+• Design, develop, test, and maintain software features and applications using programming languages, frameworks, and tools suited to project needs.
+• Contribute to projects that may involve GPU-accelerated software, CUDA programming, AI model optimization, workflow automation, or AI-assisted software engineering.
+• Work throughout the software development lifecycle to code, test, debug, and improve reliable technology solutions.
+• Troubleshoot issues and contribute to code reviews and continuous improvement efforts that support quality, security, performance, and maintainability.
+• Research and apply modern development tools and AI technologies to support software development, testing, documentation, and problem-solving.
+• Use AI responsibly by reviewing and validating AI-assisted outputs for accuracy, security, quality, and alignment with development standards.
+• Document code, designs, and processes, and collaborate with cross-functional teams to support successful solution delivery.
+ Required qualifications to be successful in this role: 
+ What You’ll Bring
+• Bachelor’s degree in Computer Science, Computer Engineering, Electrical Engineering, Software Engineering, or a related field.
+• Authorization to work in the United States on a permanent basis without current or future employer sponsorship. Certain positions may also require U.S. citizenship and/or the ability to obtain and maintain a U.S. government security clearance.
+• Curiosity, professionalism, and a strong desire to keep learning about software development, AI, and technology-enabled problem-solving.
+• Strong analytical and problem-solving skills, with comfort navigating ambiguity and complex information.
+• Clear written and verbal communication skills, including the ability to explain technical ideas.
+• A collaborative mindset and ability to work effectively with cross-functional teams.
+• Foundational proficiency in at least one programming language, such as Python, C++, Java, C#, JavaScript, or a similar language.
+• Foundational understanding of software development concepts and technologies, such as object-oriented programming, databases and SQL, APIs, testing, version control, or the software development lifecycle.
+• Hands-on software development experience through coursework, internships, research, or personal projects.
+• Interest in applying AI to software and engineering challenges. Experience with AI or machine-learning tools, GPU programming, CUDA, or software development frameworks is helpful, but not required in every area.
+• Interest in learning and responsibly using AI-enabled development tools, cloud technologies, and other emerging technologies based on project needs.
+We’re a global company of owners. Over 90,000 partners strong, we bring our diverse backgrounds and perspectives together to solve some of IT and business consulting’s toughest problems for some of the world’s best companies. Looking for a place that empowers you to explore your full potential and shape your own career? The scale and reach of our impact offer you just that. Join a team of great people, collaborate on meaningful work, and serve the communities you call home while you do it. 
+CGI is required by law in some jurisdictions to include a reasonable estimate of the compensation range for this role. The determination of this range includes various factors not limited to skill set level, experience and training, and licensure and certifications. To support the ability to reward for merit-based performance, CGI typically does not hire individuals at or near the top of the range for their role. Compensation decisions are dependent on the facts and circumstances of each case. A reasonable estimate of the current range is $58,000 - $95,700.
+#CGIEarlyCareers
+ What you can expect from us: 
+ Together, as owners, let’s turn meaningful insights into action. 
+Life at CGI is rooted in ownership, teamwork, respect and belonging. Here, you’ll reach your full potential because…
+You are invited to be an owner from day 1 as we work together to bring our Dream to life. That’s why we call ourselves CGI Partners rather than employees. We benefit from our collective success and actively shape our company’s strategy and direction.
+Your work creates value. You’ll develop innovative solutions and build relationships with teammates and clients while accessing global capabilities to scale your ideas, embrace new opportunities, and benefit from expansive industry and technology expertise.
+You’ll shape your career by joining a company built to grow and last. You’ll be supported by leaders who care about your health and well-being and provide you with opportunities to deepen your skills and broaden your horizons. 
+Come join our team—one of the largest IT and business consulting services firms in the world.
+Qualified applicants will receive consideration for employment without regard to their race, ethnicity, ancestry, color, sex, religion, creed, age, national origin, citizenship status, disability, pregnancy, medical condition, military and veteran status, marital status, sexual orientation or perceived sexual orientation, gender, gender identity, and gender expression, familial status or responsibilities, reproductive health decisions, political affiliation, genetic information, height, weight, or any other legally protected status or characteristics to the extent required by applicable federal, state, and/or local laws where we do business.
+CGI provides reasonable accommodations to qualified individuals with disabilities. If you need an accommodation to apply for a job in the U.S., please email the CGI U.S. Employment Compliance mailbox at US_Employment_Compliance@cgi.com . You will need to reference the Position ID of the position in which you are interested. Your message will be routed to the appropriate recruiter who will assist you. Please note, this email address is only to be used for those individuals who need an accommodation to apply for a job. Emails for any other reason or those that do not include a Position ID will not be returned. 
+We make it easy to translate military experience and skills! Click here to be directed to our site that is dedicated to veterans and transitioning service members.
+All CGI offers of employment in the U.S. are contingent upon the ability to successfully complete a background investigation. Background investigation components can vary dependent upon specific assignment and/or level of US government security clearance held. Dependent upon role and/or federal government security clearance requirements, and in accordance with applicable laws, some background investigations may include a credit check. CGI will consider for employment qualified applicants with arrests and conviction records in accordance with all local regulations and ordinances.
+CGI will not discharge or in any other manner discriminate against employees or applicants because they have inquired about, discussed, or disclosed their own pay or the pay of another employee or applicant. However, employees who have access to the compensation information of other employees or applicants as a part of their essential job functions cannot disclose the pay of other employees or applicants to individuals who do not otherwise have access to compensation information, unless the disclosure is (a) in response to a formal complaint or charge, (b) in furtherance of an investigation, proceeding, hearing, or action, including an investigation conducted by the employer, or (c) consistent with CGI’s legal duty to furnish information.
+ Similar jobs Software Engineer jobs in the United States 19829 Software Engineer jobs in New York 1427 Software Engineer jobs at CGI 26 This listing is tracked by dreamwork from public job postings. Want it prepared into a personalized application pack? Start for free → Posted today 

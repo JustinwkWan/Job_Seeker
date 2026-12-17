@@ -1,0 +1,37 @@
+Applied AI Engineer - Forward Deployed
+  ***This is a full-time W2 position with our client - fully onsite in San Francisco, CA*** 
+ 
+ 
+  Position:  Applied AI Engineer (Forward Deployed)
+  Location:  San Francisco, CA | In-person
+  Employment:  Full-time
+  Experience:  1 to 6 years
+
+ 
+ 
+  About the Client Company 
+ The company builds AI agents that do the paperwork between a prescription and a patient's first dose of specialty therapy: referral intake, benefits checks, prior authorization and appeals. Work that took two weeks now takes minutes.
+ Customers are infusion centers and specialty pharmacies, expanding into health systems and specialty clinics.
+  
+  About the Role 
+ As the technical owner of the client customers, you will build AI agents that get patients from referral to specialty therapy in minutes instead of weeks. The work happens inside customers' EHRs and payer portals, on a stack of Python or Go, full-stack, Postgres, and LLMs and agent frameworks. This role is in person in San Francisco, 5 days a week, with regular customer-site travel.
+  
+  What You'll Own 
+  Own customer accounts end to end, from kickoff through go-live and expansion
+ Build production and computer-use agents inside EHRs and payer portals for intake, benefits, prior authorization and appeals, with evals
+ Reach first production value in about 4 to 6 weeks, then keep raising accuracy and coverage
+ Turn field learnings into product
+ Support pre-sales scoping and demos
+ 
+  Owned deep technical work end to end and can speak to every decision
+ Solid CS fundamentals without AI, plus fluent everyday use of AI coding tools
+ Explains complex ideas clearly to engineers, operators and executives
+ High agency: fixes problems unprompted, works well with ambiguity and little direction
+ 
+  Daily meals in the office
+ Medical, dental and vision
+ Flexible PTO and sick time
+ Team offsites
+  Salary:  150,000–300,000
+  Equity:  0.1%–1.5%
+ 

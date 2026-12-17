@@ -1,0 +1,69 @@
+Junior AI Product Engineer
+Junior AI Product Engineer Junior AI Product Engineer
+ About Disco 
+ Disco powers a next-generation commerce media network that connects over 1,000 eCommerce advertisers to consumers on some of the world's most recognizable retail platforms, including Mindbody, Gopuff, Fabletics, and Knitwell Group (Chico's, Talbots, Lane Bryant). When a consumer books a yoga class or buys a new pair of jeans, Disco's recommendation engine surfaces relevant, brand-safe offers from other consumer brands, turning everyday transactions into meaningful moments of discovery. 
+ Since launching in 2021, we've raised $26M from leading investors including Felicis Ventures, Bessemer Venture Partners, Shopify, Sugar Capital, RiverPark Ventures, and Indicator Ventures. Today, Disco's network spans 1,000+ advertisers and publishers, driving over $1B in GMV across 150M+ permissioned U.S. shopper profiles. 
+ The Role 
+ Show us something you built, then come build real product with us. We're hiring an early-career AI Product Engineer in New York who writes code that works, learns fast and wants to see their changes move real revenue. 
+ You'll ship production code from your first weeks, with close review from senior engineers. Start with bounded problems, earn bigger ones. You'll rotate across our two product teams so you learn the whole business, not one corner of it. 
+ Learn how Disco works. Revenue = DFLs x RPL. A DFL is a session where a shopper sees at least one Disco offer. RPL is revenue per load, driven by pCTR x pCVR x bid. One team grows DFLs by getting more publishers and placements live. The other grows RPL through OffersAI, our models, bidder and creative. Every change you ship should name which one it moves. 
+ AI tools are how we build. You'll use Claude Code, Cursor and similar tools every day. You also need to understand, run and debug everything they produce, and explain the code you ship. 
+ What You'll Own 
+ Shipping Product Slices 
+ Take a bounded problem, ask who needs it and what should improve, and agree the smallest useful scope with your lead. 
+ Build a working version fast and bring it to review. Improve it from feedback. 
+ Carry each change through review, release and verification. Done means live and checked. 
+ Growing DFLs (Supply) 
+ Build and fix publisher and platform integrations, widgets and placements so more shoppers see Disco offers. 
+ Confirm live events and integration state. When a step fails, trace it and bring evidence the team can use. 
+ Work alongside our Forward Deployed Engineer and partner teams on what publishers need next. 
+ Growing RPL (OffersAI) 
+ Build scoped features for OffersAI, Compass and our internal agents and MCP tools. 
+ Help run creative, placement and model tests, and read pCTR, pCVR and RPL against a baseline. 
+ Turn failures you find into eval cases and automated checks. 
+ Follow-Through 
+ Watch the agreed metric after release. Flag surprises early and explain misses. 
+ Leave clear setup and recovery notes so someone else can run what you built. 
+ Bring what you learned on one team to the next task. 
+ Who You Are 
+ 0-2 years of professional software experience. A CS or related degree, or equivalent experience building real software. 
+ You've built something on your own that actually works: a side project, a startup attempt, a tool people use. You can walk us through the code. 
+ Comfortable with JavaScript or TypeScript, Python and SQL, and working with APIs. 
+ You build with Claude Code, Cursor or similar every day, and you check what they produce. 
+ You figure things out. You dig into unfamiliar systems and ask good questions when you're stuck. 
+ You want feedback and can show how review made your work better. 
+ You follow through without being chased. 
+ Curious about ads, commerce or marketplaces. Experience is a bonus, not a requirement. 
+ What Success Looks Like 
+ 30 days: You know how Disco makes money, your setup works and you've shipped your first reviewed change to production. 
+ 90 days: You've shipped work on both the DFL and RPL teams. You can take a bounded change from scope to verified result with light review. 
+ 6 months: You own small features end to end and can show the metric each one moved. Your evals and notes help others use your work. 
+ 1 year: You've earned bigger problems through reliable shipping and good product judgment. You're someone the team counts on during a launch. 
+ Why Join Disco 
+ Real ownership early: Your code runs against live traffic and real revenue, not a sandbox. 
+ Learn the whole system: Supply, demand, models and agents, all on our own platform. 
+ Build the AI-native way: A small team that ships with AI tools every day and expects you to as well. 
+ Data Advantage: 160M+ proprietary profiles give us differentiated insights and capabilities. 
+ Strategic Impact: Your work directly impacts both advertiser success and publisher economics. 
+ Perks & Benefits 
+ We believe in taking care of our team, inside and outside of work. 
+ Flexible PTO + 12 paid holidays + 3 company-wide DisConnect Days 
+ $250/month lifestyle stipend for the things that support your wellbeing 
+ $100/month Disco credit to shop from brands in our network 
+ $750/month childcare stipend for family care 
+ $132/month commuter benefit 
+ $500 home office setup reimbursement 
+ $20 daily Grubhub credit when working from our SF or NYC offices 
+ ClassPass membership for wellness 
+ 401(k) with company match to help you invest in your future 
+ Comprehensive medical, dental, vision & life insurance 
+ Great people, meaningful work, and the opportunity to build something that matters 
+ How We Hire 
+ The process is built around one ask: show us something you made. From there, you'll build a small real product as a take-home, using any AI tools you like, then walk us through the code and the decisions behind it. 
+ Compensation 
+ $110,000 - $140,000 plus a competitive equity package and benefits. 
+ Applicants must be authorized to work in the United States. At this time, Disco is unable to provide visa sponsorship for this role. 
+ Apply now Engineering
+ New York, NY
+ Share on:
+ Apply now Terms of service Privacy Cookies Powered by Rippling
