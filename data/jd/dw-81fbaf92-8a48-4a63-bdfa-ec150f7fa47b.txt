@@ -1,0 +1,54 @@
+About the role
+ Sierra Controls is hiring an entry to mid level Data Engineer / SCADA Developer to build the data side of the SCADA systems we deliver to water and wastewater utilities. This is a full-time, onsite position at our Reno, Nevada office, with occasional visits to client sites in Nevada and California.
+ Sierra Controls is a controls and SCADA systems integrator serving municipalities, water and irrigation districts, and private utilities since 1972. We are an Ignition Gold Certified Integrator, licensed in Nevada and California. Our projects include lift stations, water treatment plants, booster stations, reservoirs, irrigation systems, and multi-site SCADA networks.
+ In this role you will turn field data into reliable historian records, reports, and integrations that operators and managers use every day. Most of your time goes to SQL, historian configuration, data pipelines, and reporting. You will also build and maintain Ignition screens alongside our SCADA developers and engineers.
+ Why work at Sierra Controls
+ We are a family-oriented company of under 30 people, focused on work-life balance and long-term careers. Most of our work is for municipal clients, which means steady, stable work. And you live in Reno, under an hour from Lake Tahoe.
+ - Pay: $78,000 to $105,000 base, depending on experience, plus quarterly profit-based bonuses
+ - Time off: 15 days PTO to start, 10 paid holidays, and a flexible schedule
+ - Health: 100% of employee medical, dental, and vision premiums paid; 20% of family medical premiums paid
+ - Retirement: 401(k) match of up to 4% (contribute 5% and we add 4%)
+ - Protection: Short-term and long-term disability; optional life insurance
+ - Growth: Paid annual training and certification exams. Our team includes licensed Control Systems PEs, and we cover training and exam fees for staff pursuing their own PE license.
+ Responsibilities
+ Data engineering (primary focus)
+ - Design, configure, and maintain Ignition Tag Historian and SQL databases (Microsoft SQL Server, MySQL, or PostgreSQL) for client systems
+ - Build SQL queries, views, stored procedures, and named queries that feed reports, trends, and dashboards
+ - Develop regulatory and operational reports for water and wastewater clients, such as daily flows, chemical dosing, pump runtimes, and alarm summaries
+ - Build data integrations between SCADA and other systems, including CMMS, LIMS, GIS, and utility billing or enterprise databases
+ - Write Python and Jython scripts for data transfer, transformation, validation, and automation in Ignition
+ - Monitor data quality: identify gaps, bad quality tags, stale values, and historian storage issues, and correct them
+ - Plan historian storage, retention, partitioning, and backup for each project
+ SCADA development (secondary focus)
+ - Build and modify Ignition Perspective screens, UDTs, tag structures, and alarm configurations to Sierra Controls standards
+ - Work from I/O maps (Excel and CSV) to create and verify tags against PLC and RTU addresses
+ - Support PLC and RTU data communications (Modbus TCP, DNP3) with Modicon M340/M580 PLCs and SCADAPack RTUs, in coordination with our controls engineers
+ - Take part in factory acceptance testing (FAT), site acceptance testing (SAT), and system startups
+ Documentation and support
+ - Document database schemas, data flows, scripts, and report logic for O&M manuals and project submittals
+ - Provide remote and onsite troubleshooting for client systems
+ - Use version control and follow change management practices on production systems
+ Required qualifications
+ - Bachelor's degree in computer science, computer engineering, electrical engineering, data science, or a related field, or equivalent work experience
+ - 0 to 5 years of experience in data engineering, database development, software development, or industrial automation
+ - Working knowledge of SQL, including joins, aggregation, and query performance basics
+ - Programming experience in Python or a similar language
+ - Comfort learning industrial systems and how field devices, PLCs, and SCADA fit together
+ - Clear written communication for technical documentation
+ - Valid driver's license and the ability to travel to client sites in Nevada and California
+ Preferred qualifications
+ - Inductive Automation Ignition Core or Gold certification, or willingness to earn it within the first year
+ - Experience with Ignition Tag Historian, Reporting Module, or Perspective
+ - Experience with Microsoft SQL Server administration, backups, and maintenance plans
+ - Familiarity with industrial protocols such as Modbus, DNP3, OPC UA, or MQTT
+ - Experience with data visualization or BI tools, such as Power BI or Grafana
+ - Exposure to water or wastewater operations, regulatory reporting, or utility work
+ - Familiarity with Git or another version control system
+ - Awareness of industrial cybersecurity practices for OT networks
+ Work environment and compensation
+ - Location: Onsite at our Reno office, 5470 Louie Lane, Suite 104, Reno, NV
+ - Schedule: Full time, with flexible start and end times
+ - Travel: Occasional travel to client sites, including treatment plants, lift stations, and remote facilities. Some site work is outdoors, in varied weather and at elevation.
+ - Physical requirements: Ability to climb stairs and ladders and work in control panels and equipment rooms
+ - Compensation: $78,000 to $105,000 per year base, depending on experience, plus quarterly profit-based bonuses
+ Sierra Controls is an equal opportunity employer.

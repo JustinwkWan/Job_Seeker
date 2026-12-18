@@ -1,0 +1,31 @@
+NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world!
+ NVIDIA seeks an entry-level BlueField Verification Engineer to enhance our SmartNIC OS and software stack team! You will partner with team members in designing and developing automated tests for our pioneering Data Processing Unit Software. This role offers a chance to influence a fast-paced technology company and its products that empower top data centers globally. We have assembled a worldwide team of outstanding professionals whose goal is to advance what is possible today and establish the platform for tomorrow’s computing.
+ What you'll be doing: 
+- Develop an understanding of BlueField SoC architecture, build, and implementation while contributing to verification strategies, test coverage, and product quality.
+- Collaborate with expert engineers to define, document, and complete comprehensive verification plans for BlueField SoC platform functionality.
+- Build, develop, and complete automated and manual test cases to validate system functionality, reliability, and stability.
+- Contribute to the development, maintenance, and improvement of verification infrastructure, automation frameworks, and regression test suites.
+- Analyze test results, investigate failures, reproduce issues, and assist in identifying root causes across hardware, firmware, and software components.
+- Document defects, communicate findings, and collaborate with cross-functional engineering teams to drive issues to resolution.
+- Participate in Agile development processes, including daily stand-ups, sprint planning, reviews, and retrospectives.
+- Continuously develop technical expertise in new technologies, system architecture, and verification methodologies.
+ What we need to see: 
+- Bachelor's degree or equivalent practical experience in Computer Engineering, Electrical Engineering, Computer Science, or a related technical field.
+- Strong programming fundamentals, including object-oriented programming, data structures, and problem-solving techniques as well as analytical and debugging skills.
+- Applied programming or scripting skills in Python, Bash, C/C++, or other applicable programming languages developed through coursework, internships, or personal projects.
+- Basic understanding of computer architecture, operating systems, IP networking, and virtualization technologies, familiarity with Linux operating systems and command-line environments.
+- Familiarity with software development lifecycles, testing methodologies, and fundamental verification concepts.
+- Self-motivated with a strong desire to learn, explore new technologies, and take ownership of technical assignments.
+ Ways to stand out from the crowd: 
+- Verified experience in preparing test plans, test cases, or automated testing approaches through academic projects, internships, or personal projects.
+- Familiarity with embedded systems, SoC architecture, firmware, or hardware-software interactions.
+- Knowledge of networking, storage, virtualization, or system-level performance testing.
+- Familiarity with Git, CI/CD pipelines, and Agile development methodologies.
+ With competitive salaries and a generous benefits package, we are widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us and, due to unprecedented growth, our best-in-class engineering teams are rapidly growing. If you're a creative and autonomous engineer with a real passion for technology, we want to hear from you!
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:
+108,750 USD – 214,500 USD for Level 1; and 120,000 USD – 247,000 USD for Level 2. 
+ You will also be eligible for equity and benefits . 
+Applications for this job will be accepted at least until December 21, 2026. 
+ This posting is for an existing vacancy. 
+ NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.

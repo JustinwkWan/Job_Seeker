@@ -1,0 +1,36 @@
+About the company
+ Our client is a life sciences technology company.
+ The role
+ Raydar is recruiting for this role on behalf of our client. An engineer who carries a software product from the data layer and server code up to the user interface, and who designs agent-based systems along with the methods used to test them. The role calls for hands-on ownership of technical choices and a voice in how the engineering group works.
+ What you'll do
+ - Construct language-model agents that chain reasoning steps, planning and tool calls.
+ - Assemble multi-agent workflows, coordination logic and concurrent processing pipelines.
+ - Write server-side code and interfaces that hold up under heavy load, along with schemas for relational and vector stores.
+ - Create services that process large, mixed-format data sets across many machines at once.
+ - Run live systems end to end, covering releases, health tracking and incident diagnosis.
+ - Ship features that run from the data layer and server code up to the user-facing screens.
+ - Craft clear, refined interfaces for multi-step AI-assisted tasks and large-scale search.
+ - Create evaluation suites that gauge how accurately AI systems perform in practice.
+ - Diagnose where models go wrong and devise ways to quantify correctness and source attribution.
+ - Convert loosely defined feature concepts into robust, shippable code.
+ - Lean on AI-assisted development tooling to move quickly without lowering quality standards.
+ - Shape how the engineering group works, including its architecture choices and coding norms.
+What we're looking for
+ - Track record of shipping LLM-based agents or applications to live users.
+ - Experience at a leading technology company or frontier AI lab.
+ - Working proficiency in Python and TypeScript.
+ - Comfort taking a system from first idea through to live operation.
+ - Ability to work across the stack, from server infrastructure to client-side applications.
+ Bonus points
+ - Hands-on experience with PyTorch or other machine learning work.
+ - Early career advancement, public open-source work in AI or systems, or published AI research.
+ - A history of building software projects independently.
+ - Degree from a highly ranked computer science program.
+Compensation and benefits
+ - Base salary: $220K to $290K
+ - Equity
+ - Health coverage
+ Location and work model
+ - New York, NY, United States
+ - On-site, 5 days per week in office
+ - Full-time

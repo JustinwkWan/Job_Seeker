@@ -1,0 +1,67 @@
+Main purpose 
+ Trafigura is hiring Associate Forward Deployed Engineers to join our Data and AI team. This is an early-career role for engineers with 0-2 years' experience. You'll embed with the people who run our business, including traders, analysts, risk managers, operations and logistics teams. You'll learn how their part of a global commodities business really works, then build the applications that change how they work. 
+ The scope is deliberately wide. One quarter you might build a front-office trader desktop that brings positions, prices and market news into a single view. The next, it could be an agentic workflow that helps risk managers investigate exposures, or a tool that helps operations track cargoes and spot problems before they cost money. You'll build on Trafigura's Intelligence Platform using agentic engineering: AI agents are part of how we design, write, test and ship software, and you'll learn to direct them well and hold what they produce to production standards. 
+ You won't be handed a ticket queue. You'll own real problems end to end, from the first conversation with a user through to production, with senior Forward Deployed Engineers alongside you for design, code review and support. This is a high-performance environment: we set a high bar, give direct and regular feedback, and reward impact. The best people in this role will grow into engineers and leaders who understand both the technology and the business. 
+ Key responsibilities 
+ Embed with the business 
+- Sit with traders, analysts, risk and operations teams to understand how they work, what slows them down and where the value is 
+- Learn the domain fast: commodities, trading, risk, shipping and logistics 
+- Turn loosely defined requests into scoped, prioritised work, and have an opinion on the value the work might bring 
+- Explain clearly what AI can and can't do for a given problem 
+ Build and ship 
+- Build full-stack applications end to end, from user interfaces to APIs, data and back-end services 
+- Build on Trafigura's Intelligence Platform, using its shared services, data products and templates 
+- Ship quickly, then iterate with users until the tool is something they rely on every day 
+- Write tested, maintainable and reviewable code that meets production standards 
+ Agentic engineering and ML 
+- Build agentic applications and workflows, including memory, tool use, skills, MCP servers and evaluations 
+- Apply machine learning where it beats an LLM, such as forecasting, regression, classification and anomaly detection 
+- Use agentic coding tools such as Claude Code every day, with the coding fundamentals to review, test and correct what they produce 
+- Build evaluation and regression suites so agents stay reliable as models, prompts and data change 
+- Choose the right model for each task by weighing up quality, speed and cost 
+ Own the outcome 
+- Ship through the platform's deployment, monitoring and access controls, and own how your application performs in production 
+- Track the impact of what you build: time saved, risk reduced, better decisions 
+- Turn repeated needs into reusable components and contribute them back to the platform 
+ What we value 
+- High standards and an engineering mindset: you care how things are built, think in systems, and design for reliability, not just the demo 
+- Pace: you think quickly, move fast and ship, without cutting the corners that matter 
+- Agency: you don't wait to be told what to do next, and you're comfortable making decisions with incomplete information 
+- Judgement under pressure: you can balance competing priorities from different stakeholders and focus on what matters most 
+- Curiosity about the business: you want to understand why a trader or operator works the way they do, not just what they're asking for 
+- Commercial instinct: you care about outcomes and impact more than technology for its own sake 
+- Teamwork and low ego: you work well with technical and non-technical people, take feedback well and share credit 
+ What we're looking for 
+- A strong degree in Computer Science, Engineering, Mathematics, Physics or another quantitative subject, recently completed or due to complete 
+- Excellent coding skills, ideally in Python: clean, well-structured code and a solid grasp of data structures, algorithms and software design 
+- Working knowledge of SQL and relational databases 
+- Evidence that you build things, such as personal projects, hackathons, internships, open-source work, a startup or a GitHub portfolio 
+- Hands-on experience building with LLMs or agents, or the drive to get there quickly 
+- Clear communication and the confidence to work directly with senior business users 
+- Useful but not essential: machine learning coursework or projects, React or TypeScript, a cloud platform (ideally AWS), Docker and CI/CD 
+- No commodities or finance background needed. We'll teach you the domain 
+ Your growth plan 
+ First 3 months: get grounded 
+- Get onboarded onto Trafigura's Intelligence Platform and our engineering standards 
+- Spend time with your business team to learn the domain, the users and their problems 
+- Ship your first application or feature to production 
+ 3 to 12 months: own it 
+- Own an application end to end, with a senior Forward Deployed Engineer as your mentor 
+- Lead conversations with business users and take responsibility for outcomes 
+- Contribute reusable components and patterns back to the platform 
+ Year 2 and beyond: lead 
+- Take on larger, cross-team problems and help shape what gets built 
+- Work towards more autonomous workflows, including self-improving agents that learn from feedback and evaluation, with the controls and human oversight a trading business needs 
+- Mentor newer graduates joining the team 
+- Progress to Forward Deployed Engineer and beyond, into senior engineering, product or business leadership roles, based on impact rather than time served 
+ Throughout 
+- A named mentor, with regular feedback and structured development reviews 
+- Training in enterprise engineering, including cloud, Kubernetes, infrastructure-as-code, identity, machine learning and AI evaluation 
+- Exposure across a global commodities business: trading, risk, operations, shipping and logistics 
+ Department overview 
+ Data and AI is responsible for enabling AI adoption and FDE deployment across Trafigura 
+ Reporting Structure 
+- Reports to the Head of Data, with day-to-day guidance and mentoring from a senior Forward Deployed Engineer. Embedded with the assigned business domain. 
+- The role has regular working relationships with domain leadership and users; and with peer IT functions including Enterprise Architecture and Platform Engineering. 
+ Equal opportunity employer 
+ We are an Equal Opportunity Employer and take pride in a diverse workforce! We do not discriminate in recruitment, hiring, training, promotion or other employment practices for reasons of race, colour, religion, gender, sexual orientation, national origin, age, marital or veteran status, medical condition, disability, or any other legally protected status.

@@ -1,0 +1,70 @@
+Software Engineer 2 
+This role has been designed as 'Hybrid' with a requirement that you will work on average 2 days per week from an HPE office. 
+ Who We Are: 
+ Hewlett Packard Enterprise is the global edge-to-cloud company advancing the way people live and work. We help companies connect, protect, analyze, and act on their data and applications wherever they live, from edge to cloud, so they can turn insights into outcomes at the speed required to thrive in today’s complex world. Our culture thrives on finding new and better ways to accelerate what’s next. We know varied backgrounds are valued and succeed here. We have the flexibility to manage our work and personal needs. We make bold moves, together, and are a force for good. If you are looking to stretch and grow your career our culture will embrace you. Open up opportunities with HPE.
+ Job Description: 
+ Software Engineer 2 – AI-Native DevOps 
+ Location (HYBRID): Sunnyvale, CA
+ We are looking for a motivated Software Engineer 2 to join our AI-native DevOps engineering team. In this role, you will work closely with internal engineering and operations teams to deploy, integrate, and operate our cloud-native platform across diverse environments, including public cloud, hybrid cloud, and on-premises infrastructure.
+ You will develop production-quality software, build deployment automation, and implement observability solutions that improve platform reliability, scalability, and operational efficiency. You will also gain hands-on experience solving real-world infrastructure challenges and bring insights from deployment and operational environments back to our Product and Engineering teams.
+ Working alongside experienced engineers and engineering leaders, you will have opportunities to contribute to technical design decisions, explore emerging technologies, and develop innovative solutions using AI-assisted and agentic development practices.
+ This is an excellent opportunity for an early-career software engineer who enjoys solving complex technical problems, learning new technologies, and building reliable software that delivers meaningful customer impact.
+ What You'll Do 
+- Deploy, configure, and integrate cloud-native platforms across public cloud, hybrid, and on-premises environments using tools such as Ansible, Helm, and Terraform.
+- Collaborate with engineering and operations teams to understand infrastructure requirements, technical constraints, and deployment objectives, translating them into effective engineering solutions.
+- Develop integrations, connectors, and custom tools using REST and gRPC APIs to support platform functionality and operational workflows.
+- Build and enhance observability solutions using OpenTelemetry, Prometheus, Grafana, Datadog, and SigNoz to monitor system health, performance, and reliability.
+- Troubleshoot and resolve technical issues across application, virtualization, containerization, and data infrastructure layers, including Kubernetes, KVM, OpenStack, VMware, Cassandra, RabbitMQ, and Elasticsearch.
+- Develop automated test cases and validation frameworks and integrate them into CI/CD pipelines to ensure consistent software quality and reliable deployments.
+- Build and maintain automated UI/UX testing and monitoring frameworks to improve platform quality and customer experience.
+- Gather deployment feedback, identify recurring technical challenges, and communicate product gaps and improvement opportunities to Product and Engineering teams.
+- Participate in architecture and design reviews, contributing technical insights and operational perspectives.
+- Explore and prototype AI/ML and agentic workflows using technologies such as LangChain and FastAPI to automate operational tasks and generate actionable insights.
+ Basic Qualifications 
+- Bachelor's or Master's degree in Computer Science, Computer Engineering, or a related technical discipline.
+- At least 1 year of software development experience, including internships, co-ops, or substantial academic or open-source projects.
+- Experience writing clean, maintainable, and well-tested code in one or more programming languages, such as Python, Go, Java, C, or C++.
+- Foundational understanding of distributed systems, cloud-native architectures, microservices, and Infrastructure as Code (IaC).
+- Familiarity with virtualization and infrastructure platforms such as KVM, OpenStack, Kubernetes, or VMware.
+- Exposure to containerization and infrastructure technologies, including Docker, Cassandra, RabbitMQ, Elasticsearch, Prometheus, and Grafana.
+- Understanding of software testing, debugging, automation, and CI/CD pipeline integration.
+- Familiarity with REST and gRPC APIs and their integration into software applications.
+- Working knowledge of deployment and infrastructure automation tools such as Ansible, Helm, or Terraform.
+- Understanding of monitoring, logging, and distributed tracing concepts, including exposure to OpenTelemetry or observability platforms such as Datadog and SigNoz.
+- Ability to develop software that is testable, observable, and maintainable across cloud and on-premises environments.
+- Strong analytical, troubleshooting, and problem-solving skills.
+- Effective written and verbal communication skills, with the ability to collaborate across engineering, operations, and customer-facing teams.
+ Preferred Qualifications 
+- Familiarity with AI/ML technologies and agentic frameworks such as LangChain and FastAPI.
+- Exposure to AIOps or MLOps concepts and pipelines through coursework, internships, or hands-on projects.
+- Familiarity with AI/ML platforms and tools such as AWS SageMaker, Databricks, Google Vertex AI, Azure Machine Learning, or MLflow.
+- Exposure to GitOps practices and tools such as ArgoCD and Argo Workflows.
+- Experience or participation in open-source projects, technical communities, hackathons, or professional organizations such as IEEE.
+- Demonstrated interest in cloud infrastructure, distributed systems, automation, and large-scale software operations.
+ Accessibility 
+ HPE is committed to creating an inclusive and accessible workplace and encourages applications from all qualified individuals, including those with disabilities. If you believe you require accommodation during any stage of the application or interview process, please submit your request by completing our secure form linked here .
+ Note: This option is reserved for applicants needing assistance/reasonable accommodation related to a disability. 
+ What We Can Offer You: 
+ Health & Wellbeing 
+ We strive to provide our team members and their loved ones with a comprehensive suite of benefits that supports their physical, financial and emotional wellbeing.
+ Personal & Professional Development 
+ We also invest in your career because the better you are, the better we all are. We have specific programs catered to helping you reach any career goals you have — whether you want to become a knowledge expert in your field or apply your skills to another division.
+ Unconditional Inclusion 
+ We are unconditionally inclusive in the way we work and celebrate individual uniqueness. We know varied backgrounds are valued and succeed here. We have the flexibility to manage our work and personal needs. We make bold moves, together, and are a force for good.
+ Let's Stay Connected: 
+ Follow @HPECareers on Instagram to see the latest on people, culture and tech at HPE. 
+#unitedstates 
+#networking 
+ Job: 
+Engineering Job Level: 
+TCP_02 
+"The expected salary/wage range for this position is provided below. Actual offer may vary from this range based upon geographic location, work experience, education/training, and/or skill level.
+ – United States of America: Annual Salary USD 108,500 - 218,500 in California
+The listed salary range reflects base salary. Variable incentives may also be offered." 
+ Information about employee benefits offered in the US can be found at https://myhperewards.com/main/new-hire-enrollment.html 
+ HPE is an Equal Employment Opportunity/ Veterans/Disabled/LGBT employer. We do not discriminate on the basis of race, gender, or any other protected category, and all decisions we make are made on the basis of qualifications, merit, and business need. Our goal is to be one global team that is representative of our customers, in an inclusive environment where we can continue to innovate and grow together. Please click here: Equal Employment Opportunity . 
+ Hewlett Packard Enterprise is EEO Protected Veteran/ Individual with Disabilities. 
+ HPE will comply with all applicable laws related to employer use of arrest and conviction records, including laws requiring employers to consider for employment qualified applicants with criminal histories. 
+ Recruitment Fraud Alert 
+ We have become aware of an increase in fraudulent recruitment activities in which individuals impersonate our company or authorized recruitment agencies to offer fake employment opportunities. These scams may occur through false websites, emails, social media, or chat-based applications and often aim to obtain personal information or money. Please note that Hewlett Packard Enterprise (HPE), its direct and indirect subsidiaries and affiliated companies, and its authorized recruitment agencies/vendors will never charge a candidate a registration fee, hiring fee, or any other fee in connection with its recruitment and hiring process. We also never request personal information such as back account details, Social Security numbers, or national IDs via social media or chat applications.
+ All legitimate job opportunities will come through official company channels, and candidates are responsible for verifying the credentials of any third party claiming to represent the company. Any reliance on fraudulent communication is at the individual’s own risk, and HPE disclaims legal liability for any resulting damages. If you suspect recruitment fraud, do not share personal information or make any payments and report the incident to your local authorities immediately.

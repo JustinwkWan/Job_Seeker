@@ -1,0 +1,67 @@
+For over four decades, PAR Technology Corporation (NYSE: PAR) has been a leader in restaurant technology, empowering brands worldwide to create lasting connections with their guests. Our innovative solutions and commitment to excellence provide comprehensive software and hardware that enable seamless experiences and drive growth for over 100,000 restaurants in more than 110 countries. Embracing our "Better Together" ethos, we offer Unified Customer Experience solutions, combining point-of-sale, digital ordering, loyalty and back-office software solutions as well as industry-leading hardware and drive-thru offerings. To learn more, visit partech.com http://partech.com or connect with us on LinkedIn https://www.linkedin.com/company/partechnology/, X (formerly Twitter) https://twitter.com/par_tech, Facebook https://www.facebook.com/parpointofsale/, and Instagram https://www.instagram.com/partechnology/.
+
+Position Location:
+
+Remote, United States
+
+Hybrid, Champaign, IL
+
+
+
+Reports To:
+
+Head of Engineering
+
+
+
+What We’re Looking For:
+
+ - Bachelor’s degree in Computer Science or a related field
+
+ - Strong object-oriented programming skills, with Java preferred
+
+ - Highly motivated, curious, capable learner
+
+ - Excellent communication and collaboration skills
+
+
+
+Additional skills:
+
+ - Strong data skills, including SQL proficiency and working with structured datasets
+
+ - Experience building cloud-based applications, with AWS preferred (EC2, S3, Lambda, EMR, RDS, Redshift)
+
+ - Experience working with Snowflake
+
+
+
+Unleash your potential: What you will be doing and owning:
+
+ - Build with impact: Design, develop, and maintain scalable solutions for our Identity Resolution Platform.
+
+ - Operate with Agility and Resilience: We are looking for a highly hands-on, resourceful engineer who thrives in a dynamic environment. You should be comfortable shifting priorities, navigating ambiguity, and supporting a customer facing system.
+
+ - Collaborate strategically: Partner closely with Product Managers, Client Partners, and cross-functional teams to translate business needs into thoughtful technical solutions.
+
+ - Keep systems healthy: Troubleshoot, optimize, and continuously improve existing solutions. We monitor what we build — and we care deeply about reliability and performance.
+
+ - Document and elevate: Maintain clear technical documentation and stay current with emerging tools, patterns, and standards.
+
+
+
+Interview Process:
+
+Interview #1: Phone Screen with Talent Acquisition Team
+
+Interview #2: Video interview with the Hiring Manager (via MS Teams)
+
+Interview #3: Video interviews with the Team (via MS Teams)
+
+
+
+Please note: Additional interview rounds may be added to the process based on the role, candidate, or business needs.
+
+
+
+PAR is proud to provide equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion, sex, national origin, age, disability or genetics. We also provide reasonable accommodations to individuals with disabilities in accordance with applicable laws. If you require reasonable accommodation to complete a job application, pre-employment testing, a job interview or to otherwise participate in the hiring process, or for your role at PAR, please contact accommodations@partech.com.  par_leave@partech.comIf you’d like more information about your EEO rights as an applicant, please visit the US Department of Labor's website. 

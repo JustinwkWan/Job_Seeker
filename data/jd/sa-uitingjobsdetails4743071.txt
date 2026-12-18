@@ -1,0 +1,285 @@
+- 
+ window.dataLayer = [{"recruiting_module_number":"328476","global_environment":"PRODPROD","product_type":"Talent","product_type_detail":"Recruiting","platform":"web","version":"26.12.1.97"}]; 
+ // 
+ (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+ new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+ 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+ })(window,document,'script','dataLayer','GTM-NXMFCP7');
+ // 
+ // 
+ (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+ new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+ 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+ })(window,document,'script','dataLayer','GTM-NCS49ZS');
+ // 
+- 
+- 
+ Client First Technologies - Full Stack Developer, Junior 
+- 
+- 
+- 
+- 
+ .icon-building:before {
+ content: "\e623";
+ }
+ .custom-link-color {
+ padding-right: 10px;
+ color: #0052a1
+ }
+ .at-share-btn-elements {
+ padding-top: 5px;
+ }
+ .at-share-btn-elements:focus {
+ border: 1px solid #000000;
+ }
+ #breadcrumb span {
+ display: block;
+ float: left;
+ max-width: calc(100% - 32px);
+ min-width: 60px;
+ overflow: hidden;
+ text-overflow: ellipsis;
+ white-space: nowrap;
+ }
+ #breadcrumb .breadcrumb-link {
+ color: #000;
+ }
+ #breadcrumb .breadcrumb-title {
+ color: #808080;
+ }
+- 
+ #applicant-tracking .branding-button-color, .branding-button-color {
+ background-color: #ff8800; /* use button color*/
+ border: 1px solid #ff8800; /* use button color*/
+ }
+ #applicant-tracking .branding-button-outline-color, .branding-button-outline-color {
+ color: #ff8800; /* use button color*/
+ background-color: #fff;
+ border: 1px solid #ff8800; /* use button color*/
+ }
+ #applicant-tracking .branding-button-outline-color:disabled, .branding-button-outline-color:disabled {
+ color: #ccc;
+ background-color: transparent;
+ border-color: #ccc;
+ }
+ #applicant-tracking .branding-button-color-as-background-color, .branding-button-color-as-background-color {
+ background-color: #ff8800; /* use button color*/
+ border-color: #ff8800; /* use button color*/
+ }
+ #applicant-tracking .branding-upload-button-color div.k-dropzone div.k-button.k-upload-button,
+ .branding-upload-button-color div.k-dropzone div.k-button.k-upload-button {
+ background-color: #ff8800; /* use button color*/
+ border: 1px solid #ff8800; /* use button color*/
+ }
+ #applicant-tracking .branding-button-color:hover, .branding-button-color:hover {
+ background-color: #efae69; /* use button hover color*/
+ border: 1px solid #efae69; /* use button hover color*/
+ }
+ #applicant-tracking .branding-button-outline-color:hover, .branding-button-outline-color:hover {
+ color: #fff;
+ background-color: #ff8800; /* use button color*/
+ border: 1px solid #ff8800; /* use button color*/
+ }
+ #applicant-tracking .branding-button-color:active, .branding-button-color:active {
+ background-color: #8b1910; /* use button clicked color*/
+ border: 1px solid #8b1910; /* use button clicked color*/
+ }
+ .k-pager-numbers .k-state-selected {
+ background-color: #ff8800; /* use button color*/
+ }
+ #applicant-tracking .branding-background-color, .branding-background-color {
+ background-color: #f5f5f5 !important;
+ }
+ #applicant-tracking .branding-link-color, .branding-link-color, #applicant-tracking .k-pager-nav.k-link:link {
+ color: #0052a1; /* use link color*/
+ }
+ #applicant-tracking .k-pager-wrap > .k-link.k-state-disabled,
+ #applicant-tracking .k-pager-wrap > .k-link.k-state-disabled:hover {
+ color: #ccc;
+ background-color: #fff;
+ }
+ #applicant-tracking .branding-link-color.outline, .branding-link-color.outline {
+ border: 1px solid #0052a1; /* use link color*/
+ }
+ #applicant-tracking .branding-link-color:hover, .branding-link-color:hover {
+ color: #3385d4; /* use link hover color*/
+ }
+ #applicant-tracking .k-pager-wrap .k-pager-numbers .k-link:hover,
+ #applicant-tracking .k-pager-nav.k-link:hover{
+ background-color: #3385d4; /* use link hover color*/
+ color: #fff;
+ }
+ #applicant-tracking .k-pager-wrap .k-pager-numbers .k-link:active,
+ #applicant-tracking .k-pager-nav.k-link:active{
+ background-color: #002c7b; /* use link hover color*/
+ color: #fff;
+ }
+ #applicant-tracking .branding-link-color.outline:hover, .branding-link-color.outline:hover {
+ background-color: #3385d4; /* use link hover color*/
+ border: 1px solid #3385d4; /* use link hover color*/
+ color: #ffffff;
+ }
+ #applicant-tracking .branding-link-color:active, .branding-link-color:active {
+ color: #002c7b; /* use link clicked color*/
+ }
+ #applicant-tracking .branding-link-color.outline:active, .branding-link-color.outline:active {
+ color: #ffffff;
+ background-color: #002c7b; /* use link clicked color*/
+ border: 1px solid #002c7b; /* use link clicked color*/
+ }
+ /* resume and cover letter branding styles */
+ .k-button.k-upload-button {
+ color: #ffffff;
+ background-color: #ff8800 !important; /* use button color*/
+ border: 1px solid #ff8800 !important; /* use button color*/
+ }
+ .k-button.k-upload-button:hover {
+ background-color: #efae69 !important; /* use link hover color*/
+ border-color: #efae69 !important; /* use link hover color*/
+ }
+ .k-button.k-upload-button:active {
+ background-color: #8b1910 !important; /* use link hover color*/
+ border-color: #8b1910 !important; /* use link hover color*/
+ }
+ #applicant-tracking .branding-font, .branding-font {
+ font-family: 'Open Sans', Helvetica, Arial, sans-serif;
+ }
+ /* Everything below this element should be the branding font, but this element is overridden for calcs */
+ #applicant-tracking #applyDecisionModal div.modal-divided-content * {
+ font-family: 'Open Sans', Helvetica, Arial, sans-serif;
+ }
+ window.onbeforeunload = function (e) {
+ if (window.hasOwnProperty('unsavedChanges') && window.unsavedChanges) {
+ var dialogText =
+ 'You have unsaved changes. Leaving this page without submitting your application will cause all progress to be lost? Are you sure you want to leave this page?';
+ e.returnValue = dialogText;
+ setTimeout(() => window.paylocityLoadingModal && window.paylocityLoadingModal.hide(), 1000);
+ return dialogText;
+ }
+ };
+ In order to use this site, it is necessary to enable JavaScript.
+ Here are the instructions how to enable JavaScript in your web browser .
+ if (window !== window.parent) {
+ var framedSource = "";
+ try {
+ var framedSource = document.location.ancestorOrigins[0];
+ var url = "/Recruiting/Jobs/LogIframeHit" + "?domain=" + encodeURIComponent(framedSource);
+ if (window.location.href !== "")
+ url += "&accessedPage=" + encodeURIComponent(window.location.href);
+ var request = new XMLHttpRequest();
+ request.open('get', url, true);
+ request.send();
+ } catch (e) {
+ console.log("log iframe errored with: " + JSON.stringify(e));
+ }
+ }
+ All Jobs 
+ > 
+ Full Stack Developer, Junior 
+ Client First Technologies
+ Apply 
+ Full Stack Developer, Junior 
+Fully Remote 
+ Apply 
+ Description
+ Overview 
+ Client First Technologies is seeking a Junior Full Stack Developer to provide software development and testing support for a Federal customer's enterprise workflow platform. Under the guidance of the Technical Lead, the Full Stack Developer builds smaller platform enhancements, fixes defects, and helps resolve support tickets across the user interface, business logic, and data tiers. The Full Stack Developer combines hands-on PHP and JavaScript development with writing automated tests, running regression tests, and supporting Section 508 accessibility testing, and learns to use AI-assisted development tools under the team's established standards. Working within the customer's Agile delivery model and federal security and accessibility standards, the Full Stack Developer delivers well-tested, accessible code while building skills through code reviews, pairing, and mentoring. 
+ This is a full-time, remote position. 
+ CFT offers a full benefits package, a collaborative work environment and a strong company culture. Veterans and military spouses are encouraged to apply.
+ Requirements
+ Responsibilities 
+- Build minor enhancements and user interface updates using PHP, JavaScript (including Vue), HTML/CSS and MySQL, with guidance from senior team members
+- Build screens from reusable design system components, following the team's design and accessibility standards
+- Write and maintain PHP code following team coding standards, and revise it based on code review feedback
+- Fix defects and help resolve support tickets as assigned
+- Write unit, API and end-to-end tests (Go and Playwright) for your own code changes
+- Run regression tests before releases and log defects in Jira with clear steps to reproduce them
+- Run automated accessibility checks and help with manual Section 508/WCAG testing, then fix the issues found
+- Keep test scripts and evidence of execution up to date in the source code repository
+- Take part in sprint planning, daily standups, sprint reviews and retrospectives, and keep Jira tasks up to date
+- Use AI coding assistants under the team's standards: keep changes small, verify AI output with tests, have it reviewed, and disclose AI use in commits and pull requests
+ Qualifications 
+- Bachelor's degree in Computer Science, Software Engineering or a related field
+- Minimum one (1) year of software development experience
+- Working knowledge of PHP, including object-oriented programming
+- Working knowledge of JavaScript, HTML5/CSS and SQL (MySQL preferred)
+- Experience with Git and pull-request workflows
+- Familiarity with automated testing, such as unit tests or browser-based tests
+- Basic understanding of web accessibility (Section 508/WCAG)
+- Eagerness to learn, take feedback and grow through code reviews and mentoring
+- Good problem-solving and written communication skills
+ Preferred Qualifications 
+- Experience working on an Agile (Scrum and/or Kanban) team using Jira and CI/CD pipelines
+- Experience with Vue or another modern JavaScript framework
+- Exposure to Go
+- Experience with Playwright, Selenium, Cypress or similar end-to-end testing tools
+- Experience using AI coding assistants such as GitHub Copilot
+- Experience with REST APIs and relational database design
+- Experience supporting Department of Veterans Affairs (VA) or other federal systems
+ Physical Demands 
+- Must be able to sit and stand for extended periods of time 
+- Occasional travel and overtime may be required 
+ Required Clearances and Screenings 
+- This position is subject to a government background investigation, and candidates must be eligible for a position designated Moderate Risk
+- Candidates must be able to obtain a VA PIV credential and must perform all work from within the United States
+- Candidates with a current VA Tier 2/Moderate Background Investigation or equivalent (e.g., DoD Tier 3/NACLC, active Secret) are preferred
+ Apply 
+ View All Jobs 
+ Powered by 
+ Paylocity Privacy Policy
+ |
+ Payroll & HR Software
+ SMS Terms and Conditions and Privacy Policy
+ (function init() {
+ if (window.document.documentMode) {
+ setTimeout(function () {
+ $('.vjs-play-control').css("font-size", "9px").css("margin-top", "-7px");
+ $('button[title="Seek back 10 seconds"]').css("font-size", "8px").css("margin-top", "-5px");
+ $('.vjs-mute-control').css("font-size", "9px").css("margin-top", "-7px");
+ $('.vjs-fullscreen-control').css("font-size", "9px").css("margin-top", "-7px");
+ $('.vjs-subs-caps-button ').css("font-size", "9px").css("margin-top", "-7px");
+ }, 1200);
+ }
+ })()
+ (window.jQuery)||document.write(' '); 
+ (window.React)||document.write(' '); 
+ (window.ReactDOM)||document.write(' '); 
+ (window._)||document.write(' '); 
+ (window.Immutable)||document.write(' '); 
+ (window.moment)||document.write(' '); 
+ (function () {
+ window.atsPublic = window.atsPublic || {};
+ window.atsPublic.baseUrl = function () {
+ return "/Recruiting";
+ };
+ window.ATSPublicBaseUrl = 'https://recruiting.paylocity.com/Recruiting/';
+ window.ATSJobDetailsBaseUrl = '/Recruiting/Jobs/Details/';
+ window.ATSJobApplyBaseUrl = '/Recruiting/Jobs/Apply/';
+ window.FileUploadUrl = 'https://recruiting.paylocity.com' + '/Recruiting/Jobs/FileUpload';
+ window.PaylocityCdnLogoUrl = 'https://cdn.paylocity.com/cdn/branding/paylocity-logo-left.svg';
+ window.illustrationsBaseUrl = 'https://prdasecunavenda.azureedge.net/cdn/citrus/illustrations/';
+ })();
+ function inIframe() {
+ try {
+ return window.self !== window.top;
+ } catch (e) {
+ return true;
+ }
+ }
+ document.addEventListener("DOMContentLoaded",
+ function () {
+ // Purposely not using jQuery on this next line
+ document.getElementById('applicant-tracking').style.display = 'block';
+ if (window.jQuery) {
+ if (jQuery("#LayoutLogoImage").length === 0) {
+ jQuery("#LayoutLogoName").css("display", "block");
+ }
+ jQuery('#LayoutLogoSection').css("visibility", "visible");
+ jQuery("link[rel='preload']").attr('rel', 'stylesheet');
+ }
+ if (inIframe()) {
+ var applyLinks = document.getElementsByClassName('apply-link-marker');
+ for (var i = 0; i 
+ window.pageData = {"jobTitle":"Full Stack Developer, Junior","moduleName":"Client First Technologies","showSocialWidget":true};

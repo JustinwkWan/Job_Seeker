@@ -1,0 +1,47 @@
+Why USAA? 
+ At USAA, our mission is to empower our members to achieve financial security through highly competitive products, exceptional service and trusted advice. We seek to be the #1 choice for the military community and their families.
+Embrace a fulfilling career at USAA, where our core values – honesty, integrity, loyalty and service – define how we treat each other and our members. Be part of what truly makes us special and impactful.
+We are proud to support active-duty military spouses. USAA roles may offer remote or hybrid flexibility for active-duty military spouses consistent with applicable policy and business needs.
+ The Opportunity 
+ We are seeking an Entry-Level Full Stack Software Engineer to join our technology team and contribute to the development and delivery of high-quality enterprise technology solutions.
+ In this role, you will gain hands-on experience across the full software development lifecycle, collaborating with experienced engineers to design, develop, test, and enhance applications that support critical business operations. You will have the opportunity to strengthen your technical skills, contribute to meaningful projects, troubleshoot technical challenges, and help deliver reliable, scalable technology solutions.
+ We offer a flexible work environment that requires working onsite four days per week . This position is available in San Antonio, TX, or Plano, TX .
+ Relocation assistance is not available for this position.
+ What you'll do: 
+- Develop & Deliver Solutions: Under direct supervision, design, develop, code, and test software solutions that support enterprise applications and business needs.
+- Build & Enhance Applications: Write clean, maintainable code to deliver new features, improve existing functionality, and support ongoing application enhancements.
+- Troubleshoot & Resolve Issues: Investigate, diagnose, and resolve technical challenges, application defects, and production issues to maintain system reliability.
+- Optimize Application Performance: Contribute to improvements in application stability, performance, and scalability.
+- Support Software Quality: Develop and enhance automated tests, identify defects, and apply coding best practices to improve software quality.
+- Document Technical Solutions: Create and maintain clear technical documentation to support application development, maintenance, and knowledge sharing.
+- Collaborate & Learn: Work alongside experienced engineers and cross-functional teams throughout the software development lifecycle, from requirements gathering and design through testing and implementation.
+- Maintain Risk & Compliance Standards: Identify, monitor, and manage risks associated with business activities in accordance with established risk and compliance policies and procedures.
+ What You Have: 
+ Education & Experience 
+- Bachelor's degree; OR four years of relevant education and/or experience.
+- Up to two years of software development experience.
+- Foundational understanding of software development principles, practices, and methodologies, with the ability to apply technical knowledge to deliver quality solutions.
+ Technical Knowledge & Skills 
+- Basic understanding of one or more programming languages, frameworks, or technologies, including but not limited to: 
+- Back-End Development: Java (Spring Boot), C# (.NET), Go, or Python or similar technologies.
+- Front-End Development: JavaScript or TypeScript (React), HTML, CSS, or similar technologies.
+- Databases & APIs: SQL, relational databases, RESTful APIs, or similar technologies. 
+- Basic understanding of event-driven architecture and messaging technologies, such as Apache Kafka or similar solutions.
+ What Sets You Apart 
+- Familiarity with one or more modern development technologies, such as: 
+- Cloud Platforms: AWS, Microsoft Azure, or similar platforms. 
+- DevOps & Version Control: Git, GitLab, GitHub, or comparable tools. 
+- Container Technologies: Docker, Kubernetes, or similar technologies. 
+- Ability to communicate technical challenges, proposed solutions, and implementation approaches clearly and effectively.
+ Compensation range: The salary range for this position is: $63,590 -$121,530 . 
+ USAA does not provide visa sponsorship for this role. Please do not apply for this role if at any time (now or in the future) you will need immigration support (i.e., H-1B, TN, STEM OPT Training Plans, etc.). 
+ Compensation: USAA has an effective process for assessing market data and establishing ranges to ensure we remain competitive. You are paid within the salary range based on your experience and market data of the position. The actual salary for this role may vary by location.
+Employees may be eligible for pay incentives based on overall corporate and individual performance and at the discretion of the USAA Board of Directors.
+The above description reflects the details considered necessary to describe the principal functions of the job and should not be construed as a detailed description of all the work requirements that may be performed in the job.
+ Benefits: At USAA our employees enjoy best-in-class benefits to support their physical, financial, and emotional wellness. These benefits include comprehensive medical, dental and vision plans, 401(k), pension, life insurance, parental benefits, adoption assistance, paid time off program with paid holidays plus 16 paid volunteer hours, and various wellness programs. Additionally, our career path planning and continuing education assists employees with their professional goals.
+For more details on our outstanding benefits, visit our benefits page on USAAjobs.com.
+USAA may use artificial intelligence (AI) and other technology-enabled tools to support certain aspects of the recruitment process, including application screening, candidate assessment, candidate job matching, and recruiter workflows. These tools are intended to enhance efficiency, consistency, and the candidate experience throughout the hiring process. AI-generated outputs, assessments, and recommendations may be used as part of the recruitment and hiring process and may inform employment-related decisions. While AI may help inform these decisions, people remain actively involved throughout the hiring process and are ultimately responsible for employment decisions. USAA is committed to equal opportunity in employment, the responsible use of AI, and compliance with applicable laws.
+USAA's Privacy terms govern USAA's collection and use of your personal information. USAA also uses a service provider to support this hiring experience. To learn more about how that service provider processes personal information, please review the Eightfold Privacy Notice .
+Information provided on your resume may be shared with authorized USAA personnel, as appropriate, to support recruitment and employment-related activities.
+Applications for this position are accepted on an ongoing basis, this posting will remain open until the position is filled. Thus, interested candidates are encouraged to apply the same day they view this posting.
+USAA is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran.

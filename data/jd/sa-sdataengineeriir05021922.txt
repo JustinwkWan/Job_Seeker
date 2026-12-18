@@ -1,0 +1,61 @@
+Job Details: 
+ The IT Data Engineer II researchs, designs, and develops computer and network software or specialized utility programs. Analyzes user needs and develops software solutions, applying principles and techniques of computer science, engineering, and mathematical analysis. Updates software or enhance existing software capabilities.
+ Essential Duties and Responsibilities 
+ • Delivers medium-complexity data engineering tasks as part of a team. Works under moderate supervision with access toassistance for work assignments not covered through established guidelines. 
+ Scope: Multi-project.
+ • Design, implement, and optimize data pipelines using SQL and Python, with a strong focus on code quality and reusability.
+ • Develop and maintain ETL/ELT processes using modern transformation frameworks (e.g., dbt) and contribute to data warehousing solutions, including star schema and dimensional modeling methodologies.
+ • Implement data pipeline orchestration using modern orchestration platforms (e.g., Airflow, Dagster), managing scheduling, dependencies, and error handling.
+ • Follow established data governance policies and security patterns in owned pipelines and workloads, including access controls, encryption at rest and in transit, and secret management for credentials and API keys.
+ • Contribute to the development of data architecture and support event-driven streaming initiatives.
+ • Work with containerized environments for pipeline development, testing, and deployment.
+ • Implement data quality tests and validation checks using data quality frameworks (e.g., dbt tests, Great Expectations) to ensure pipeline reliability.
+ • Collect and analyze data pipeline quality metrics (freshness, completeness, accuracy) to assess pipeline health and identify improvement opportunities.
+ • Use version control systems (e.g., Git) for collaborative development, including branching strategies, code reviews, and CI/CD pipeline integration.
+ • Respond to and troubleshoot data pipeline incidents; conduct root cause analysis and implement fixes to prevent recurrence.
+ • Communicate and collaborate with key internal stakeholders to align data solutions with business needs.
+ • Document data pipelines, data flows, and operational runbooks to support team knowledge sharing and incident response.
+ • Mentor IT Data Engineer I team members in SQL, Python, pipeline development, and effective use of AI tools.
+ AI-Assisted Engineering
+ • Contribute to AI-assisted data pipelines and automated workflows using agentic AI frameworks (e.g., LangChain, CrewAI, AutoGen).
+ • Leverage AI-powered tools for intelligent data quality monitoring, anomaly detection, and automated issue resolution.
+ • Apply prompt engineering techniques to optimize AI-driven data processing and reporting tasks.
+ • Develop awareness of AI cost management (token economics, model selection) and apply AI security practices to owned workflows, including PII handling and data leakage prevention. Escalate AI security incidents per
+ established procedures.
+ • Drive a high level of development productivity through the strategic use of AI tools, paired with the critical assessment and validation of generated outputs to ensure quality in production workflows.
+ Qualifications 
+ • Education: Bachelor's Degree or relevant experience.
+ • Preferred Certification(s): Any relevant IT Certification (e.g., AWS Solutions Architect Associate, Google Professional Data Engineer, Azure Data Engineer Associate, Databricks Certified Data Engineer Associate).
+ • Experience: 1+ years relevant or practical experience.
+ Special Skills 
+ • Proficiency in SQL and Python for data pipeline development.
+ • Understanding of data warehousing concepts and basic data architecture.
+ • Hands-on experience with data pipeline orchestration platforms (e.g., Airflow, Dagster) and modern transformation frameworks (e.g., dbt).
+ • Working knowledge of modern cloud data platforms (e.g., Databricks, Snowflake, BigQuery) and at least one major cloud platform (e.g., AWS, GCP, or Azure).
+ • Familiarity with common data serialization formats, schema definition frameworks, and eventdriven/streaming
+ architectures.
+ • Familiarity with monitoring and observability platforms for data pipeline health.
+ • Working knowledge of AI-assisted development tools and agentic AI frameworks.
+ • Proficiency in using AI-assisted development environments (e.g., Cursor, GitHub Copilot) to accelerate coding, debugging, and testing.
+ Soft Skills 
+ • Initiative: Proactively identifying and proposing data solutions, including AI-enhanced approaches.
+ • Independence: Managing work assignments with decreasing supervision.
+ • Communication: Ability to explain complex data and AI concepts to non-technical audiences.
+ • Critical Thinking: Analyzing data architecture needs and evaluating tools for process improvement.
+ • Mentoring: Providing guidance to IT Data Engineer I team members on technical fundamentals and AI tool usage.
+ • Time Management: Balancing multiple projects and priorities effectively.
+ • Attention to Detail: Ensuring data accuracy and quality in all processes, including AI-generated outputs.
+ ** Not eligible for immigration/work authorization support now or in the future ** 
+ ** Not eligible for relocation assistance ** 
+All professional team members are expected to demonstrate responsible use of approved AI tools, including safeguarding sensitive information, adhering to company policies, and validating AI-generated outputs. Individual Contributors should demonstrate the ability to integrate AI into daily work, improve efficiency through AI-enabled solutions, evaluate outputs critically, and apply professional judgment when using AI. People Leaders should demonstrate the ability to drive responsible AI adoption, enable effective use of approved solutions, identify opportunities to improve team performance through AI, and ensure accountability for the quality and accuracy of AI-supported outcomes. 
+ Relocation Assistance Eligible: 
+No 
+ Work Shift: 
+1ST SHIFT (United States of America) 
+ Certain roles at Tyson require background checks. If you are offered a position that requires a background check you will be provided additional documentation to complete once an offer has been extended. 
+ Hourly Applicants ONLY -You must complete the task after submitting your application to provide additional information to be considered for employment.
+ The successful candidate(s) must be willing and able to perform the physical requirements of the job with or without a reasonable accommodation.
+ Tyson is an Equal Opportunity Employer. All qualified applicants will be considered without regard to race, national origin, color, religion, age, genetics, sex, sexual orientation, gender identity, disability or veteran status.
+ We provide our team members and their families with paid time off; 401(k) plans; affordable health, life, dental, vision and prescription drug benefits; and more.
+ If you would like to learn more about your data privacy rights and how you may use that information, please read our Job Applicant Privacy Notice here . 
+ Unsolicited Assistance: Tyson Foods and its subsidiaries do not accept unsolicited support from external recruitment vendors for open positions within the United States. Any resumes or candidate profiles submitted by recruitment vendors or headhunters to any employee or applicant tracking system at Tyson Foods or its subsidiaries, without a valid written request and search agreement approved by HR, will be considered the property of Tyson Foods. No fees will be paid if the candidate is hired due to an unsolicited referral.

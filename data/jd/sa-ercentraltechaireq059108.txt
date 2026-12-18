@@ -1,0 +1,68 @@
+About the Role 
+ Technology drives our business. Our team is made up of software engineers, infrastructure engineers, data scientists, product leaders, and UX professionals who care deeply about technology as a craft and a competitive differentiator. 
+ The Central Technology AI team sits at the heart of Morningstar's technology organization. We partner across the firm to enable responsible, scalable, and innovative uses of AI, and we build and support the AI-powered tools, platforms, and solutions that change how Morningstar teams work with data, insights, and products. 
+ The Morningstar Development Program (MDP) is a full-time program that launches early-career technologists into long-term careers at Morningstar. As an AI Software Engineer, you will join the team as a working engineer from day one. You will design, build, test, and ship AI agents and agent-based workflows on AWS, using modern LLM frameworks and automated evaluation. You will have structured mentorship, regular feedback, and exposure to Morningstar's products, data, and technology ecosystem, and you will own your work, collaborate across teams, and explain your decisions to technical and non-technical partners. 
+ What You'll Do 
+- Design, build, and iterate on AI agents and agentic workflows in Python, including tool and function calling, prompt and context design, and multi-step orchestration. 
+- Build multi-agent systems in which agents coordinate through orchestration frameworks and agent-to-agent (A2A) communication patterns and protocols. 
+- Develop and deploy services in AWS environments, working with managed cloud services, APIs, and data stores. 
+- Translate business requirements into technical designs, and contribute to architecture diagrams and documentation that show how components, services, and data flows fit together and what trade-offs were made. 
+- Integrate AI solutions with enterprise tools, platforms, and data services through APIs. 
+- Write unit and integration tests, and help build test harnesses and automated evaluations that measure agent and LLM behavior across releases. 
+- Use Git, code review, and CI/CD pipelines to ship reliable changes, and support release readiness and post-release monitoring. 
+- Research and prototype emerging AI tools and frameworks, and share findings with the team. 
+- Work in an Agile team: take part in sprint planning, stand-ups, and retrospectives, and present your work and outcomes to stakeholders and senior leaders. 
+- Follow Morningstar's data, security, and responsible AI standards in everything you build. 
+ Required Qualifications 
+- Bachelor's degree completed or completing by June 2027 in Computer Science, Software Engineering, Data Science, or a related field, or equivalent practical experience. We consider 0–2 years of professional experience, including internships, co-ops, and substantial project work. 
+- Strong Python skills, and working proficiency in at least one other language (for example TypeScript/JavaScript, Java, or SQL). You have built working software, not only coursework. 
+- Solid computer science fundamentals: data structures, algorithms, object-oriented design, and REST API design and consumption. 
+- Hands-on experience building an LLM-powered application or agent, such as a project, internship deliverable, or open-source contribution that calls an LLM API (Anthropic, OpenAI, Google, or similar) and uses prompt design and tool/function calling. 
+- Experience developing in a cloud environment, preferably AWS. You can deploy and run an application there and understand basics such as identity and access management, secrets, and storage. 
+- Familiarity with Git, code review, and CI/CD workflows. 
+- A basic understanding of system architecture: you can describe how the services, APIs, and data stores in a system you built fit together and why you designed it that way. 
+- Experience writing automated tests (unit or integration) for your own code. 
+- Strong communication, critical thinking, and problem-solving skills, and the ability to work independently and take ownership. 
+- Authorized to work in the US 
+ Preferred Qualifications 
+- AI QA engineering experience or familiarity: building test harnesses, automating tests of AI agents, and evaluating LLM and agent output, for example with labeled datasets, regression suites, or eval frameworks, and handling non-deterministic behavior. 
+- Experience with RAG: building retrieval-augmented generation pipelines that ground agents in documents and data (chunking, embeddings, vector search, citing sources). 
+- Experience with TDD: practicing test-driven development, writing tests before or alongside code, including for prompts and agent tools. 
+- Experience with RBAC: designing role-based access and permission provisioning so users and agents only see the data their role allows. 
+- Experience with agent orchestration frameworks or SDKs (for example the Claude Agent SDK, LangGraph, or similar) and with A2A or other agent interoperability protocols such as MCP. 
+- AWS experience with specific services such as Lambda, ECS/EKS, S3, Bedrock, or IAM, or Infrastructure as Code (CloudFormation, CDK, Terraform, or Bicep). 
+- Experience with human-in-the-loop review, guardrails, or responsible AI practices in AI workflows. 
+- Evidence of initiative, such as hackathon projects, open-source contributions, or a public GitHub portfolio. 
+- Experience explaining technical work to non-technical audiences. 
+ Requirements 
+- Currently enrolled in and graduating by June 2026 or have completed degree program, preferably in Computer Science, Engineering, Data Science, or a related field. 
+- All positions are based in our Chicago office, working 4 days a week. 
+- A resume is required to apply.
+ Please be sure to include the word “Resume” in the file name of your resume. 
+ The base salary for this role is $92,143.
+ This role will be posted until December 31, 206.
+ Compensation and Benefits 
+ At Morningstar we believe people are at their best when they are at their healthiest. That’s why we champion your wellness through a wide range of programs that support all stages of your personal and professional life. Here are some examples of the offerings we provide:
+- Financial Health
+- 100% 401k match up to 6% of salary
+- Stock Ownership Potential
+- Company provided life insurance - 1x salary + commission
+- Physical Health 
+- Comprehensive health benefits (medical/dental/vision) including potential premium discounts and company-provided HSA contributions (up to $500-$2,000 annually) for specific plans and coverages
+- Additional medical Wellness Incentives - up to $300-$600 annual
+- Company-provided long- and short-term disability insurance
+- Emotional Health 
+- Trust-Based Time Off
+- 6-week Paid Sabbatical Program
+- 6-Week Paid Family Caregiving Leave
+- Competitive 8-24 Week Paid Parental Leave
+- Adoption Assistance
+- Leadership Coaching & Formal Mentorship Opportunities
+- Annual Flex Stipend - $1000 annually to cover personal education & well-being expenses 
+- Tuition Reimbursement
+- Social Health 
+- Charitable Matching Gifts program
+- Dollars for Doers volunteer program
+- Paid volunteering days
+- 15+ Employee Resource & Affinity Groups 
+ Morningstar's hybrid work environment gives you the opportunity to collaborate in-person each week as we've found that we're at our best when we're purposely together on a regular basis. In most of our locations, our hybrid work model is four days in-office each week. A range of other benefits are also available to enhance flexibility as needs change. No matter where you are, you'll have tools and resources to engage meaningfully with your global colleagues.

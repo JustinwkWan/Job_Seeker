@@ -1,0 +1,26 @@
+About the company
+ Our client is a software company.
+ The role
+ Raydar is recruiting for this role on behalf of our client. Work alongside company leadership on product direction, implementation and customer deployments as a generalist engineer. The role covers backend infrastructure for AI-driven software, simplified tooling for non-technical users, automated data intake and interfaces for monitoring automated systems.
+ What you'll do
+ - Partner closely with company leaders on product direction, implementation and customer deployments.
+ - Build and maintain backend infrastructure that runs AI-driven software workflows.
+ - Design simplified tooling that lets non-technical staff configure systems without writing code.
+ - Automate the intake and processing of unstructured data.
+ - Create internal interfaces for monitoring and observing automated AI systems.
+What we're looking for
+ - Hands-on experience shipping large language model or AI-powered features used by real end users.
+ - Strong proficiency in TypeScript and Python.
+ - Working knowledge of a modern React-based web framework.
+ Bonus points
+ - Degree from a top computer science program.
+ - Experience at leading AI or technology companies.
+ - Background in hardware, regulated industries or export-controlled environments.
+ - Prior founding engineer experience at a venture-backed startup.
+Compensation and benefits
+ - Salary: $200K - $300K
+ - Equity
+ Location and work model
+ - San Francisco, California, United States
+ - On-site
+ - Full-time
