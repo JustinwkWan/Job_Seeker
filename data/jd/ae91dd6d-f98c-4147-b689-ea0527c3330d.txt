@@ -1,0 +1,53 @@
+Software Applications Developer I
+Job Title Software Applications Developer I Agency Texas A&M University Department Technology Services - Strategic Alliances & Partners Proposed Minimum Salary Commensurate Job Location College Station, Texas Job Type Staff Job Description A Glimpse of the job: The Software Application Developer I performs routine software development support functions, including developing, maintaining, testing, and troubleshooting applications to support departmental and University operational needs.
+Essential Duties and Tasks:
+ Application Requirements & Design Confers with clients to define application requirements.
+Identifies programming and output needs.
+Verifies preliminary design and output.
+Recommends technical and procedural design for new or revised applications, including flow charts, system specifications, programming guidelines, and code review.
+Programming and Documentation Reviews, modifies, and writes program code and job control language.
+Writes documentation of system procedures and guidelines for application users.
+Writes documentation for programs and program modifications.
+Testing, Support, and Problem Resolution Assists with testing of complex programs, program modifications, or applications.
+Answers questions and provides technical assistance and training to application users.
+Resolves problems by reviewing and analyzing software documentation and production outputs to identify causes, solutions, and make appropriate referrals.
+Team Collaboration, Professional Development, and Library Application Support Collaborates effectively with senior developers and peers on team-based development activities.
+Actively seeks guidance, feedback, and mentorship to support ongoing learning and skill development.
+Participates in code reviews, knowledge-sharing activities, and team discussions.
+Assists with the development, maintenance, and enhancement of software applications that support the operational, academic, and research needs of the University Libraries.
+Works with library stakeholders and team members to support existing services and implement technology solutions that address evolving library needs.
+Follows established development practices to ensure library applications meet applicable digital accessibility and security requirements, including WCAG 2.1 AA standards.
+What you need to know Salary: $57,823.08 annually Special Instructions: A cover letter and resume are strongly recommended.
+You may upload these in the CV/Resume section.
+Other Factors: This role is onsite in College Station, TX 
+Required Education and Experience:
+ Bachelor's degree or equivalent combination of education and experience.
+Four months (1 semester) of student worker and/or customer service experience.
+Preferred Qualifications
+: Experience developing web applications using Java, Spring Boot, React, PHP, or JavaScript.
+Familiarity with REST APIs and web application development practices.
+Familiarity with relational databases such as PostgreSQL, MySQL, or Microsoft SQL Server.
+Experience using Git or other version control systems.
+Familiarity with software testing, debugging, and troubleshooting.
+Familiarity with digital accessibility standards and secure software development practices.
+Experience working in higher education, academic libraries, or research-focused environments 
+Knowledge, Skills, and Abilities:
+ Knowledge of software development principles and application development practices.
+Strong analytical, problem-solving, and troubleshooting skills.
+Ability to interpret application requirements and translate them into functional software solutions.
+Ability to communicate technical information effectively to technical and nontechnical audiences.
+Ability to organize and prioritize assigned tasks and meet established deadlines.
+Ability to work independently on assigned tasks while seeking guidance when appropriate.
+Other Requirements and Factors: Ability to maintain the security and integrity of critical infrastructure, which may include communications systems, computer networks and systems, cybersecurity systems, electrical grid, hazardous waste treatment system or water treatment system.
+Required to be on call, work weekends, and times outside regular business hours as warranted by business necessity.
+This role may require working outside of standard office hours, including evenings, weekends, and holidays, to support the demands of technology services and ensure the seamless operation of essential systems.
+This position is security sensitive.
+This position requires compliance with state and federal laws/codes and Texas A&M University System/TAMU policies, regulations, rules and procedures.
+All tasks and job responsibilities must be performed safely without injury to self or others in compliance with System and University safety requirements.
+This position allows alternate work location per TAMU guidelines.
+Instructions to Applicants: Applications received by Texas A&M University must either have all job application data entered or a resume attached.
+Failure to provide all job application data or a complete resume could result in an invalid submission and a rejected application.
+We encourage all applicants to upload a resume or use a LinkedIn profile to pre-populate the online application.
+All positions are security-sensitive.
+Applicants are subject to a criminal history investigation, and employment is contingent upon the institution's verification of credentials and/or other information required by the institution's procedures, including the completion of the criminal history check.
+Equal Opportunity/Veterans/Disability Employer.

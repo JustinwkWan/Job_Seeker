@@ -1,0 +1,37 @@
+Associate Forward Deployed Engineer (aFDE)
+This role is for one of our clients Role Type: Full-Time (Hourly, with expected weekly hours agreed upfront) Location: Remote 
+Compensation
+: $40–$60 per hour Role Overview We are looking for a motivated Associate Forward Deployed Engineer (aFDE) to support customer data ingestion, integration, and technical operations.
+In this role, you will work closely with experienced Forward Deployed Engineers (FDEs) to help customers prepare, transfer, validate, and manage their data within the platform.
+This is an opportunity for an early-career engineer to build practical experience across programming, APIs, data workflows, troubleshooting, and customer collaboration.
+You will begin with clearly defined responsibilities and guidance from senior engineers, gradually taking ownership of more complex technical challenges.
+The position offers a pathway to grow into a full Forward Deployed Engineer role.
+Key Responsibilities
+ Support customers throughout the data onboarding process, including data preparation, transfer, ingestion, and validation.
+Develop, maintain, and improve scripts, integrations, and automations to make data ingestion workflows more efficient and reliable.
+Troubleshoot technical issues involving APIs, data formats, integrations, and data-transfer processes, escalating complex issues when necessary.
+Monitor ongoing data workflows, identify potential gaps, and verify the completeness and accuracy of ingested customer data.
+Coordinate with customers and internal engineering teams to share progress, communicate technical requirements, and resolve blockers.
+Identify recurring operational and technical challenges and help convert them into reusable tools, documentation, and standardized workflows.
+Follow established runbooks and processes while identifying opportunities to improve them.
+Gradually take ownership of more complex engineering tasks as technical expertise and project responsibilities expand.
+Handle sensitive customer information responsibly and follow appropriate practices when working with production systems.
+Required Qualifications
+ Foundational programming experience, with the ability to write, understand, and debug basic scripts using Python or a similar programming language.
+Basic understanding of APIs, integrations, and data-transfer workflows.
+Familiarity with command-line tools and version control systems such as Git.
+Strong problem-solving and troubleshooting abilities, with a structured and methodical approach to resolving issues.
+High levels of ownership, reliability, and attention to detail.
+Clear written communication skills and the ability to coordinate effectively with customers and internal teams.
+Ability to follow technical documentation and runbooks while recognizing gaps and suggesting improvements.
+Sound judgment when handling sensitive data and interacting with production environments.
+Curiosity, initiative, and a strong willingness to learn and take on increasing engineering responsibilities.
+Good-to-Have Qualifications
+ Experience with SQL, data pipelines, or working with large datasets.
+Familiarity with cloud storage platforms and data-transfer processes.
+Experience working in Linux-based environments.
+Understanding of structured data formats such as JSON, CSV, and Parquet.
+Experience using AI-assisted coding tools for development and debugging, with the ability to review and validate generated code.
+Previous experience in a startup environment or a customer-facing technical role.
+Required Skills
+ Python SQL Data Ingestion and Data Workflows API Integrations Scripting and Automation Technical Troubleshooting Git and Command-Line Tools

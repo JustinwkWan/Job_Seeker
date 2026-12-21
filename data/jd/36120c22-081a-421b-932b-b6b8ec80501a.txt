@@ -1,0 +1,61 @@
+Data Engineering Associate
+The Data Engineering Associate provides entry level data engineering, application development, automation, and reporting support.
+Under general supervision, the Associate works alongside experienced engineers and uses AI-assisted development tools to help build, test, and maintain data pipelines, Snowflake-native applications, web applications (React, Streamlit), AI agents, and reporting solutions across the LCS enterprise data platform, which includes Snowflake, Azure, Databricks, and Power BI.
+This position reports to the Director, Data Analytics.
+Experience is Everything.
+At LCS, experience is everything.
+We provide you the opportunity to use your talents in a progressive, growing organization that makes a positive difference in the lives of the seniors we serve.
+If you are seeking an organization that gives back, you'll love working here.
+Our principles and hospitality promises define our company culture.
+LCS employees can be found participating in volunteer activities, getting involved in our committees or collaborating with team members in our innovative workspace.
+You'll find several opportunities to grow as a professional, serve the community, and enhance the lives of seniors.
+What You'll Do
+: Use AI-assisted development tools to write, refactor, test, and document code, and review and validate all AI-generated output for accuracy, security, and maintainability before it is committed.
+Assist in building and enhancing web applications using React/TypeScript and Python (FastAPI) deployed on Snowpark Container Services, as well as Streamlit applications in Snowflake.
+Support Snowflake data ingestion and integration, including Snowpark Python stored procedures, managed connectors (e.g., Portable, Openflow), and SQL Server sources, with a focus on incremental loading, transformation, and data quality validation.
+Support Snowflake Cortex AI solutions, including Cortex Agents, semantic views, Cortex Search services, and document (RAG) pipelines, and help maintain evaluation datasets and regression testing for AI agents.
+Participate in Power BI report development, including data modeling, visualization design, and dashboard publishing, and support the transition to Microsoft Fabric.
+Assist in developing and supporting Power Automate flows, including cloud and desktop flows, to improve business efficiency and reduce manual tasks.
+Support existing Azure Synapse Integration Pipelines and Databricks notebooks for ETL/ELT data movement, transformation, and analysis.
+Assist in setting up and maintaining Snowflake data shares and data access for external partners.
+Learn and apply data governance, privacy, and quality standards, including HIPAA requirements for protected health information (PHI) and resident data.
+Assist in managing user access, permissions, and role assignments across the analytics platform (e.g., Snowflake role-based access control, Power BI, Azure resources) in accordance with security and compliance guidelines.
+Follow software delivery practices, including Git/GitHub branching and pull requests, the weekly release cycle, testing and business partner user acceptance testing (UAT), and work tracking in Jira.
+Document processes, data flows, application logic, and automation logic for reusability and knowledge sharing.
+Engage in code reviews, technical discussions, and collaborative problem-solving sessions.
+Perform other duties and responsibilities as assigned.
+What We're Looking For
+: 
+Required Qualifications
+: Bachelor's degree in Computer Science, Information Systems, Data Science, or a related field; or relevant technical experience and certifications.
+Minimum of 0-2 years of experience.
+Foundational understanding of data structures, databases, and basic data analysis concepts.
+Exposure to Python, SQL, and JavaScript/TypeScript through coursework, internships, or personal projects, and to tools such as Power BI or automation platforms.
+Strong analytical thinking and a willingness to learn and adapt.
+Ability to critically evaluate generated code and clearly communicate requirements to both people and AI tools.
+Effective communication skills and ability to collaborate in a team environment.
+Preferred Qualifications
+: Familiarity with Microsoft Power Platform (Power Automate, Power Apps).
+Basic experience with SQL (preferably Snowflake syntax) and/or Python.
+Understanding of cloud platforms, preferably Microsoft Azure.
+Experience with Git/GitHub, including branching and pull requests.
+Hands-on use of AI coding assistants (e.g., Claude Code, GitHub Copilot) on real projects.
+Exposure to React, Streamlit, or REST API development.
+Portfolio or GitHub projects demonstrating applied work.
+Why Join Us?
+Industry Leader.
+Inclusive & collaborative culture.
+Top Workplace USA.
+Top Workplace Iowa.
+Charity and community involvement.
+Outstanding advancement opportunities.
+Ongoing career development.
+Benefits Competitive pay, great benefits and vacation time.
+We are an equal opportunity employer with benefits including medical, dental, life insurance, disability, 401(K) with company match and paid parental leave.
+Our Commitment LCS creates living experiences that enhance the lives of seniors.
+You'll see this commitment in our people.
+They're talented, dedicated professionals who truly care about residents, with each conducting his or her work with integrity, honesty and transparency according to the principles of LCS.
+We strive to help every community succeed—strengthening available resources, establishing proven practices that lead to long-term growth and value for those living in, working for and affiliated with the community.
+Check us out on our website: https://www.lcsliving.com Additional Information Travel frequency: 0-10% Estimated Salary: $87,000 - $108,000 The actual title & salary will carefully consider a wide range of factors, including your skills, qualifications, experience, and other relevant factors.
+A POST-OFFER BACKGROUND CHECK, INCLUDING REFERENCES IS REQUIRED.
+LCS IS AN EQUAL OPPORTUNITY EMPLOYER.
